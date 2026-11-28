@@ -1,163 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Services — A Mirror of My Becoming™</title>
-<meta name="description" content="Independent verification of AI-assisted work: audits, adversarial testing, and documentation QA. Every engagement ends in a receipt." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Evelyn Caro | A Mirror of My Becoming™</title>
 <style>
-  :root { --ink:#17181a; --paper:#fdfcf9; --muted:#66625a; --line:#e5e0d6; --pen:#8f2d2d; }
-  * { box-sizing:border-box }
-  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Georgia, 'Times New Roman', serif; }
-  main { max-width:46rem; margin:0 auto; padding:4rem 1.5rem 3rem }
-  h1 { font-size:2rem; line-height:1.2; margin:0 0 .4rem }
-  h2 { font-size:1.15rem; margin:2.2rem 0 .6rem }
-  .kicker { color:var(--pen); font:600 .78rem/1 -apple-system, 'Helvetica Neue', Arial, sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:0 0 1.1rem }
-  p { margin:.7rem 0 }
-  .muted { color:var(--muted) }
-  ul { padding-left:1.2rem; margin:.6rem 0 }
-  li { margin:.45rem 0 }
-  a { color:var(--pen); text-underline-offset:3px }
-  table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.9rem; }
-  th, td { text-align:left; padding:.6rem; border-bottom:1px solid var(--line); }
-  th { font-family:-apple-system, 'Helvetica Neue', Arial, sans-serif; font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
-  footer { border-top:1px solid var(--line); margin:3rem auto 0; padding:1.2rem 1.5rem 2.5rem; max-width:46rem }
-  .copyright { color:var(--muted); font-size:.9rem }
+:root{
+  --cream:#f5f1e8; --cream2:#efe9dc; --ink:#2c1810; --gold:#d4b670;
+  --gold-deep:#b8912e; --muted:#857a6b; --line:#e0d3b8;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;line-height:1.6;}
+main{max-width:60rem;margin:0 auto;padding:clamp(1rem,4vw,3rem);}
+h1{font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15;margin:.4rem 0 .6rem;}
+h2{font-size:clamp(1.35rem,3.5vw,1.8rem);color:var(--ink);margin:2.4rem 0 .5rem;
+  border-bottom:2px solid var(--gold);padding-bottom:.35rem;}
+h3{font-size:1.08rem;margin:1.2rem 0 .3rem;}
+p{margin:.5rem 0;}
+a{color:var(--gold-deep);}
+a:hover{color:var(--ink);}
+.kicker{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .2rem;}
+.rule{width:5rem;height:3px;background:var(--gold);margin:.6rem 0 1.2rem;border:none;}
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:.9rem;margin:1rem 0 0;padding:0;list-style:none;}
+.ladder li{background:var(--cream2);border:1px solid var(--line);border-top:3px solid var(--gold);
+  border-radius:6px;padding:.8rem .9rem;}
+.ladder .step{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);display:block;margin-bottom:.25rem;}
+.ladder b{display:block;margin-bottom:.2rem;}
+.ladder p{font-size:.88rem;margin:0;color:#4a3d31;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1rem 0;}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;
+  display:flex;flex-direction:column;gap:.4rem;}
+.card:hover{border-color:var(--gold);box-shadow:0 2px 10px rgba(44,24,16,.08);}
+.card .tag{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-deep);}
+.card b{font-size:1.02rem;}
+.card p{font-size:.88rem;color:#4a3d31;margin:0;flex-grow:1;}
+.card .go{font-weight:bold;font-size:.9rem;}
+.tablewrap{overflow-x:auto;margin:1rem 0;}
+table{border-collapse:collapse;width:100%;min-width:34rem;background:#fff;}
+th{background:#6b5138;color:#fff;text-align:left;padding:.55rem .7rem;font-size:.9rem;}
+td{border:1px solid var(--line);padding:.5rem .7rem;font-size:.92rem;vertical-align:top;}
+tbody tr:nth-child(odd){background:#faf6ee;}
+.note{font-size:.85rem;color:var(--muted);}
+footer{max-width:60rem;margin:0 auto;padding:1.5rem clamp(1rem,4vw,3rem) 3rem;
+  border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);}
+footer a{color:var(--gold-deep);}
+/* reader controls (zdoor) */
+.zdoor{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:1.2rem 0 0;}
+.zdoor button{font-family:Georgia,serif;font-size:.95rem;line-height:1;padding:.45rem .6rem;
+  border-radius:6px;border:1px solid rgba(139,111,61,.8);background:rgba(127,127,127,.12);
+  color:inherit;cursor:pointer;}
+.zdoor button:hover{background:rgba(139,111,61,.85);color:#f5e6d3;}
+html.zdoor-night body{background:#17181a;color:#e8e6e1;}
+html.zdoor-night a{color:#c9a86a;}
+html.zdoor-night .card,html.zdoor-night td{background:#202226;color:#e8e6e1;}
+html.zdoor-night tbody tr{background:#202226;}
+@media print{.zdoor{display:none;}}
 </style>
 </head>
 <body>
 <main>
-<p class="kicker">Verification, not vibes</p>
-<h1>Services</h1>
-<p>I run an independent verification practice built on the same doctrine this site is built on: nothing is claimed unless it can be shown, and every engagement ends in a receipt the client keeps. The work is AI-collaboration QA — auditing systems that were built with AI, testing the outputs people are asked to trust, and checking the documents those outputs produce before they reach a patient, a client, or the public record.</p>
-<p>The published record doubles as the portfolio. Each line of service below links to a paper on this site that shows the method in public, on real systems, with the receipts left in.</p>
+  <p class="kicker">Evelyn Caro — Services</p>
+  <h1>What I do, and what it looks like on paper.</h1>
+  <hr class="rule">
+  <p>I build AI systems that hold the record, and I verify the ones that do not. Every service below
+  is backed by public receipts: ships you can open, papers you can cite, and an Evidence Room where my
+  own work gets audited hardest. Nothing here asks for your trust first — it asks you to check.</p>
 
-<h2>The Evidence Room</h2>
-<p>When an external AI audits me, I audit the audit. Here is the public record of my audits.</p>
-<table>
-  <thead>
-    <tr>
-      <th>No.</th>
-      <th>Date</th>
-      <th>Audit</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>05</td>
-      <td>2026-11-17</td>
-      <td><a href="/assets/audits/">Portfolio Audits</a></td>
-    </tr>
-    <tr>
-      <td>04</td>
-      <td>2026-11-16</td>
-      <td><a href="/assets/audits/04-Portfolio-Audit-2026-11-16.pdf">Portfolio Audit — the owner's own (PDF)</a></td>
-    </tr>
-    <tr>
-      <td>03</td>
-      <td>2026-11-06</td>
-      <td><a href="/assets/audits/03-Kimi-Audit-and-Response-2026-11-06.pdf">Kimi Audit &amp; My Response (PDF)</a></td>
-    </tr>
-    <tr>
-      <td>02</td>
-      <td>2026-11-14</td>
-      <td><a href="/assets/audits/02-Portfolio-Audit-2026-11-14.pdf">14-Ship Portfolio Audit (PDF)</a></td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong><a href="/assets/audits/">Portfolio Audits — All Records</a></strong></td>
-    </tr>
-<tr>
-      <td>01</td>
-      <td>2026-10-26</td>
-      <td><a href="/assets/audits/01-Portfolio-Audit-2026-10-26.pdf">Initial Portfolio Audit (PDF)</a></td>
-    </tr>
-  </tbody>
-</table>
+  <h2 id="ladder">How an engagement works</h2>
+  <p>Five steps, no surprises. You always know which step you are on, what it produces, and what it costs you
+  in time before it costs you anything else.</p>
+  <ul class="ladder">
+    <li><span class="step">Step 1</span><b>Inquiry</b><p>You describe the problem in your own words. A
+      half-command is enough; precision comes later, from the recon.</p></li>
+    <li><span class="step">Step 2</span><b>Intake</b><p>You answer a short set of questions — the same ones
+      printed in every sample below. Work starts only when they are answered, because each one changes the shape
+      of the engagement.</p></li>
+    <li><span class="step">Step 3</span><b>Sample</b><p>You see, on paper, what the finished report will look
+      like — structure, tables, verdict style — before you commit. The samples on this page are exactly that.</p></li>
+    <li><span class="step">Step 4</span><b>Engagement</b><p>The work runs to the fail-closed standard: every
+      claim verified against evidence or marked unverified. Findings arrive with severity, evidence, and the fix
+      attached.</p></li>
+    <li><span class="step">Step 5</span><b>Record</b><p>You receive the report under a stable name, dated, with
+      a receipts pack. What may be published goes to the Evidence Room — mine included.</p></li>
+  </ul>
 
-<h2>What an engagement looks like</h2>
-<ul>
-  <li><strong>Audits of AI-assisted work.</strong> What a system actually does, against what it claims to do — the gap is the finding. See <a href="/white-papers/who-tests-the-testers/">Who Tests the Testers?™</a> and <a href="/white-papers/the-tester-is-the-target/">The Tester Is the Target™</a>.</li>
-  <li><strong>Adversarial testing.</strong> Structured attempts to make the model lie, leak, or overreach, documented step by step so the results reproduce. See <a href="/white-papers/three-days-of-silence/">Three Days of Silence™</a>.</li>
-  <li><strong>Documentation QA.</strong> Patient-facing and client-facing documents verified line by line — the prep sheet is the canonical case. See <a href="/white-papers/the-class-of-the-prep-sheet/">The Class of the Prep Sheet™</a>.</li>
-  <li><strong>Cyber Readiness Baseline.</strong> I use the Cyber Readiness Institute's Core Four framework to assess your organization's baseline (Passwords/MFA, Software Updates, Phishing, Secure Storage). The engagement ends with a completed CRI Playbook and a readiness receipt. See <a href="https://cyberreadinessinstitute.org/" target="_blank" rel="noopener">the CRI standard</a>.</li>
+  <h2 id="samples">Sample engagement reports</h2>
+  <p>One sample per service, built the way a real report lands: intake questions with example answers, findings
+  tables with example numbers, deliverables, and receipts. Each page carries a <strong>SAMPLE</strong> watermark —
+  every number in them is illustrative, not a client record. Read one before you hire me; it is the honest version
+  of a pitch.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">Verification</span><b>Independent AI Verification &amp; Audit</b>
+      <p>An external AI's claims checked against primary evidence — 31 claims verified, each ruled
+      CONFIRMED, CONTRADICTED, UNVERIFIABLE, or CLEARED, verdict first.</p>
+      <a class="go" href="/assets/sample-engagements/SAMPLE-Report-AI-Verification-Audit.pdf">Read the sample (PDF)</a></div>
+    <div class="card"><span class="tag">Systems</span><b>Sovereign AI System Build</b>
+      <p>A local-first RAG pipeline to the fleet standard: checkpointed ingest, one worker at a time,
+      answers that cite your files or abstain.</p>
+      <a class="go" href="/assets/sample-engagements/SAMPLE-Report-Sovereign-AI-System-Build.pdf">Read the sample (PDF)</a></div>
+    <div class="card"><span class="tag">Quality</span><b>QA Automation &amp; Test Suite</b>
+      <p>pytest + Selenium journeys that fail loudly and explain themselves in plain English — with
+      repro rates and screenshot receipts.</p>
+      <a class="go" href="/assets/sample-engagements/SAMPLE-Report-QA-Automation-Suite.pdf">Read the sample (PDF)</a></div>
+    <div class="card"><span class="tag">Writing</span><b>Technical White Paper &amp; Records</b>
+      <p>Your work written to the record standard: claims ledger, re-computed numbers, DOI-minted,
+      every link clickable.</p>
+      <a class="go" href="/assets/sample-engagements/SAMPLE-Report-Technical-White-Paper.pdf">Read the sample (PDF)</a></div>
+    <div class="card"><span class="tag">Cloud</span><b>AWS Cloud Study Program</b>
+      <p>Encode by day, consolidate by night: a question gate that logs every miss to its topic, with
+      baseline-to-810 score ledgers.</p>
+      <a class="go" href="/assets/sample-engagements/SAMPLE-Report-AWS-Cloud-Study-Program.pdf">Read the sample (PDF)</a></div>
+  </div>
 
-<div style="margin: 2rem 0; padding: 1.5rem; border: 1px solid #e5e0d6; background: #fdfcf9; text-align: center;">
-  <img src="/assets/certificates/cyber-readiness-certified.png" alt="Cyber Readiness Institute — Certified Cyber Ready" style="max-width: 200px; height: auto; margin-bottom: 1rem;">
-  <p style="margin: 0;"><strong>Cyber Readiness Institute — Program Completed.</strong> Certificate of Completion issued November 16, 2026. <a href="https://cyberreadinessinstitute.org/" target="_blank" rel="noopener">Cyber Readiness Institute</a>.</p>
-</div>
+  <h2 id="evidence">The Evidence Room</h2>
+  <p>When an external AI audits me, I audit the audit. Here is the public record — numbered by date,
+  oldest first, newest at the top. Same standard, both directions.</p>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr><th>No.</th><th>Date</th><th>Audit</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>08</td><td>2026-11-25</td><td><a href="/assets/audits/08-Portfolio-Audit-2026-11-25.pdf">Accuracy and Drift Audit — the agent's own (PDF)</a></td></tr>
+      <tr><td>07</td><td>2026-11-22</td><td><a href="/assets/audits/07-DeepSeek-Portfolio-Audit-2026-11-22.pdf">DeepSeek Portfolio Audit (PDF)</a></td></tr>
+      <tr><td>06</td><td>2026-11-20</td><td><a href="/assets/audits/06-Ship13-TriviaGate-Red-Team-2026-11-20.pdf">Ship 13 TriviaGate Red Team (PDF)</a></td></tr>
+      <tr><td>05</td><td>2026-11-17</td><td><a href="/assets/audits/05-Portfolio-Audit-2026-11-17.pdf">Portfolio Audit (PDF)</a></td></tr>
+      <tr><td>04</td><td>2026-11-16</td><td><a href="/assets/audits/04-Owners-Own-Portfolio-Audit-2026-11-16.pdf">Portfolio Audit — the owner's own (PDF)</a></td></tr>
+      <tr><td>03</td><td>2026-11-14</td><td><a href="/assets/audits/03-14-Ship-Portfolio-Audit-2026-11-14.pdf">14-Ship Portfolio Audit (PDF)</a></td></tr>
+      <tr><td>02</td><td>2026-11-06</td><td><a href="/assets/audits/02-Kimi-Audit-and-Response-2026-11-06.pdf">Kimi Audit &amp; My Response (PDF)</a></td></tr>
+      <tr><td>01</td><td>2026-10-26</td><td><a href="/assets/audits/01-Initial-Portfolio-Audit-2026-10-26.pdf">Initial Portfolio Audit (PDF)</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Records 04 and 07 also carry their source markdown alongside the PDF; the md and pdf are one
+  record each, not two. <a href="/assets/audits/">Portfolio Audits — All Records</a></p>
 
-  <li><strong>Platform evaluation.</strong> Criteria-first assessment of AI platforms for a specific workload, not vendor marketing. See <a href="/white-papers/White_Paper_AI_Platform_Comparison/">AI Platform Comparison for Sovereign Archive Development™</a>.</li>
-</ul>
-
-<h2>The service fleet</h2>
-<p>The standing services, with current availability and per-service notes, live in the <a href="/lookbook.html">lookbook</a> alongside the published ships. The lookbook is the fleet record; this page is the front door.</p>
-<p class="muted">Engagements begin with a scoping conversation — see <a href="/contact/">contact</a>.</p>
+  <div class="zdoor" role="group" aria-label="Reader controls">
+    <button id="zdoor-zout" aria-label="Smaller text">A&minus;</button>
+    <button id="zdoor-zreset" aria-label="Reset text size">A</button>
+    <button id="zdoor-zin" aria-label="Larger text">A+</button>
+    <button id="zdoor-night" aria-label="Toggle night reading" aria-pressed="false">Night</button>
+  </div>
 </main>
 <footer>
-<p class="copyright">© 2026 Evelyn Caro. All rights reserved.<br>
-  A Mirror of My Becoming™ — https://qaevelyn.github.io<br>
-  <strong>Est. June 23, 2026</strong></p>
+  <p>Services — Evelyn Caro · A Mirror of My Becoming™ · <a href="https://qaevelyn.github.io">qaevelyn.github.io</a></p>
+  <p>For engagement inquiries: evelyn.caro.cloud@gmail.com</p>
 </footer>
-<!-- zdoor: reader door + read-to-you (stage 3, 2026-10-26) -->
-<div class="zdoor" role="group" aria-label="Reader controls">
-  <button id="zdoor-zout" aria-label="Smaller text">A&minus;</button>
-  <button id="zdoor-zreset" aria-label="Reset text size">A</button>
-  <button id="zdoor-zin" aria-label="Larger text">A+</button>
-  <button id="zdoor-night" aria-label="Toggle night reading" aria-pressed="false">🌙</button>
-  <button id="zdoor-speak" aria-label="Read this page aloud" aria-pressed="false">Read to you</button>
-</div>
-<style>
-.zdoor{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:1.2rem 0 0;}
-.zdoor button{font-family:Georgia,serif;font-size:.95rem;line-height:1;padding:.45rem .6rem;border-radius:6px;border:1px solid rgba(139,111,61,.8);background:rgba(127,127,127,.12);color:inherit;cursor:pointer;}
-.zdoor button:hover{background:rgba(139,111,61,.85);color:#f5e6d3;}
-html.zdoor-night body{background:#17181a;color:#e8e6e1;}
-html.zdoor-night a{color:#c9a86a;}
-@media print{.zdoor{display:none;}}
-</style>
 <script>
 (function(){
   var root=document.documentElement;
-  var zin=document.getElementById('zdoor-zin'),zout=document.getElementById('zdoor-zout'),zreset=document.getElementById('zdoor-zreset'),night=document.getElementById('zdoor-night'),speak=document.getElementById('zdoor-speak');
+  var zin=document.getElementById('zdoor-zin'),zout=document.getElementById('zdoor-zout'),
+      zreset=document.getElementById('zdoor-zreset'),night=document.getElementById('zdoor-night');
   function gz(){var z=parseFloat(root.style.zoom);return isNaN(z)?1:z;}
-  function sz(z){z=Math.min(1.6,Math.max(0.8,Math.round(z*10)/10));root.style.zoom=(z===1)?'':z;try{localStorage.setItem('wp-zoom',String(z));}catch(e){}}
+  function sz(z){z=Math.min(1.6,Math.max(0.8,Math.round(z*10)/10));root.style.zoom=(z===1)?'':z;
+    try{localStorage.setItem('svc-zoom',String(z));}catch(e){}}
   zin.addEventListener('click',function(){sz(gz()+0.1);});
   zout.addEventListener('click',function(){sz(gz()-0.1);});
   zreset.addEventListener('click',function(){sz(1);});
-  try{var z=parseFloat(localStorage.getItem('wp-zoom'));if(z>=0.8&&z<=1.6&&z!==1){root.style.zoom=z;}}catch(e){}
-  function paintN(){var on=root.classList.contains('zdoor-night');night.textContent=on?'☀️':'🌙';night.setAttribute('aria-pressed',on?'true':'false');}
+  try{var z=parseFloat(localStorage.getItem('svc-zoom'));if(z>=0.8&&z<=1.6&&z!==1){root.style.zoom=z;}}catch(e){}
+  function paintN(){var on=root.classList.contains('zdoor-night');
+    night.textContent=on?'Day':'Night';night.setAttribute('aria-pressed',on?'true':'false');}
   paintN();
   night.addEventListener('click',function(){root.classList.toggle('zdoor-night');paintN();});
-  function pageText(){
-    var m=document.querySelector('main')||document.querySelector('article')||document.body;
-    var c=m.cloneNode(true);
-    var drop=c.querySelectorAll('script,style,noscript,.zdoor,.scroll-nav,.reader-controls,button');
-    for(var i=0;i<drop.length;i++){if(drop[i].parentNode)drop[i].parentNode.removeChild(drop[i]);}
-    return (c.innerText||c.textContent||'').replace(/\s+/g,' ').trim();
-  }
-  function stopAll(){try{speechSynthesis.cancel();}catch(e){}speak.textContent='Read to you';speak.setAttribute('aria-pressed','false');}
-  if(!('speechSynthesis' in window)){speak.style.display='none';}
-  else{
-    speak.addEventListener('click',function(){
-      if(speechSynthesis.speaking||speechSynthesis.pending){stopAll();return;}
-      var t=pageText();if(!t)return;
-      speak.textContent='Stop reading';speak.setAttribute('aria-pressed','true');
-      var parts=t.match(/[^.!?…]+[.!?]*\s*/g)||[t];
-      var buf='',q=[];
-      for(var i=0;i<parts.length;i++){if((buf+parts[i]).length>240){q.push(buf);buf=parts[i];}else{buf+=parts[i];}}
-      if(buf)q.push(buf);
-      var last=null;
-      for(var j=0;j<q.length;j++){
-        var u=new SpeechSynthesisUtterance(q[j].trim());
-        u.rate=1;u.lang=document.documentElement.lang||'en-US';
-        if(j===q.length-1){last=u;}
-        speechSynthesis.speak(u);
-      }
-      if(last){last.onend=function(){speak.textContent='Read to you';speak.setAttribute('aria-pressed','false');};}
-    });
-    window.addEventListener('beforeunload',function(){try{speechSynthesis.cancel();}catch(e){}});
-  }
 })();
 </script>
-<!-- /zdoor -->
 </body>
 </html>
