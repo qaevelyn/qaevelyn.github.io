@@ -1,5 +1,5 @@
 # LAYER REPORT
-Generated: 2026-11-28 15:52 UTC by tools/records/layer_check.py
+Generated: 2026-11-30 22:39 UTC by tools/records/layer_check.py
 
 Owner ruling 2026-10-26: both directions reconcile into the canonical md; the static page renders it. Drift here means a layer moved without the other.
 - white-papers/record-changelog.md row 12: canonical cell not rendered -> "two sentences added after the quorum table interpreting the near-tie f"
@@ -16,9 +16,9 @@ Owner ruling 2026-10-26: both directions reconcile into the canonical md; the st
 - white-papers/record-changelog/index.html row 8: static row absent from canonical md -> "both reports filed to the evidence ledger as external_audits records ("
 - white-papers/record-changelog/index.html row 9: static row absent from canonical md -> "owner order: the registries go fully machine-made — the readme fleet t"
 - white-papers/record-changelog/index.html row 10: static row absent from canonical md -> "caro command console fleet window re-keyed to the 13-hull lookbook can"
-- white-papers/record-changelog/index.html row 18: static row absent from canonical md -> "site-wide permalink 404s closed - 25 static pages shipped every /white"
-- white-papers/record-changelog/index.html row 19: static row absent from canonical md -> "doubled title headings removed from 10 static pages pages whose body o"
-- white-papers/record-changelog/index.html row 20: static row absent from canonical md -> "manifest automation wired after first-fire autopsy sync-manifest workf"
+- white-papers/record-changelog/index.html row 19: static row absent from canonical md -> "site-wide permalink 404s closed - 25 static pages shipped every /white"
+- white-papers/record-changelog/index.html row 20: static row absent from canonical md -> "doubled title headings removed from 10 static pages pages whose body o"
+- white-papers/record-changelog/index.html row 21: static row absent from canonical md -> "manifest automation wired after first-fire autopsy sync-manifest workf"
 - white-papers/record-changelog/index.html: ... further static->md findings suppressed
 - white-papers/record-changelog.md: heading not rendered -> "2026-10-10 — the missing link™: same-day correction (minutes after pub"
 - white-papers/record-changelog.md: heading not rendered -> "2026-10-10 — brand standard: dv14™ applied across the corpus"
