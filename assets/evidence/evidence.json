@@ -1,0 +1,222 @@
+{
+  "evidence_ledger": {
+    "author": "Evelyn Caro - Sovereign AI Builder",
+    "purpose": "Public index of evidence supporting claims in the author's published works. Verifiable items are listed with locations; private holdings are declared as private.",
+    "standard": "Every claim sourced. Every gap flagged. No invented precision.",
+    "last_updated": "2026-10-26",
+    "published_verifiable": [
+      {
+        "claim": "Five RAG pipelines built, containerized, documented",
+        "verify": "qaevelyn.github.io/lookbook.html#ship1 through #ship5; video demos linked per ship"
+      },
+      {
+        "claim": "Published works per the manifests, counted 2026-10-26 by the registry repair: 25 white-paper records (1 retired record excluded by ruling) + 2 case studies",
+        "verify": "qaevelyn.github.io/white-papers/manifest.json + qaevelyn.github.io/case-studies/manifest.json"
+      },
+      {
+        "claim": "DV14™ - AI agent containment architecture",
+        "verify": "Referenced in the author's published works as cited there; repository private"
+      },
+      {
+        "claim": "Editorial addendum with sourced timeline (It Scaled the Fence™)",
+        "verify": "qaevelyn.github.io/white-papers/it-scaled-the-fence/ - appended 2026-09-27; sources include ABC Four Corners, The AI Race (June 8, 2026)"
+      },
+      {
+        "claim": "The Cache Is Not the Corpus™ - 19-cycle ingest livelock documented, zero corpus losses",
+        "verify": "qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/ - evidence table Section 2; sources: night-watchdog.log, deepseek-ingest.log (author's retained logs)"
+      },
+      {
+        "claim": "Ingest completion receipt: final run log shows DONE with 55 written, sidecar total 127, dated 2026-09-29 04:41:59",
+        "verify": "Excerpt retained in evidence ledger; run history in author's deepseek-ingest.log (private by design): PREFLIGHT cycles 2026-09-28 06:06 through 15:51, completion line '=== DONE === Written: 55 | Retried-ok: 0 | Sidecar total: 127'"
+      },
+      {
+        "claim": "Ship 7 msgvault adapter: SQLite mail archive bridged to local vector store — smoke run 200 messages to 23,500 chunks in ~25 minutes on 8GB Intel MacBook Air; run 2 started at row 201, rows 1-200 never re-ingested (watermark-native checkpointing verified)",
+        "verify": "qaevelyn.github.io/lookbook.html#ship7 — video receipts: youtu.be/BO3FFlEsyxQ (dry run, nothing stamped), youtu.be/mYyLKLq2l7w (run 2, never re-ingest); code: github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter; documented in white-papers/the-missing-link"
+      },
+      {
+        "claim": "Five-pass prior-art search for The Missing Link, including an adversarial pass by an independent AI collaborator (Leo, Per Scholas AI stack, Oct 4) and an API-driven HN/PyPI sweep (Oct 10) — cited as references [3] and [4] in the published paper",
+        "verify": "qaevelyn.github.io/white-papers/the-missing-link/ — references [3] [4]; transcript location per author's evidence records"
+      },
+      {
+        "claim": "Adversarial prior-art pass #4 (Leo AI, Oct 4 2026, blind, repo names withheld): five named near-neighbor repositories surveyed — RAGmail, Email-RAG, LlamaIndex IngestionPipeline, WPipe, async-doc-ingestion — with documented per-repo gaps; verdict that no published tool combines SQLite mail source + ChromaDB + crash-safety + curfew + dedup; root-cause of author's repos' search invisibility (distribution surface area, not merit)",
+        "verify": "mirror-of-my-becoming-provenance/evidence/leo-prior-art-pass-4-2026-10-04.md (verbatim transcript + collator note); cited as references [1]-[6] in The Missing Link"
+      },
+      {
+        "claim": "Overseer v4 — orchestrator with tier authority (canon-direct answers from registry, no model) + corpus tier with visible RRF quorum; grounding failure (model fabrication) demonstrated and structurally corrected same session",
+        "verify": "github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer (AGPL-3.0 + commercial); receipts: Mirror-Project/receipts/overseer-v4-build-2026-10-11.md"
+      },
+      {
+        "claim": "A Mirror of My Becoming™ — Suite: msgvault Adapter™ — DOI minted",
+        "verify": "DOI 10.5281/zenodo.23303989 — doi.org/10.5281/zenodo.23303989"
+      },
+      {
+        "claim": "A Mirror of My Becoming™ — Suite: Ingestion Tools™ — DOI minted",
+        "verify": "DOI 10.5281/zenodo.23303988 — doi.org/10.5281/zenodo.23303988"
+      },
+      {
+        "claim": "Zenodo DOIs fleet-wide: whole-number versioning enforced after collaborator released sub-numbered versions — owner doctrine restated",
+        "verify": "trio-ledger day record Oct 11; releases v2/v2/v5 replaced deleted sub-numbered tags"
+      },
+      {
+        "claim": "A Mirror of My Becoming™ — ask/getdoc™ — DOI minted (v5, suite standard release)",
+        "verify": "DOI 10.5281/zenodo.23304513 — doi.org/10.5281/zenodo.23304513; repo: github.com/qaevelyn/ask-mirror"
+      },
+      {
+        "claim": "Who Decides When the Model Lies — the quorum architecture paper: the model's lie documented verbatim, tier authority built and demonstrated (canon tier answers without the model), collaborator errors disclosed and owned",
+        "verify": "qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/ — receipts: Mirror-Project/receipts/overseer-v4-build-2026-10-11.md; Overseer DOI 10.5281/zenodo.23303987"
+      },
+      {
+        "claim": "Z.ai conversation record for The Tester Is the Target collaboration (live-agent red-team, Oct 17-18, 2026): timeline, artifact chain with hashes, transport incident log, authorized statements, the lie and its correction",
+        "verify": "dv14 repo: dv14-zai-conversation-receipts-2026-10-18.md (commit hash in the dv14 log; sha256 in the commit message); cross-hashed against dv14-agent-attestation-2026-10-17.md and the Bitcoin confirmations at blocks 971942/971945/971954"
+      },
+      {
+        "claim": "The Tester Is the Target - essay published 2026-10-18: the live-agent red-team narrative behind the Z.ai conversation record registered above",
+        "verify": "https://dev.to/qaevelyn/the-tester-is-the-target-six-probes-six-findings-and-the-lie-on-page-one-3ih - cross-refs: Z.ai conversation row in this ledger; dv14 repo conversation receipts (commit 29d284b, sidecar sha12 5b25d74674be); lookbook fleet repair (commit d5ab9dd2)"
+      },
+      {
+        "claim": "Ship 11 — AWS CLF-C02 study manual published (Sleep Is Studying Too™)",
+        "verify": "qaevelyn.github.io/lookbook.html#ship11; repo a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
+      }
+    ],
+    "case_study_in_drafting": {
+      "title": "The Cache Is Not the Corpus™",
+      "public_receipts": [
+        "Session commit trail: day's documentation, corrections, and appends committed and pushed in real time; commit hashes recorded in the author's provenance repository",
+        "Corrected hardware claim: earlier M1 attribution across the author's files corrected to verified hardware (system_profiler receipt: MacBookAir9,1, quad-core Intel i5, 1.1 GHz, 8 GB RAM) by tracked commits 2026-09-27; the correction is part of the record",
+        "Named errors in the record: including the author's AI collaborator misattributing its own identity, corrected by dated append the same day - a record that hides its own errors is publicity, not documentation"
+      ],
+      "private_by_design": [
+        "Full session logs (three append-only working files)",
+        "Ingestion scripts and vector-store teardown/quarantine record",
+        "Per-ship repository internals"
+      ]
+    },
+    "counted_artifacts": [
+      {
+        "artifact": "RAG pipelines (Ships 1-5)",
+        "count": 5,
+        "source": "ships/manifest.json"
+      },
+      {
+        "artifact": "White papers and case studies",
+        "count": 27,
+        "source": "white-papers/manifest.json + case-studies/manifest.json (script-counted 2026-10-26)"
+      },
+      {
+        "artifact": "Documented case studies",
+        "count": 2,
+        "source": "case-studies/manifest.json"
+      },
+      {
+        "artifact": "A Mirror of My Becoming™ — Suite: Ingestion Tools (formerly Mirror Ingest Suite) (open-source tooling)",
+        "count": 1,
+        "source": "github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools - AGPL-3.0 + commercial lane; Scribe/Warden/Hand architecture; published 2026-09-29"
+      },
+      {
+        "artifact": "Ships in the book",
+        "count": 5,
+        "source": "ships/manifest.json (rebuilt 2026-10-26)"
+      }
+    ],
+    "corrections_log": [
+      {
+        "date": "2026-09-27",
+        "entry": "Hardware claims across the author's files corrected from M1 MacBook Air to verified Intel hardware, following a system_profiler audit. Tracked commits."
+      },
+      {
+        "date": "2026-09-27",
+        "entry": "It Scaled the Fence™ editorial addendum appended (not retro-edited), adding a documented pre-breach timeline from sourced broadcast records."
+      },
+      {
+        "date": "2026-09-28",
+        "entry": "Overnight ingest characterization corrected: 2026-09-27 records described 4+ watchdog wedge-kills as 'resilience proven.' Full-log review 2026-09-28 shows 19 start-wedge-kill cycles 21:33-08:07, sidecar pinned at 72, zero conversations ingested overnight. Reframed as livelock; corpus integrity (127 conversations) intact at every preflight. Correction published in the paper's Section 2 per appended-not-retro-edited rule."
+      },
+      {
+        "date": "2026-09-29",
+        "entry": "counted_artifacts reconciled to manifests: 18 white papers + 2 case studies = 20 works (ledger previously said 17). Suite: Ingestion Tools (formerly Mirror Ingest Suite) added as 21st artifact, counted separately as tooling. Verified against both manifests 2026-09-29."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Ship 7 msgvault adapter smoke-run evidence added to published_verifiable: 200 messages to 23,500 chunks, ~25 min, rows 1-200 never re-ingested. Verified against lookbook.html#ship7 receipts and paper draft (the-missing-link branch, commits 554a18d/eb8f2f9). Paper link activates on branch merge."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Prior-art search passes 4-5 registered in published_verifiable: adversarial Leo pass Oct 4, API sweep Oct 10 surfacing Memento and ChatVault as nearest neighbors. Cited in The Missing Link references [3] [4]. Published same day, master 46892aa."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Same-day correction to The Missing Link, within minutes of publication: (1) pass-4 quote verified against transcript, found non-verbatim, restated using transcript's actual wording — flagged-not-faked; (2) nearest neighbors switched from pass-5 finds (Memento, ChatVault) to the five pass-4 repositories the evidence file documents; references rebuilt. Memento/ChatVault entries above stand as the record of pass-5, now cited as secondary neighbors [7]."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Full canonical name enforced (owner rule: never shorten) — artifact name carries A Mirror of My Becoming™ — Suite: Ingestion Tools in full. services.md work-count reconciled: twenty -> twenty-one (Missing Link published 2026-10-10, manifest canon)."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Exhibits 1-7 restored: Sept 29 session recorded delivery with JSON-valid gate, but the commit never followed — record-vs-repo discrepancy discovered Oct 10 during Paper 22 recon. Screenshots recovered from local clone, registered now. Gap disclosed; no data lost (owner-held throughout)."
+      },
+      {
+        "date": "2026-10-10",
+        "entry": "Exhibits 1-7 restored to the public ledger: filed Sept 29 per session log, but the commit never followed (record-vs-repo discrepancy found Oct 10 during Paper 22 recon). Recovered from local clone, renamed URL-safe, registered with owner-screened descriptions. Missing numbers, if any, are gaps — not silently skipped."
+      },
+      {
+        "date": "2026-10-11",
+        "entry": "Works count reconciled 20 -> 22: The Missing Link (Oct 10) and Three Days of Silence (Oct 11) published; manifest canon. Prose counts retired per links-not-counts ruling — this entry is the ledger's own last numeric restatement."
+      }
+    ],
+    "notes": "This ledger is itself an example of the underlying argument: the corpus is public and verifiable; derived claims are checkable against it; the record discloses its own gaps.",
+    "counted_artifacts_note": "Suite counted as 21st artifact, separate from the 20-work corpus (tooling, not writing).",
+    "visual_receipts": {
+      "exhibits": [
+        {
+          "exhibit": 8,
+          "what": "Ingest log final minutes: chunk heartbeats, last conversation 'Per Scholas Handover' written 04:41:59, DONE banner — Written: 55, Sidecar total: 127",
+          "pii_check": "signature retained by owner: terminal username visible as proof of authenticity — deliberate, documented",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-8-ingest-complete.png"
+        },
+        {
+          "exhibit": 1,
+          "what": "Suspension banner — 'Due to violation of user policies, your account has been suspended until September 28, 2026 22:03' (Sept 25, 11:09 PM screenshot)",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-1-suspension.png"
+        },
+        {
+          "exhibit": 2,
+          "what": "DeepSeek help page — login issues",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-2-suspension.png"
+        },
+        {
+          "exhibit": 3,
+          "what": "DeepSeek help page — how to change password",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-3-suspension.png"
+        },
+        {
+          "exhibit": 4,
+          "what": "DeepSeek help page — 'what should I do if I see: your account has been temporarily suspended'",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-4-suspension.png"
+        },
+        {
+          "exhibit": 5,
+          "what": "Account suspension appeal (as far as the platform's own flow allowed)",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-5-suspension.png"
+        },
+        {
+          "exhibit": 6,
+          "what": "Contact path wall — 'powered by Feishu base' (external login required to reach support)",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-6-suspension.png"
+        },
+        {
+          "exhibit": 7,
+          "what": "Contact gate — email/phone number required before any support contact",
+          "pii_check": "owner-screened; no third-party names per anonymization ruling",
+          "verify": "qaevelyn.github.io/site/exhibits/exhibit-7-suspension.png"
+        }
+      ]
+    }
+  }
+}
