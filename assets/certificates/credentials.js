@@ -37,7 +37,7 @@
           date: '2026-11-23',
           href: 'https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url',
           img: '/assets/certificates/aws-certified-cloud-practitioner-badge.png',
-          pdf: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23.pdf',
+          pdf: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23.pdf', certImg: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23-preview.png',
           kind: 'cert',
           compact: true },
         { name: 'AWS re/Start Graduate',
@@ -297,7 +297,10 @@
       inner += '<div class="cred-name"><a href="' + esc(it.href) +
                '" target="_blank" rel="noopener">' + esc(it.name) + '</a></div>';
     }
-    if (it.pdf) {
+    if (it.certImg) {
+ inner += '<a href="' + esc(it.pdf) + '" target="_blank" rel="noopener"><img src="' + esc(it.certImg) + '" alt="' + esc[it.name](https://it.name "source-reference") + ' certificate" style="display:block; width:100%; max-width:420px; height:auto; margin:0.5rem auto;"></a>';
+ }
+ if (it.pdf) {
       inner += '<div class="cred-meta"><a href="' + esc(it.pdf) +
                '" target="_blank" rel="noopener">certificate PDF</a></div>';
     }
