@@ -391,5 +391,52 @@
     }
   }
 
-  window.renderCredentialWall = renderCredentialWall;
+ function learningLine(e) {
+ var bits = [esc(e.issuer), fmtDate(e.completed), esc(e.level), esc(e.duration)];
+ if (e.score !== null && e.score !== undefined) bits.push('score ' + esc(e.score));
+ bits.push(esc(e.track));
+ var name = esc(e.title);
+ if (e.pdf) name = '<a href="' + esc(encodeURI(e.pdf)) + '" target="_blank" rel="noopener">' + name + '</a>';
+ return '<div class="cred-name" style="text-align:center; margin:0.5rem 0;">' + name +
+ '<div class="cert-cap cred-meta">' + bits.join(' · ') + '</div></div>';
+ }
+
+ function renderLearning(mount) {
+ if (mount === null || mount === undefined) return;
+ Promise.resolve(window.LEARNING || new Array).then(function (rows) {
+ rows.sort(function (a, b) { return a.completed < b.completed ? 1 : (a.completed > b.completed ? -1 : 0); });
+ var per = 10;
+ var spread = null;
+ for (var i = 0; i < rows.length; i += per) {
+ var n = i / per;
+ if (n % 2 === 0) {
+ spread = el('<div class="spread" data-toc-parent="Certifications" data-toc-child="' +
+ (n === 0 ? 'Learning record' : 'Learning record (cont.)') + '"></div>');
+ mount.appendChild(spread);
+ } else {
+ spread.appendChild(el('<div class="valley"></div>'));
+ }
+ var page = el('<div class="page"></div>');
+ spread.appendChild(page);
+ if (n === 0) {
+ var h = document.createElement('h3');
+ h.style.textAlign = 'center';
+ h.textContent = 'Learning record';
+ page.appendChild(h);
+ var p = document.createElement('p');
+ p.style.cssText = 'font-size:0.85rem; text-align:center; color:#2c1810; margin:0.5rem 0;';
+ p.textContent = 'AWS Skill Builder completions · ' + rows.length + ' courses · newest first';
+ page.appendChild(p);
+ }
+ rows.slice(i, i + per).forEach(function (e) {
+ page.insertAdjacentHTML('beforeend', learningLine(e));
+ });
+ }
+ }).catch(function (err) { return err; });
+ }
+
+ window.renderCredentialWall = function (mount) {
+ renderCredentialWall(mount);
+ renderLearning(mount);
+ };
 })();
