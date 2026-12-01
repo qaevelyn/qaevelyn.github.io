@@ -42,12 +42,14 @@
           compact: true },
         { name: 'AWS re/Start Graduate',
           issuer: 'AWS Training and Certification / Per Scholas',
-          date: '2026-09-09',
-          href: 'https://www.credly.com/earner/earned/badge/66b4b87a-35d0-4640-b947-232af055d428',
+          date: '2026-11-23',
+          href: 'https://www.credly.com/badges/66b4b87a-35d0-4640-b947-232af055d428/public_url',
+ img: '/assets/certificates/aws-re-start-graduate.png',
           kind: 'badge' },
         { name: 'Introduction to Generative AI',
           issuer: 'AWS Educate',
           href: 'https://www.credly.com/badges/3836cb8e-2f7f-475c-8b66-98aaab047ff1',
+ date: '2026-06-08',
           img: '/assets/certificates/aws-educate-genai-badge.png',
           kind: 'badge' },
         { name: 'AWS Knowledge: Cloud Essentials - Training Badge',
@@ -55,6 +57,30 @@
           date: '2026-11-09',
           href: 'https://www.credly.com/badges/3e160882-d2b5-47a2-b295-20fdc3e94115',
           img: '/assets/certificates/aws-knowledge-cloud-essentials-training-badge.png',
+ kind: 'badge' },
+ { name: 'AWS Knowledge: Amazon ECS - Training Badge',
+ issuer: 'AWS Training and Certification',
+ date: '2026-11-25',
+ href: 'https://www.credly.com/badges/34b118cf-773f-4af2-af0d-a5c37e9afcd8',
+ img: '/assets/certificates/aws-knowledge-amazon-ecs-training-badge.png',
+ kind: 'badge' },
+ { name: 'AWS Knowledge: Amazon EKS - Training Badge',
+ issuer: 'AWS Training and Certification',
+ date: '2026-11-25',
+ href: 'https://www.credly.com/badges/acc90a98-07a0-4ca6-9220-b9bc518a2be3',
+ img: '/assets/certificates/aws-knowledge-amazon-eks-training-badge.png',
+ kind: 'badge' },
+ { name: 'AWS Knowledge: Compute - Training Badge',
+ issuer: 'AWS Training and Certification',
+ date: '2026-11-25',
+ href: 'https://www.credly.com/badges/242f364d-ef57-4aa6-925d-55c8ddb412d2',
+ img: '/assets/certificates/aws-knowledge-compute-training-badge.png',
+ kind: 'badge' },
+ { name: 'AWS Knowledge: Serverless - Training Badge',
+ issuer: 'AWS Training and Certification',
+ date: '2026-11-25',
+ href: 'https://www.credly.com/badges/cdba5060-98ed-4301-beec-5076a7a0e55b',
+ img: '/assets/certificates/aws-knowledge-serverless-training-badge.png',
           kind: 'badge' }
       ]
     },
@@ -148,42 +174,55 @@
           kind: 'cert' },
         { name: 'Google AI Fundamentals',
           href: 'https://www.credly.com/badges/a93bef28-d559-4572-9b98-f5b0c9a637ad',
+ date: '2026-08-06',
           img: '/assets/certificates/google-ai-fundamentals.png',
           kind: 'badge' },
         { name: 'AI Essentials',
           href: 'https://www.credly.com/badges/2fc30f89-95bd-42e0-8219-e826a1b68eee',
+ date: '2026-08-06',
           img: '/assets/certificates/google-ai-essentials-v1.png',
           kind: 'badge' },
         { name: 'App Building',
           href: 'https://www.credly.com/badges/8d92862f-45d2-43ad-9d3e-de9bbfea967e',
+ date: '2026-08-07',
           img: '/assets/certificates/google-ai-for-app-building.png',
           kind: 'badge' },
         { name: 'Content Creation',
           href: 'https://www.credly.com/badges/f1fef12b-3618-49a1-be6e-ea3447f32fdd',
+ date: '2026-08-07',
           img: '/assets/certificates/google-ai-for-content-creation.png',
           kind: 'badge' },
         { name: 'Data Analysis',
           href: 'https://www.credly.com/badges/7b038438-9ec9-429a-be0d-47a3e1982c5b',
+ date: '2026-08-07',
           img: '/assets/certificates/google-ai-for-data-analysis.png',
           kind: 'badge' },
         { name: 'Writing & Communicating',
           href: 'https://www.credly.com/badges/b48d5eca-9c1f-4a75-9b68-d9326371e6ab',
+ date: '2026-08-07',
           img: '/assets/certificates/google-ai-for-writing-and-communicating.png',
           kind: 'badge' },
         { name: 'Prompting Essentials',
           href: 'https://www.credly.com/badges/10455919-25fb-446d-b055-2e25d55a704d',
+ date: '2026-08-06',
           img: '/assets/certificates/google-prompting-essentials.png',
           kind: 'badge' }
       ]
     },
 
     {
-      title: 'CompTIA',
+      title: 'CompTIA and Cyber Readiness',
       items: [
         { name: 'CompTIA A+ Certified',
           issuer: 'CompTIA',
           href: 'https://www.credly.com/badges/470f60d6-bf36-46f4-8256-81a35364b2ee',
           img: '/assets/certificates/comptia-a-certification.png',
+ kind: 'badge' },
+ { name: 'Cyber Readiness Program',
+ issuer: 'Cyber Readiness Institute',
+ href: 'https://verified.sertifier.com/en/verify/85525390663009/',
+ img: '/assets/certificates/cri-cyber-readiness-badge-stark.png',
+ tally: false,
           kind: 'badge' }
       ]
     },
@@ -194,11 +233,13 @@
         { name: 'Computer Hardware Basics',
           issuer: 'IBM SkillsBuild / Cisco',
           href: 'https://www.credly.com/badges/424ad3cf-4019-43a2-8924-6aa3398132b1',
+ date: '2026-01-26',
           img: '/assets/certificates/ibm-computer-hardware-badge.png',
           kind: 'badge' },
         { name: 'Operating Systems Basics',
           issuer: 'IBM SkillsBuild / Cisco',
           href: 'https://www.credly.com/badges/10fda710-2935-430a-971c-6c5b513c7198',
+ date: '2026-01-26',
           img: '/assets/certificates/ibm-operating-systems-badge.png',
           kind: 'badge' },
         { name: 'IBM SkillsBuild — LangChain',
@@ -263,7 +304,7 @@
         : '';
       inner += '<a href="' + esc(it.href) + '" target="_blank" rel="noopener">' +
                '<img src="' + esc(it.img) + '" alt="' + esc(it.name) + '"' + imgStyle + '></a>';
-      inner += '<div class="cert-cap" style="font-size:0.75rem; margin-top:0.3rem;">' +
+      inner += '<div class="cert-cap" style="text-align:center; font-size:0.75rem; margin-top:0.3rem;">' +
                esc(it.name) + '</div>';
     } else {
       inner += '<div class="cred-name"><a href="' + esc(it.href) +
@@ -273,7 +314,7 @@
       inner += '<div class="cred-meta"><a href="' + esc(it.pdf) +
                '" target="_blank" rel="noopener">certificate PDF</a></div>';
     }
-    inner += '<div class="cert-cap cred-meta">' + metaLine(it) + '</div>';
+    inner += '<div class="cert-cap cred-meta" style="text-align:center;">' + metaLine(it) + '</div>';
     return '<div class="cred-frame">' + inner + '</div>';
   }
 
@@ -401,7 +442,17 @@
  '<div class="cert-cap cred-meta">' + bits.join(' · ') + '</div></div>';
  }
 
- function renderLearning(mount) {
+ function placeLearning(mount, sp) {
+ var all = mount.querySelectorAll('.spread');
+ var ref = null;
+ for (var j = 0; j < all.length; j++) {
+ var t = all[j].getAttribute('data-toc-child') || '';
+ if (t.indexOf('AWS') === 0 || t.indexOf('Learning record') === 0) ref = all[j];
+ }
+ if (ref) mount.insertBefore(sp, ref.nextSibling); else mount.appendChild(sp);
+}
+
+function renderLearning(mount) {
  if (mount === null || mount === undefined) return;
  Promise.resolve(window.LEARNING || new Array).then(function (rows) {
  rows.sort(function (a, b) { return a.completed < b.completed ? 1 : (a.completed > b.completed ? -1 : 0); });
@@ -412,7 +463,7 @@
  if (n % 2 === 0) {
  spread = el('<div class="spread" data-toc-parent="Certifications" data-toc-child="' +
  (n === 0 ? 'Learning record' : 'Learning record (cont.)') + '"></div>');
- mount.appendChild(spread);
+ placeLearning(mount, spread);
  } else {
  spread.appendChild(el('<div class="valley"></div>'));
  }
