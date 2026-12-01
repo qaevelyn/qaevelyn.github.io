@@ -1,0 +1,162 @@
+{
+ "record": "Evelyn Books Travel™ - public evidence index",
+ "updated": "2026-11-29",
+ "folder": "/assets/evidence/",
+ "note": "Every receipt links its issuing document or its issuer's public verification record. Fail-closed: nothing is listed here without an artifact. Reviewers are invited to click the proof themselves.",
+ "receipts": [
+  {
+   "id": "SPE7L1-24-P-7314",
+   "type": "federal purchase order (award)",
+   "issuer": "DLA Land and Maritime",
+   "what": "Order for Supplies or Services - Caterpillar P/N 3776969 oil filter (MFR CAGE 11083), Firm Fixed Price, FOB Destination. Awarded to EVELYN CARO DBA EVELYN BOOKS TRAVEL (CAGE 9WJA2) off quotes against RFQs SPE7L1-24-T-068H and SPE7L1-24-T-230E. Marking per MIL-STD-129 (packaging marking standard cited in the RFQ terms).",
+   "total": "$49.21",
+   "date": "2024-07-09",
+   "quoteDate": "2024-07-05",
+   "contractingOfficer": "Christine Mossman, DLA",
+   "buyer": "Zachary Byer, Buyer Code PLCL46S",
+   "evidence": [
+    "SPE7L124P7314_Order_for_Supplies_or_Services.pdf",
+    "SPE7L124T068H_Request_for_Quotations.pdf",
+    "SPE7L124T230E_Request_for_Quotations.pdf"
+   ],
+   "url": "/assets/evidence/SPE7L124P7314_Order_for_Supplies_or_Services.pdf"
+  },
+  {
+   "id": "SPE7L1-24-T-068H",
+   "type": "federal request for quotations (quoted; award SPE7L1-24-P-7314 resulted)",
+   "issuer": "DLA Land and Maritime",
+   "what": "RFQ - Caterpillar parts, issued 2024 FEB 09, quoted via DLA DIBBS",
+   "date": "2024-02-09",
+   "buyer": "Zachary Byer, Buyer Code PLCL46S, Zachary.Byer@dla.mil, 614-216-3422",
+   "evidence": [
+    "SPE7L124T068H_Request_for_Quotations.pdf"
+   ],
+   "url": "/assets/evidence/SPE7L124T068H_Request_for_Quotations.pdf"
+  },
+  {
+   "id": "SPE7L1-24-T-230E",
+   "type": "federal request for quotations (quoted; award SPE7L1-24-P-7314 resulted)",
+   "issuer": "DLA Land and Maritime",
+   "what": "RFQ - Caterpillar parts, issued 2024 MAR 28, quoted via DLA DIBBS",
+   "date": "2024-03-28",
+   "buyer": "Zachary Byer, Buyer Code PLCL46S, Zachary.Byer@dla.mil, 614-216-3422",
+   "evidence": [
+    "SPE7L124T230E_Request_for_Quotations.pdf"
+   ],
+   "url": "/assets/evidence/SPE7L124T230E_Request_for_Quotations.pdf"
+  },
+  {
+   "id": "PCO04655861",
+   "type": "state purchase order (eVA)",
+   "issuer": "Virginia Department for Veterans Services",
+   "what": "Employee Appreciation Gift Cards - 820 x $50 Walmart gift cards @ $49.50 each + agency fee + shipping fee across three locations. Total cost per PO: $42,424.42.",
+   "total": "$42,424.42",
+   "date": "2024-05-07",
+   "requestor": "Mel Sanchez, melek.sanchez@dvs.virginia.gov, 804-482-8505",
+   "eVAReq": "REQ1296523",
+   "evidence": [
+    "PCO04655861_DVS_Employee_Appreciation_Gift_Cards.pdf"
+   ],
+   "url": "/assets/evidence/PCO04655861_DVS_Employee_Appreciation_Gift_Cards.pdf"
+  },
+  {
+   "id": "SWaM-832520",
+   "type": "state certification",
+   "issuer": "Commonwealth of Virginia, Department of Small Business and Supplier Diversity (DSBSD)",
+   "what": "SWaM certification - Small, Micro, Women-owned, and Minority-owned Business, Certification Number 832520, letter dated August 1, 2024. The federal SBA WOSB/EDWOSB designation requires separate SBA approval (request closed pending SBA certification; may be re-filed with SBA documentation).",
+   "date": "2024-08-01",
+   "evidence": [
+    "SWaM-Certification-832520-2024-08-01.pdf"
+   ],
+   "url": "/assets/evidence/SWaM-Certification-832520-2024-08-01.pdf",
+ "sha256": "981b613e3171618c9f56d17a5ee5d990ca9183bb9e225cf19199f1c489df01e1",
+ "redaction": "Home-address line softly blurred; unblurred original held privately"
+  },
+  {
+   "id": "CLF-C02",
+   "type": "credential",
+   "issuer": "AWS Training and Certification",
+   "what": "AWS Certified Cloud Practitioner (CLF-C02) - earned November 23, 2026, score 808/1000 (pass 700)",
+   "url": "https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url"
+  },
+  {
+   "id": "COMPTIA-APLUS",
+   "type": "credential",
+   "issuer": "CompTIA",
+   "what": "CompTIA A+ Certified",
+   "url": "https://www.credly.com/badges/470f60d6-bf36-46f4-8256-81a35364b2ee/public_url"
+  },
+  {
+   "id": "CRI-85525390663009",
+   "type": "credential",
+   "issuer": "Cyber Readiness Institute",
+   "what": "The Cyber Readiness Program - Certificate of Completion, November 16, 2026",
+   "url": "https://verified.sertifier.com/en/verify/85525390663009/"
+  },
+  {
+   "id": "NIST-AI-RMF-MAPPING",
+   "type": "white paper (DOI pending Zenodo deposit)",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "NIST AI Risk Management Framework Mapping for EvidenceFlow - outcome-based competence in regulated AI quality assurance; every receipt in it links its specific public record",
+   "url": "/assets/white-papers/NIST-AI-RMF-Mapping-EvidenceFlow.pdf"
+  },
+  {
+   "id": "EVIDENCEFLOW-SHIP5",
+   "type": "case study",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "EvidenceFlow Verification: How Ship 5 Proves Its Answers",
+   "url": "https://qaevelyn.github.io/case-studies/evidenceflow-verification-ship5/"
+  },
+  {
+   "id": "CACHE-PAPER",
+   "type": "white paper",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "The Cache Is Not the Corpus - watermark checkpointing; the 127/127 zero-loss corpus migration; the watchdog livelock root cause and the two-line fix",
+   "url": "https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/"
+  },
+  {
+   "id": "TIER-AUTHORITY",
+   "type": "white paper",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "Who Decides When the Model Lies - the tier-authority quorum architecture; the model demoted to a voice, the registry promoted to a verdict",
+   "url": "https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/"
+  },
+  {
+   "id": "RED-TEAM-SIX-PROBE",
+   "type": "white paper",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "The Tester Is the Target - a live AI agent red-teamed its own sandbox: six probes, six findings, receipts filed against the author",
+   "url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
+  },
+  {
+   "id": "RAG-FLEET-MAP",
+   "type": "public record (DOI + source)",
+   "issuer": "A Mirror of My Becoming™ - Evelyn Caro",
+   "what": "RAG fleet map - five functional pipelines, architecture and dispatch documented; archival DOI and live source repo",
+   "url": "https://doi.org/10.5281/zenodo.23248796",
+   "sourceUrl": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-pipelines/tree/v1"
+  },
+  {
+   "id": "PORTFOLIO",
+   "type": "portfolio of record",
+   "issuer": "Evelyn Caro",
+   "what": "qaevelyn.github.io - public record of record: the book, the ships, the certifications wall, the white papers",
+   "url": "https://qaevelyn.github.io/"
+  },
+  {
+   "id": "10.5281/zenodo.24652173",
+   "type": "DOI-published white paper (Zenodo record)",
+   "issuer": "Zenodo (CERN)",
+   "what": "NIST AI Risk Management Framework Mapping for EvidenceFlow - outcome-based competence mapping of the fail-closed verification system to all four NIST AI RMF 1.0 functions (Govern/Map/Measure/Manage) with receipt-linked verification. Published November 29, 2026; creator Caro, Evelyn; license CC-BY-4.0. DOI-stamped PDF (this version) supersedes the initially uploaded file; the receipted file hash (SHA-256 a4724ae46ba6a478b0e72d5a89479065a37f10038fa870e0823c67551c6f9489) matches the source PDF the record was minted from.",
+   "date": "2026-11-29",
+   "doi": "10.5281/zenodo.24652173",
+   "conceptDoi": "10.5281/zenodo.24652172",
+   "url": "https://doi.org/10.5281/zenodo.24652173",
+   "record": "https://zenodo.org/records/24652173",
+   "evidence": [
+    "white-papers/NIST-AI-RMF-Mapping-EvidenceFlow.pdf"
+   ],
+   "file": "assets/white-papers/NIST-AI-RMF-Mapping-EvidenceFlow.pdf"
+  }
+ ]
+}
