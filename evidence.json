@@ -77,6 +77,9 @@
    "type": "credential",
    "issuer": "AWS Training and Certification",
    "what": "AWS Certified Cloud Practitioner (CLF-C02) - earned November 23, 2026, score 808/1000 (pass 700)",
+ "evidence": ["aws-cloud-practitioner-score-report-2026-11-23.pdf"],
+ "score_report_url": "/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf",
+ "sha256": "094cde1def2d5879cbb55845449fb3df8917c3c023d5fe0c167ddb3c75d27876",
    "url": "https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url"
   },
   {
