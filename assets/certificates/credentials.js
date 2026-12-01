@@ -298,7 +298,7 @@
                '" target="_blank" rel="noopener">' + esc(it.name) + '</a></div>';
     }
     if (it.certImg) {
- inner += '<a href="' + esc(it.pdf) + '" target="_blank" rel="noopener"><img src="' + esc(it.certImg) + '" alt="' + esc[it.name](https://it.name "source-reference") + ' certificate" style="display:block; width:100%; max-width:420px; height:auto; margin:0.5rem auto;"></a>';
+ inner += '<a href="' + esc(it.pdf) + '" target="_blank" rel="noopener"><img src="' + esc(it.certImg) + '" alt="' + esc(it["name"]) + ' certificate" style="display:block; width:100%; max-width:420px; height:auto; margin:0.5rem auto;"></a>';
  }
  if (it.pdf) {
       inner += '<div class="cred-meta"><a href="' + esc(it.pdf) +
