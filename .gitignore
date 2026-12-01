@@ -53,3 +53,7 @@ MIRROR_LOG.md
 
 # the-record-audited: re-include audit PDF (owner ruling 2026-10-29 — same filename, overwrite in place, re-issues must auto-track)
 !the-record-audited/*.pdf
+*.bundle
+*.bundle.*
+*.rtfd/
+a-mirror-of-my-becoming-ship12-caro-command/

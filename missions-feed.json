@@ -1,0 +1,178 @@
+{
+  "name": "qaevelyn missions feed",
+  "static": true,
+  "schema": "qaevelyn.missions-feed/v1 (schema re-derived 2026-11-10 from the documented 14-lead state; content-faithful)",
+  "updatedAtET": "2026-11-09 07:21 ET",
+  "leadsCount": 14,
+  "leads": [
+    {
+      "id": "scout-20261109-0721-micro1-llm-agent-evals",
+      "company": "micro1",
+      "title": "AI Model Evaluator (LLM & Agent Systems)",
+      "compensation": "$20–$30/hr, part-time contract",
+      "location": "Remote",
+      "source": "listing seen in 2026-11-09 07:21 cycle search results; 7 openings",
+      "addedAtET": "2026-11-09 07:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0721-dataannotation-ai-eval",
+      "company": "DataAnnotation.tech",
+      "title": "AI Prompt Engineering & Evaluation (FT/PT, will train)",
+      "compensation": "hourly from $15–$20",
+      "location": "Remote",
+      "source": "via We Work Remotely; seen in 2026-11-09 07:21 cycle search results",
+      "addedAtET": "2026-11-09 07:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0721-auraone-tutor-convo-eval",
+      "company": "AuraOne",
+      "title": "Human Data Tutor Conversation AI Evaluator",
+      "compensation": null,
+      "location": null,
+      "source": "listing seen in 2026-11-09 07:21 cycle search results; pay not shown in listing",
+      "addedAtET": "2026-11-09 07:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0721-timolabs-rag-evals-mgr",
+      "company": "Timo Labs",
+      "title": "Evaluations Manager (RAG board)",
+      "compensation": "$180k–$206k/yr",
+      "location": "Remote",
+      "source": "posted ~Nov 7; seen in 2026-11-09 07:21 cycle search results",
+      "addedAtET": "2026-11-09 07:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0521-handshake-ai-tutor-ce",
+      "company": "Handshake AI",
+      "title": "AI Tutor — Computer Engineering Specialist (contract)",
+      "compensation": "$80.00/hr",
+      "location": "Remote USA",
+      "source": "listing seen in 2026-11-09 05:21 cycle search results",
+      "addedAtET": "2026-11-09 05:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0521-handshake-ai-tutor-med",
+      "company": "Handshake AI",
+      "title": "AI Tutor — Medicine Specialist (contract)",
+      "compensation": "$80.00/hr",
+      "location": "Remote USA",
+      "source": "listing seen in 2026-11-09 05:21 cycle search results",
+      "addedAtET": "2026-11-09 05:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0521-handshake-ai-tutor-mat",
+      "company": "Handshake AI",
+      "title": "AI Tutor — Materials Science Specialist (contract)",
+      "compensation": "$80.00/hr",
+      "location": "Remote USA",
+      "source": "listing seen in 2026-11-09 05:21 cycle search results",
+      "addedAtET": "2026-11-09 05:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0521-xai-ai-tutor-physics",
+      "company": "xAI (SpaceXSI)",
+      "title": "AI Tutor Physics — Temporary",
+      "compensation": "$45–$75/hr",
+      "location": "Remote",
+      "source": "listing seen in 2026-11-09 05:21 cycle search results",
+      "addedAtET": "2026-11-09 05:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261109-0521-auraone-materials-eval",
+      "company": "AuraOne",
+      "title": "Human Data Materials Science AI Evaluator",
+      "compensation": "hourly disclosed after interview (board est. $80–$160/hr)",
+      "location": null,
+      "source": "listing seen in 2026-11-09 05:21 cycle search results",
+      "addedAtET": "2026-11-09 05:21 ET",
+      "status": "concrete"
+    },
+    {
+      "id": "scout-20261108-2121-01",
+      "company": "Prolific",
+      "title": null,
+      "compensation": null,
+      "location": null,
+      "source": "historical lead, 2026-11-08 21:25 ET state; detail degraded where the wipe took it",
+      "addedAtET": "2026-11-08 21:25 ET",
+      "status": "historical-degraded"
+    },
+    {
+      "id": "scout-20261108-2121-02",
+      "company": null,
+      "title": "RAG Architect",
+      "compensation": "$50–$70/hr",
+      "location": null,
+      "source": "historical lead, 2026-11-08 21:25 ET state; detail degraded where the wipe took it",
+      "addedAtET": "2026-11-08 21:25 ET",
+      "status": "historical-degraded"
+    },
+    {
+      "id": "scout-20261108-2121-03",
+      "company": "Talent Decisions",
+      "title": null,
+      "compensation": "$20–$200/hr",
+      "location": null,
+      "source": "historical lead, 2026-11-08 21:25 ET state; detail degraded where the wipe took it",
+      "addedAtET": "2026-11-08 21:25 ET",
+      "status": "historical-degraded"
+    },
+    {
+      "id": "scout-20261108-2121-04",
+      "company": null,
+      "title": "AI Tutor — Writing",
+      "compensation": "$75–$150/hr",
+      "location": null,
+      "source": "historical lead, 2026-11-08 21:25 ET state; detail degraded where the wipe took it",
+      "addedAtET": "2026-11-08 21:25 ET",
+      "status": "historical-degraded"
+    },
+    {
+      "id": "scout-20261108-2121-05",
+      "company": "Outlier",
+      "title": null,
+      "compensation": null,
+      "location": null,
+      "source": "historical lead, 2026-11-08 21:25 ET state; detail degraded where the wipe took it",
+      "addedAtET": "2026-11-08 21:25 ET",
+      "status": "historical-degraded"
+    }
+  ],
+  "provenance": {
+    "build": "5th build of lineage (2026-11-10, live session; lane clock at write: 11-10-2026 06:30:31 PM ET)",
+    "lineage": [
+      "console writes 2026-11-08 21:21 ET (5 leads) and 2026-11-09 05:21 ET (+5) / 07:21 ET (+4)",
+      "builds 1-2 (06:10 / ~07:55) and their scripts: lost with their cycles",
+      "build 3 (11:55 cycle) and build 4 (13:56 self-heal): content-faithful, lost with wipe #7",
+      "build 5 (this): rebuild from the restored 11-08/11-09 exports + the 11-10 export's 11:55/13:56 documentation"
+    ],
+    "bases": [
+      "z_worklog_export_2026-11-08.md § 21:21 ET entry (feed write, 5 leads)",
+      "z_worklog_export_2026-11-09.md § 05:21 ET entry (rebuild + 5 new leads) and 07:21 ET entry (4 new leads)",
+      "z_worklog_export_2026-11-10.md § 11:55 + 13:56 entries (schema + verification documentation)"
+    ],
+    "rules": [
+      "STATIC RECORD: never written from search; scout retired 2026-11-10 05:26 ET by owner word",
+      "real-sources-only; no new leads added by any rebuild",
+      "updatedAtET stays at the last documented feed state (2026-11-09 07:21 ET), not the rebuild time",
+      "prepend-only order preserved (newest first)"
+    ],
+    "omissions": [
+      "URLs honestly omitted: not reconstructable from the export bases (same omission as build 4)",
+      "degraded fields recorded as null with the loss noted in each lead's source line"
+    ],
+    "dropped_not_written": {
+      "candidate": "English Teacher AI Evaluator — $35–$70/hr (posted Nov 5)",
+      "reason": "source link errored on resolution and the snippet carried no company name; real-sources-only rule applies (2026-11-09 07:21 ruling)"
+    },
+    "console_dedupe_note": "regenerated historical ids may re-land the 11-08 five once as 'new' on console REFRESH — harmless, same content (2026-11-09 05:21 ruling)"
+  }
+}

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caro Command Deck™ — Ship 12 · v5</title>
+<style>
+:root{
+  --bg0:#070b12;--bg1:#0b111c;--bg2:#0f1724;--panel:#101827;--panel2:#0d1420;
+  --line:#1c2836;--line2:#26374a;
+  --cy:#39d6f0;--cy-dim:#1a8aa0;--vi:#a78bfa;--tx:#dbe7f4;--dim:#7e93ab;--dim2:#54687f;
+  --ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
+  --sans:-apple-system,'Segoe UI',Roboto,Inter,'Helvetica Neue',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg0);color:var(--tx);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(rgba(57,214,240,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(57,214,240,.025) 1px,transparent 1px);
+  background-size:44px 44px}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(900px 420px at 18% -10%,rgba(167,139,250,.07),transparent 60%),radial-gradient(900px 420px at 88% 0%,rgba(57,214,240,.06),transparent 60%)}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:20px clamp(12px,3vw,28px) 60px}
+/* header */
+header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,var(--bg2),var(--bg1));padding:18px 20px;margin-top:14px;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cy),var(--vi),transparent)}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.brand h1{font-size:clamp(1.25rem,4.6vw,1.9rem);font-weight:800;letter-spacing:.01em}
+.brand h1 .tm{color:var(--cy);font-size:.6em;vertical-align:super}
+.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:var(--vi);border:1px solid var(--vi);border-radius:999px;padding:4px 10px;text-transform:uppercase}
+.sub{color:var(--dim);font-size:13px;margin-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stat{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:8px 12px;min-width:104px}
+.stat b{display:block;font:700 15px/1.2 var(--mono);color:var(--cy)}
+.stat span{font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
+.stat.pay b{color:var(--vi);cursor:pointer}
+/* sections */
+section{margin-top:26px}
+.sechead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sechead h2{font:800 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--cy);white-space:nowrap}
+.sechead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
+.sechead .n{font:700 11px/1 var(--mono);color:var(--dim2);white-space:nowrap}
+/* upload */
+#upload{border:1px dashed var(--line2);border-radius:14px;background:var(--panel2);padding:16px;transition:border-color .2s,background .2s}
+#upload.drag{border-color:var(--cy);background:#0d1a28}
+.upgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.upgrid{grid-template-columns:1fr}}
+.dropzone{border:1px solid var(--line);border-radius:10px;background:var(--bg1);padding:18px 14px;text-align:center;cursor:pointer}
+.dropzone b{color:var(--cy);font-size:14px}
+.dropzone p{color:var(--dim);font-size:12px;margin-top:6px}
+textarea#pasteBox{width:100%;min-height:120px;resize:vertical;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 var(--mono)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--line2);background:var(--bg2);color:var(--tx)}
+button.primary{background:linear-gradient(180deg,#123a4a,#0d2b38);border-color:var(--cy-dim);color:#bfeaf5}
+button.violet{border-color:#5b4a9e;color:#d6ccf9}
+button.danger{border-color:#7a3030;color:#f0b6b6}
+button:hover{filter:brightness(1.18)}
+.help{color:var(--dim2);font-size:11.5px;margin-top:8px}
+#parseReport{margin-top:10px;font:12px/1.5 var(--mono);color:var(--ok);white-space:pre-wrap;display:none}
+#parseReport.err{color:var(--bad)}
+/* job cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
+.card{border:1px solid var(--line2);border-radius:12px;background:linear-gradient(180deg,var(--panel),var(--panel2));padding:14px;position:relative}
+.card .sq{position:absolute;top:10px;right:12px;font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em}
+.card h3{font-size:15px;font-weight:700;padding-right:56px}
+.card .co{color:var(--cy);font-size:12.5px;margin-top:2px;font-weight:600}
+.chip{display:inline-block;font:700 9.5px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:4px 9px;margin-top:9px;border:1px solid}
+.chip.DEAD,.chip.KILLED{color:#f1a8a8;border-color:#7a3030;background:rgba(248,113,113,.08)}
+.chip.APPLIED,.chip.INTERVIEW,.chip.OFFER{color:#a8d8f1;border-color:#2b6a8a;background:rgba(57,214,240,.08)}
+.chip.PIPELINE,.chip.BENCH{color:#cfc2f7;border-color:#5b4a9e;background:rgba(167,139,250,.08)}
+.chip.PASS,.chip.GO{color:#b2eec0;border-color:#2f7a44;background:rgba(74,222,128,.08)}
+.chip.HESITATION,.chip.PARKED{color:#f3dca0;border-color:#8a6a1f;background:rgba(251,191,36,.08)}
+.card .meta{margin-top:9px;font:11.5px/1.6 var(--mono);color:var(--dim)}
+.card .meta b{color:var(--tx);font-weight:600}
+.card .body{margin-top:8px;font-size:12.5px;color:var(--dim)}
+.card .body b{color:var(--dim2);font:700 9.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:2px}
+.card a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+.card .rowbtns{display:flex;gap:6px;margin-top:11px}
+.card .rowbtns button{padding:6px 10px;font-size:9.5px}
+.badge{position:absolute;top:-9px;left:12px;font:800 8.5px/1 var(--mono);letter-spacing:.14em;color:var(--warn);background:var(--bg1);border:1px solid #8a6a1f;border-radius:999px;padding:3px 8px}
+/* rules / feed / ships */
+.list{display:flex;flex-direction:column;gap:8px}
+.list .item{border:1px solid var(--line);border-left:3px solid var(--cy-dim);border-radius:10px;background:var(--panel2);padding:10px 14px;font-size:13.5px}
+.list .item.feed{border-left-color:var(--vi)}
+.list .item .t{font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em;display:block;margin-bottom:4px}
+.ship{display:flex;gap:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:10px 14px;align-items:baseline}
+.ship .num{font:800 13px/1 var(--mono);color:var(--vi);min-width:34px}
+.ship .nm{font-size:13.5px;font-weight:600}
+.ship .st{font:11px/1.5 var(--mono);color:var(--dim);display:block}
+.ship .st a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+/* drawer */
+#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:var(--bg1);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(0,0,0,.6)}
+#drawer h3{font:800 13px/1 var(--mono);letter-spacing:.16em;color:var(--cy);text-transform:uppercase;margin-bottom:14px}
+#drawer label{display:block;font:700 10px/1 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase;margin:12px 0 4px}
+#drawer input,#drawer select,#drawer textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:13px/1.4 var(--sans)}
+#drawer textarea{min-height:60px;resize:vertical}
+.scrim{position:fixed;inset:0;background:rgba(4,8,14,.7);z-index:49;display:none}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim2);font:11.5px/1.7 var(--mono)}
+@media(max-width:640px){.card h3{font-size:14px}.stats .stat{min-width:86px;flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <h1>CARO COMMAND DECK<span class="tm">™</span></h1>
+    <span class="vtag">Ship 12 · Deck v5</span>
+  </div>
+  <p class="sub">The job board, the gate, the record — one console. Manual data in, nothing sends itself.</p>
+  <div class="stats">
+    <div class="stat"><b id="stJobs">0</b><span>rows</span></div>
+    <div class="stat"><b id="stLive">0</b><span>live (non-template)</span></div>
+    <div class="stat"><b id="stShips">0</b><span>ships</span></div>
+    <div class="stat pay" id="payStat" title="click to set your pay line"><b id="stPay">—</b><span>pay line · click to set</span></div>
+    <div class="stat"><b id="stSaved">LOCAL</b><span>data source</span></div>
+  </div>
+</header>
+
+<section id="s-upload">
+  <div class="sechead"><h2>Manual Upload</h2><span class="n">file · paste · drag-drop</span></div>
+  <div id="upload">
+    <div class="upgrid">
+      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="choose or drop a data file">
+        <b>Drop a file here, or click to choose</b>
+        <p>.json (console-data format) · .csv (title,company,verdict,pay,location,url,notes) · .txt (Company | Title | verdict | pay)</p>
+        <input type="file" id="fileInput" accept=".json,.csv,.txt,text/plain,application/json" hidden>
+      </div>
+      <div>
+        <textarea id="pasteBox" placeholder="…or paste JSON / CSV / one-row-per-line (Company | Title | verdict | pay) and hit PARSE PASTED"></textarea>
+        <div class="btnrow">
+          <button class="primary" id="btnParse">Parse Pasted</button>
+          <button id="btnExport">Export to Repo (console-data.json)</button>
+          <button class="danger" id="btnReset">Reset to Public Shell</button>
+        </div>
+      </div>
+    </div>
+    <p class="help">Parsed data loads into the board instantly and stays in this browser (localStorage). The durable copy is the EXPORT file — run your ship12.py flow or commit it as console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
+    <div id="parseReport"></div>
+  </div>
+</section>
+
+<section id="s-jobs">
+  <div class="sechead"><h2>The Board</h2><span class="n" id="jobCount"></span></div>
+  <div class="btnrow" style="margin-bottom:12px"><button class="violet" id="btnAdd">+ Add Row</button></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section id="s-rules">
+  <div class="sechead"><h2>Standing Rules</h2><span class="n" id="ruleCount"></span></div>
+  <div class="list" id="rules"></div>
+</section>
+
+<section id="s-feed">
+  <div class="sechead"><h2>Feed</h2><span class="n" id="feedCount"></span></div>
+  <div class="list" id="feedList"></div>
+</section>
+
+<section id="s-ships">
+  <div class="sechead"><h2>Ships</h2><span class="n" id="shipCount"></span></div>
+  <div class="list" id="shipList"></div>
+</section>
+
+<footer>
+  CARO COMMAND DECK™ · Ship 12 · deck v5 — futuristic re-skin, no stargate · manual upload parses into the board · localStorage overlay · export = durable copy.<br>
+  Static page · no build step · no network sends · data never leaves this browser unless you export it.
+</footer>
+
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="direct edit">
+  <h3 id="drawerTitle">Edit row</h3>
+  <label>Number</label><input id="f_sq" type="text">
+  <label>Title</label><input id="f_title" type="text">
+  <label>Company</label><input id="f_company" type="text">
+  <label>Verdict</label>
+  <select id="f_verdict">
+    <option>TEMPLATE</option><option>PASS</option><option>GO</option><option>HESITATION</option>
+    <option>PARKED</option><option>BENCH</option><option>PIPELINE</option><option>APPLIED</option>
+    <option>INTERVIEW</option><option>OFFER</option><option>KILLED</option><option>DEAD</option>
+  </select>
+  <label>Pin (e.g. whale)</label><input id="f_pin" type="text">
+  <label>Badge</label><input id="f_badge" type="text">
+  <label>Pay value</label><input id="f_payv" type="text">
+  <label>Pay note</label><input id="f_payn" type="text">
+  <label>Where</label><input id="f_where" type="text">
+  <label>Link URL</label><input id="f_url" type="text">
+  <label>Link label</label><input id="f_label" type="text">
+  <label>The job (one line)</label><textarea id="f_thejob"></textarea>
+  <label>Requirements (gate canon)</label><textarea id="f_req"></textarea>
+  <label>Comment</label><textarea id="f_comment"></textarea>
+  <div class="btnrow" style="margin-top:14px">
+    <button class="primary" id="btnSave">Save to Board</button>
+    <button id="btnClose">Close</button>
+  </div>
+</aside>
+
+<script>
+"use strict";
+/* ---------- embedded default = the public shell (never blank) ---------- */
+var DEFAULT = {
+  _contract:"SHIP 12 DYNAMIC DOCUMENT — public shell. Replace via manual upload; export is the durable copy.",
+  template:true, ship:12,
+  updated:"Nov 22, 2026 — deck v5 shell (futuristic re-skin, manual upload)",
+  minPayLine:"$__ set your personal minimum (click the pay-line stat) __",
+  standingRules:[
+    "TEMPLATE RULE — replace these with your own standing rules via manual upload or Direct Edit.",
+    "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted — you open every form.",
+    "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
+  ],
+  jobs:[
+    {sq:"SQ-0001",title:"TEMPLATE — the one you cannot let go of",company:"A Company You Respect",verdict:"DEAD",pin:"whale",badge:"TEMPLATE ROW",headline:"Example row · shows the whale slot",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Template white whale: pinned exactly once, whatever it becomes in your board.",requirements:"Replace with the requirements canon you gate against.",comment:""},
+    {sq:"SQ-0002",title:"TEMPLATE — a live application",company:"Another Company",verdict:"APPLIED",badge:"TEMPLATE ROW",headline:"Example row · applied track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row for a standard application.",requirements:"",comment:""},
+    {sq:"SQ-0003",title:"TEMPLATE — under decision",company:"Third Company",verdict:"PIPELINE",badge:"TEMPLATE ROW",headline:"Example row · decision track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row awaiting your verdict.",requirements:"",comment:""}
+  ],
+  feed:[{t:"Nov 22, 2026",line:"DECK v5 — futuristic re-skin (no stargate), manual upload with JSON/CSV/paste parsing, localStorage overlay, export = durable copy."}],
+  ships:[]
+};
+var LS_KEY = "caro-deck-v5";
+var state = null, editIdx = -1;
+
+/* ---------- ships fall back to the 14 known, if no stored data ---------- */
+DEFAULT.ships = [
+  {ship:14,name:"Quartermaster™ — the cargo gate · nothing personal rides",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",note:"DOI 10.5281/zenodo.24237327",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"},
+  {ship:13,name:"TriviaGate™ — the ONE Ship 13 study engine · single file",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",note:"",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"}
+];
+
+function normVerdict(v){ return String(v||"").trim().toUpperCase()
+  .replace(/^GO$/,"GO").replace(/^PASS$/,"PASS").replace(/^KILL(ED)?$/,"KILLED")
+  .replace(/^DEAD$/,"DEAD").replace(/^APPLIED$/,"APPLIED").replace(/^PIPELINE$/,"PIPELINE")
+  .replace(/^HESITATION$/,"HESITATION").replace(/^PARKED$/,"PARKED").replace(/^BENCH$/,"BENCH")
+  .replace(/^INTERVIEW$/,"INTERVIEW").replace(/^OFFER$/,"OFFER") || "PIPELINE"; }
+
+function blankJob(){ return {sq:"SQ-"+String(nextSq()).padStart(4,"0"),title:"",company:"",verdict:"PIPELINE",pin:"",badge:"",headline:"",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"",requirements:"",comment:""}; }
+function nextSq(){ var m=1; (state.jobs||[]).forEach(function(j){ var n=parseInt(String(j.sq||"").replace(/\D/g,""),10); if(n>=m)m=n+1; }); return m; }
+
+function load(){
+  var raw=null;
+  try{ raw = localStorage.getItem(LS_KEY); }catch(e){}
+  if(raw){ try{ state = JSON.parse(raw); }catch(e){ state=null; } }
+  if(!state){ state = JSON.parse(JSON.stringify(DEFAULT)); }
+}
+function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){ report("LOCAL SAVE FAILED: "+e.message, true); } }
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function stamp(){ var d=new Date(); return d.toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric"}); }
+
+function report(msg,isErr){ var el=document.getElementById("parseReport"); el.style.display="block"; el.className=isErr?"err":""; el.textContent=msg; }
+
+/* ---------- render ---------- */
+function render(){
+  var jobs = state.jobs||[];
+  document.getElementById("stJobs").textContent = jobs.length;
+  document.getElementById("stLive").textContent = jobs.filter(function(j){ return !/^TEMPLATE/i.test(j.title||"") && !/^TEMPLATE/i.test(j.badge||""); }).length;
+  document.getElementById("stShips").textContent = (state.ships||[]).length;
+  document.getElementById("stPay").textContent = (state.minPayLine||"—").slice(0,14);
+  document.getElementById("stSaved").textContent = localStorage.getItem(LS_KEY) ? "LOCAL+SAVED" : "PUBLIC SHELL";
+  document.getElementById("jobCount").textContent = jobs.length + " rows";
+
+  var html = jobs.map(function(j,i){
+    var v = normVerdict(j.verdict);
+    var isT = /^TEMPLATE/i.test(j.title||"") || /^TEMPLATE/i.test(j.badge||"");
+    var link = (j.link&&j.link.url) ? '<a href="'+esc(j.link.url)+'" target="_blank" rel="noopener noreferrer">'+esc(j.link.label||j.link.url)+'</a>' : "";
+    return '<div class="card">'
+      + (j.badge?'<span class="badge">'+esc(j.badge)+'</span>':"")
+      + '<span class="sq">'+esc(j.sq||"")+'</span>'
+      + '<h3>'+esc(j.title||"(untitled)")+(j.pin?' <span style="color:var(--vi)">★</span>':"")+'</h3>'
+      + '<div class="co">'+esc(j.company||"")+'</div>'
+      + '<span class="chip '+esc(v)+'">'+esc(v)+'</span>'
+      + (j.headline?'<div class="meta">'+esc(j.headline)+'</div>':"")
+      + '<div class="meta">'
+      + ((j.pay&&j.pay.value)?'<b>pay</b> '+esc(j.pay.value)+(j.pay.note?' <i>('+esc(j.pay.note)+')</i>':'')+'<br>':"")
+      + ((j.where&&j.where.value)?'<b>where</b> '+esc(j.where.value)+'<br>':"")
+      + (link?'<b>link</b> '+link+'<br>':"")
+      + '</div>'
+      + (j.theJob?'<div class="body"><b>the job</b>'+esc(j.theJob)+'</div>':"")
+      + (j.requirements?'<div class="body"><b>gate canon</b>'+esc(j.requirements)+'</div>':"")
+      + (j.comment?'<div class="body"><b>comment</b>'+esc(j.comment)+'</div>':"")
+      + '<div class="rowbtns"><button data-edit="'+i+'">Edit</button><button class="danger" data-del="'+i+'">Delete</button></div>'
+      + '</div>';
+  }).join("");
+  document.getElementById("cards").innerHTML = html || '<p class="help">Board empty — add a row or upload data.</p>';
+
+  document.getElementById("ruleCount").textContent = (state.standingRules||[]).length;
+  document.getElementById("rules").innerHTML = (state.standingRules||[]).map(function(r){ return '<div class="item">'+esc(r)+'</div>'; }).join("") || '<p class="help">No rules loaded.</p>';
+
+  document.getElementById("feedCount").textContent = (state.feed||[]).length;
+  document.getElementById("feedList").innerHTML = (state.feed||[]).map(function(f){ return '<div class="item feed"><span class="t">'+esc(f.t||"")+'</span>'+esc(f.line||"")+'</div>'; }).join("") || '<p class="help">Feed empty.</p>';
+
+  document.getElementById("shipCount").textContent = (state.ships||[]).length;
+  document.getElementById("shipList").innerHTML = (state.ships||[]).map(function(s){
+    return '<div class="ship"><span class="num">'+esc(s.ship||"")+'</span><div><span class="nm">'+esc(s.name||"")+'</span>'
+      + '<span class="st">'+esc(s.status||"")+(s.note?' · '+esc(s.note):"")+(s.repo?' · <a href="'+esc(s.repo)+'" target="_blank" rel="noopener noreferrer">repo</a>':"")+'</span></div></div>';
+  }).join("") || '<p class="help">No ships loaded.</p>';
+}
+
+/* ---------- parsing ---------- */
+function parseText(text, name){
+  text = String(text||"").trim();
+  if(!text){ report("Nothing to parse.", true); return; }
+  var doc = null;
+  if(/\.json$/i.test(name||"") || text.charAt(0)==="{" || text.charAt(0)==="["){
+    try{
+      var j = JSON.parse(text);
+      if(Array.isArray(j)) doc = {jobs: j};
+      else if(j && j.jobs) doc = j;
+      else { report("JSON parsed but no jobs array found.", true); return; }
+    }catch(e){ report("JSON parse error: "+e.message+" — falling back to CSV/lines.", true); }
+  }
+  if(!doc) doc = parseTable(text);
+  applyDoc(doc, name);
+}
+function parseTable(text){
+  var lines = text.split(/\r?\n/).filter(function(l){ return l.trim(); });
+  var jobs = [];
+  var sep = null;
+  var header = null;
+  lines.forEach(function(line, li){
+    if(sep===null){
+      if(line.indexOf("|")>=0) sep="|"; else if(line.indexOf(",")>=0) sep=",";
+      else sep="|";
+    }
+    var cells = sep==="," ? splitCSV(line) : line.split("|").map(function(c){ return c.trim(); });
+    if(li===0 && /title/i.test(cells[0]||"")){ header = cells.map(function(c){ return c.trim().toLowerCase(); }); return; }
+    var job = blankJob();
+    if(header){
+      header.forEach(function(h,ci){ var val=(cells[ci]||"").trim(); if(!val) return;
+        if(h.indexOf("title")>=0) job.title=val;
+        else if(h.indexOf("company")>=0||h==="co") job.company=val;
+        else if(h.indexOf("verdict")>=0||h.indexOf("status")>=0) job.verdict=normVerdict(val);
+        else if(h.indexOf("pay")>=0) job.pay.value=val;
+        else if(h.indexOf("location")>=0||h.indexOf("where")>=0) job.where.value=val;
+        else if(h.indexOf("url")>=0||h.indexOf("link")>=0){ job.link.url=val; job.link.label=val.replace(/^https?:\/\//,"").slice(0,42); }
+        else if(h.indexOf("note")>=0||h.indexOf("comment")>=0) job.comment=val;
+        else if(h.indexOf("sq")>=0||h.indexOf("num")>=0) job.sq=val;
+        else job.headline = job.headline ? job.headline+" · "+val : val;
+      });
+    } else {
+      job.company = cells[0]||"";
+      job.title = cells[1]||"";
+      if(cells[2]) job.verdict = normVerdict(cells[2]);
+      if(cells[3]) job.pay.value = cells[3];
+      if(cells[4]) job.where.value = cells[4];
+    }
+    if(job.title||job.company) jobs.push(job);
+  });
+  return {jobs: jobs};
+}
+function splitCSV(line){
+  var out=[], cur="", q=false;
+  for(var i=0;i<line.length;i++){ var c=line.charAt(i);
+    if(q){ if(c==='"'){ if(line.charAt(i+1)==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
+    else { if(c==='"') q=true; else if(c===","){ out.push(cur); cur=""; } else cur+=c; }
+  }
+  out.push(cur); return out;
+}
+function applyDoc(doc, name){
+  var isFull = !!(doc.template || doc.standingRules || doc.ships || doc.feed);
+  if(isFull){ state = doc; }
+  else { state.jobs = doc.jobs; }
+  state.updated = stamp()+" — manual upload ("+(name||"pasted")+")";
+  state.feed = state.feed||[];
+  state.feed.unshift({t:stamp(), line:"MANUAL UPLOAD — "+(name||"pasted")+": "+(state.jobs||[]).length+" rows"+(isFull?" · full document":" · jobs only")});
+  save(); render();
+  report("LOADED "+(name||"pasted")+" — "+(state.jobs||[]).length+" rows "+(isFull?"(full document: rules/feed/ships replaced)":"(jobs replaced; rules/feed/ships kept)")+". Saved to this browser. Export for the durable copy.");
+}
+
+/* ---------- export / reset ---------- */
+function exportDoc(){
+  state.updated = stamp()+" — exported from deck v5";
+  var blob = new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="console-data.json";
+  document.body.appendChild(a); a.click(); a.remove();
+  report("EXPORTED console-data.json — commit it to the repo (or run your ship12.py flow) and the live URL updates.");
+}
+
+/* ---------- drawer ---------- */
+function openDrawer(i){
+  editIdx = i; var j = state.jobs[i]||blankJob();
+  var g=function(id){ return document.getElementById(id); };
+  g("f_sq").value=j.sq||""; g("f_title").value=j.title||""; g("f_company").value=j.company||"";
+  g("f_verdict").value=normVerdict(j.verdict); g("f_pin").value=j.pin||""; g("f_badge").value=j.badge||"";
+  g("f_payv").value=(j.pay&&j.pay.value)||""; g("f_payn").value=(j.pay&&j.pay.note)||"";
+  g("f_where").value=(j.where&&j.where.value)||""; g("f_url").value=(j.link&&j.link.url)||"";
+  g("f_label").value=(j.link&&j.link.label)||""; g("f_thejob").value=j.theJob||"";
+  g("f_req").value=j.requirements||""; g("f_comment").value=j.comment||"";
+  document.getElementById("drawerTitle").textContent = "Edit row — "+(j.sq||"");
+  document.getElementById("drawer").style.display="block";
+  document.getElementById("scrim").style.display="block";
+}
+function closeDrawer(){ document.getElementById("drawer").style.display="none"; document.getElementById("scrim").style.display="none"; editIdx=-1; }
+function saveDrawer(){
+  if(editIdx<0) return;
+  var g=function(id){ return document.getElementById(id).value; };
+  var j = state.jobs[editIdx] || blankJob();
+  j.sq=g("f_sq"); j.title=g("f_title"); j.company=g("f_company"); j.verdict=normVerdict(g("f_verdict"));
+  j.pin=g("f_pin"); j.badge=g("f_badge");
+  j.pay={value:g("f_payv"), note:g("f_payn")}; j.where={value:g("f_where"), note:""};
+  j.link={url:g("f_url"), label:g("f_label")};
+  j.theJob=g("f_thejob"); j.requirements=g("f_req"); j.comment=g("f_comment");
+  state.jobs[editIdx]=j;
+  state.feed.unshift({t:stamp(), line:"DIRECT EDIT — "+(j.company||"?")+" / "+(j.title||"?")+" → "+j.verdict});
+  save(); render(); closeDrawer();
+}
+
+/* ---------- wiring ---------- */
+document.addEventListener("DOMContentLoaded", function(){
+  load(); render();
+  var dz=document.getElementById("dropzone"), fi=document.getElementById("fileInput");
+  dz.addEventListener("click", function(){ fi.click(); });
+  dz.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); fi.click(); }});
+  fi.addEventListener("change", function(){ var f=fi.files[0]; if(!f) return;
+    var r=new FileReader(); r.onload=function(){ parseText(r.result, f.name); }; r.readAsText(f); fi.value=""; });
+  ["dragover","dragenter"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.add("drag"); }); });
+  ["dragleave","drop"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.remove("drag"); }); });
+  dz.addEventListener("drop", function(e){ var f=e.dataTransfer.files[0]; if(!f) return;
+    var r=new FileReader(); r.onload=function(){ parseText(r.result, f.name); }; r.readAsText(f); });
+  document.getElementById("btnParse").addEventListener("click", function(){ parseText(document.getElementById("pasteBox").value, "pasted"); });
+  document.getElementById("btnExport").addEventListener("click", exportDoc);
+  document.getElementById("btnReset").addEventListener("click", function(){
+    if(!confirm("Reset the board to the public shell? Local data in this browser will be cleared.")) return;
+    try{ localStorage.removeItem(LS_KEY); }catch(e){}
+    state = JSON.parse(JSON.stringify(DEFAULT)); render();
+    report("RESET — public shell restored.");
+  });
+  document.getElementById("btnAdd").addEventListener("click", function(){ state.jobs.push(blankJob()); save(); render(); openDrawer(state.jobs.length-1); });
+  document.getElementById("cards").addEventListener("click", function(e){
+    var t=e.target; if(t.dataset && t.dataset.edit!==undefined) openDrawer(parseInt(t.dataset.edit,10));
+    if(t.dataset && t.dataset.del!==undefined){
+      var i=parseInt(t.dataset.del,10);
+      if(confirm("Delete row "+(state.jobs[i]&&state.jobs[i].sq||"")+"?")){ state.jobs.splice(i,1); save(); render(); }
+    }
+  });
+  document.getElementById("btnSave").addEventListener("click", saveDrawer);
+  document.getElementById("btnClose").addEventListener("click", closeDrawer);
+  document.getElementById("scrim").addEventListener("click", closeDrawer);
+  document.getElementById("payStat").addEventListener("click", function(){
+    var v=prompt("Your personal minimum pay line:", state.minPayLine||"");
+    if(v!==null){ state.minPayLine=v; save(); render(); }
+  });
+});
+</script>
+</body>
+</html>

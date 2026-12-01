@@ -1,0 +1,28 @@
+commit fe86488f217615530884fba286668625ad666abf
+Author: records-sync[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+Date:   Mon Nov 16 13:43:40 2026 +0000
+
+    records sync: 2026-11-16 — manifests + tracker re-synced from lookbook; drift report attached [automated]
+
+diff --git a/site/DRIFT_REPORT.md b/site/DRIFT_REPORT.md
+index b2aaa0720..b4345e10f 100644
+--- a/site/DRIFT_REPORT.md
++++ b/site/DRIFT_REPORT.md
+@@ -1,5 +1,5 @@
+ # DRIFT REPORT
+-Generated: 2026-11-16 13:05 UTC by tools/records/drift_check.py
++Generated: 2026-11-16 13:43 UTC by tools/records/drift_check.py
+ 
+ Standard contact email: evelyn.caro.cloud@gmail.com
+ 
+diff --git a/site/LAYER_REPORT.md b/site/LAYER_REPORT.md
+index 1ee56887b..643062a5d 100644
+--- a/site/LAYER_REPORT.md
++++ b/site/LAYER_REPORT.md
+@@ -1,5 +1,5 @@
+ # LAYER REPORT
+-Generated: 2026-11-16 13:05 UTC by tools/records/layer_check.py
++Generated: 2026-11-16 13:43 UTC by tools/records/layer_check.py
+ 
+ Owner ruling 2026-10-26: both directions reconcile into the canonical md; the static page renders it. Drift here means a layer moved without the other.
+ - white-papers/record-changelog.md row 12: canonical cell not rendered -> "two sentences added after the quorum table interpreting the near-tie f"
