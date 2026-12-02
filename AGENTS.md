@@ -43,3 +43,6 @@ Green is master: what GitHub Pages serves. Green never carries unverified bytes 
 ## Registry of Marks — the check before anything goes out (ruling 2026-11-08)
 
 No document, product, or name leaves the tree without the mark pass. The master SOP is the Registry of Marks — Table of Terms, kept by the sweep; the live table of terms on this site is index-of-terms.html. The sign lands on first use of a name in each work and on title and header uses; filenames, URLs, slugs, repo names and storage keys stay unmarked — identifiers, not prose. Two seats: Caro Command Deck™ outside the page — repo, About, release, lookbook, manifest, resume; SGC Command Deck™ inside the page. The repo slug stays caro-command. Fleet names come from ships/manifest.json and nowhere else: public hulls carry their repo URL, sealed hulls carry none. The hand-generated fleet table in README.md retires the day the records-sync emitter lands.
+
+SECTION: RESUME AND COVER LETTER WORK
+Read AGENTS-RESUME-AND-LINKS.md before any resume, cover letter, receipt or link work. It lists the redirect pages, the link checker, the daily watcher, the receipt rules and the open items. Follow it for every document that leaves this repository.
