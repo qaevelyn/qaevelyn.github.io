@@ -1,6 +1,6 @@
 {
  "record": "Evelyn Books Travel™ - public evidence index",
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "folder": "/assets/evidence/",
  "note": "Every receipt links its issuing document or its issuer's public verification record. Fail-closed: nothing is listed here without an artifact. Reviewers are invited to click the proof themselves.",
  "receipts": [
@@ -58,8 +58,8 @@
     "PCO04655861_DVS_Employee_Appreciation_Gift_Cards.pdf"
    ],
    "url": "/assets/evidence/PCO04655861_DVS_Employee_Appreciation_Gift_Cards.pdf",
- "sha256": "7804423aa4478b064fc36a02c41dec8046550d8e0f121fb792811232675d39e9",
- "redaction": "Address lines softly blurred; unblurred original held privately"
+   "sha256": "7804423aa4478b064fc36a02c41dec8046550d8e0f121fb792811232675d39e9",
+   "redaction": "Address lines softly blurred; unblurred original held privately"
   },
   {
    "id": "SWaM-832520",
@@ -71,17 +71,19 @@
     "SWaM-Certification-832520-2024-08-01.pdf"
    ],
    "url": "/assets/evidence/SWaM-Certification-832520-2024-08-01.pdf",
- "sha256": "981b613e3171618c9f56d17a5ee5d990ca9183bb9e225cf19199f1c489df01e1",
- "redaction": "Home-address line softly blurred; unblurred original held privately"
+   "sha256": "981b613e3171618c9f56d17a5ee5d990ca9183bb9e225cf19199f1c489df01e1",
+   "redaction": "Home-address line softly blurred; unblurred original held privately"
   },
   {
    "id": "CLF-C02",
    "type": "credential",
    "issuer": "AWS Training and Certification",
    "what": "AWS Certified Cloud Practitioner (CLF-C02) - earned November 23, 2026, score 808/1000 (pass 700)",
- "evidence": ["aws-cloud-practitioner-score-report-2026-11-23.pdf"],
- "score_report_url": "/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf",
- "sha256": "094cde1def2d5879cbb55845449fb3df8917c3c023d5fe0c167ddb3c75d27876",
+   "evidence": [
+    "aws-cloud-practitioner-score-report-2026-11-23.pdf"
+   ],
+   "score_report_url": "/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf",
+   "sha256": "094cde1def2d5879cbb55845449fb3df8917c3c023d5fe0c167ddb3c75d27876",
    "url": "https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url"
   },
   {
@@ -162,6 +164,21 @@
     "white-papers/NIST-AI-RMF-Mapping-EvidenceFlow.pdf"
    ],
    "file": "assets/white-papers/NIST-AI-RMF-Mapping-EvidenceFlow.pdf"
+  },
+  {
+   "id": "SONG-01-I-DIDNT-GO",
+   "type": "authorship record (song lyrics, first share, archive capture)",
+   "issuer": "Evelyn Caro, A Mirror of My Becoming™",
+   "what": "Song 01, I Didn't Go, an answer song to Here I Go Again. First shared by email to Talent Room Entertainment on December 3, 2026 at 7:33 AM with the full lyrics and a copyright line. The ledger holds the SHA-256 fingerprint of the lyrics file and the Internet Archive snapshot confirmation.",
+   "date": "2026-12-03",
+   "sha256": "3343bbbf2b5cf39efbd7da45a2473a2098dc7a0ccc8f528eb0ab47f0a29c6735",
+   "hashCapturedUTC": "2026-12-03T14:20:06Z",
+   "commit": "734285a",
+   "wayback": "https://web.archive.org/web/20261203141952/https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative",
+   "evidence": [
+    "RECEIPTS-Song-01-2026-12-03.psv"
+   ],
+   "url": "/assets/evidence/RECEIPTS-Song-01-2026-12-03.psv"
   }
  ]
 }
