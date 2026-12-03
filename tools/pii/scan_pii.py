@@ -1,3 +1,4 @@
+# CANONICAL — do not edit without updating the corpus manifest
 #!/usr/bin/env python3
 # A Mirror of My Becoming™ — Ship 14: Quartermaster™
 # SPDX-License-Identifier: AGPL-3.0-or-later

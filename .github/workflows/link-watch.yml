@@ -1,0 +1,1 @@
+{"name":"link-watch","on":{"schedule":[{"cron":"17 11 * * *"}],"workflow_dispatch":{}},"jobs":{"check":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4","with":{"ref":"blue"}},{"run":"python3 tools/check_links.py r/links.txt"}]}}}
