@@ -21,12 +21,8 @@ package-lock.json
 
 # Ignore files created by MacOS
 .DS_Store
-*.pdf
 files/
 *.txt
-AWS_Fundamentals_ML_AI_EvelynCaro_2026-06-08.pdf
-ComputerHardwareBasicsUpdate20260126-33-ioi01d.pdf
-OperatingSystemsBasicsUpdate20260126-31-vs58m5.pdf
 google analytics Measurement ID (G-WV5JKK585K).txt
 *.sh
 
@@ -36,23 +32,17 @@ google analytics Measurement ID (G-WV5JKK585K).txt
 # the guard blocklist ships with the repo (*.txt was ignoring it)
 !tools/guard-blocklist.txt
 
-# cert pdfs: re-include — root *.pdf rule was silently skipping new certificates (found 2026-10-26)
-!assets/certificates/*.pdf
 
 # robots.txt must ship (SEO layer 2026-10-26; same failure class as the cert pdf)
 !robots.txt
 
 # audit PDFs must ship — scoped re-include (same failure class as the cert pdf and robots.txt)
-!assets/audits/*.pdf
 
-# white-paper PDFs must ship — scoped re-include (audit No. 5, item O1: the root *.pdf rule silently skipped every paper PDF — same failure class as the cert pdf and robots.txt)
-!white-papers/*/*.pdf
 
 *.bak-*
 MIRROR_LOG.md
 
 # the-record-audited: re-include audit PDF (owner ruling 2026-10-29 — same filename, overwrite in place, re-issues must auto-track)
-!the-record-audited/*.pdf
 *.bundle
 *.bundle.*
 *.rtfd/
