@@ -218,5 +218,13 @@
         }
       ]
     }
+  },
+  "neuroplasticize-two-week-estimate": {
+    "id": "neuroplasticize-two-week-estimate",
+    "title": "Neuroplasticize™: The Two-Week Estimate",
+    "doi": "10.5281/zenodo.25076636",
+    "status": "LIVE",
+    "date": "2026-12-10",
+    "pdf": "white-papers/Neuroplasticize_Two-Week-Estimate_White-Paper_2026-12-10.pdf"
   }
 }
