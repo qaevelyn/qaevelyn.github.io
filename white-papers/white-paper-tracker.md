@@ -50,6 +50,13 @@ author_profile: true
 | 7 | [Enhancement Not Replacement: What Limitless Got Wrong About the Pill™](/white-papers/enhancement-not-replacement/) | 2026-10-12 |
 | 8 | [The Class of the Prep Sheet™](/white-papers/the-class-of-the-prep-sheet/) | 2026-10-24 |
 
+### Series IV — Practice Applied to Itself (2)
+
+| # | Paper | Series position | Published |
+| --- | --- | --- | --- |
+| 19 | [NIST AI RMF Mapping for EvidenceFlow™](https://doi.org/10.5281/zenodo.24682686) | Verbatim cross-references from shipped artifacts to Govern/Map/Measure/Manage subcategories | 2026-11-27 |
+| 20 | [Neuroplasticize™: The Two-Week Estimate](https://doi.org/10.5281/zenodo.25076637) | The fail-closed evidence practice applied to itself; the 808/1000 receipt | 2026-12-10 |
+
 ### Retired (1)
 | Paper | Status |
 | --- | --- |
