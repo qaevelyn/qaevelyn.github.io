@@ -200,6 +200,18 @@
           img: '/assets/certificates/comptia-a-certification.png',
           kind: 'badge' }
       ]
+    },
+  {
+      title: 'Per Scholas - AWS re/Start',
+      intro: 'AWS-track graduation September 9, 2026 - certificate on the site, not on Credly',
+      items: [
+        { name: 'AWS re/Start Graduation Certificate - Per Scholas (Cohort 2026-RTT-41)',
+          issuer: 'Per Scholas - National Capital Region',
+          href: '/assets/certificates/per-scholas-aws-restart-graduation-certificate-2026-09-09.png',
+          date: '2026-09-09',
+          img: '/assets/certificates/per-scholas-aws-restart-graduation-certificate-2026-09-09.png',
+          kind: 'cert' }
+      ]
     }
 ];
 
