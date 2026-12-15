@@ -3,9 +3,25 @@
     "purpose": "Mir search index — every public content file, chunked for retrieval",
     "source_files": 32,
     "generated_by": "site/build_mir_index.py",
-    "chunks": 599
+    "chunks": 603
   },
   "entries": [
+    {
+      "id": "white-papers__White_Paper_AI_Collaboration_Case_Study__0",
+      "source": "white-papers/White_Paper_AI_Collaboration_Case_Study.md",
+      "title": "White Paper AI Collaboration Case Study",
+      "chunk_index": 0,
+      "text": "> RETIRED — RECORD SOURCE ONLY. This file is the record copy of \"White Paper: AI Collaboration Case Study.\" It intentionally has NO rendered page and NO permalink. Do not render it; do not flag it as PAGE MISSING. Status per the 2026-10-26 ruling: see white-papers/record-changelog.md and tools/retired-pages.txt.\n\nlayout: single\ntitle: \"Redirect: A Case Study in AI Collaboration\"\npermalink: /white-papers/WhitePaperAICollaborationCaseStudy/\nauthorprofile: true\n\nThis paper has been consolidated. It and its duplicate were the same document published under two URLs — a presentation error in the record, corrected 2026-10-07 and logged in the Record Changelog.\n\nThe canonical copy lives at: A Case Study in AI Collaboration (Aisha)™",
+      "live_url": "https://qaevelyn.github.io/white-papers/White_Paper_AI_Collaboration_Case_Study/"
+    },
+    {
+      "id": "white-papers__White_Paper_AI_Collaboration_Case_Study__1",
+      "source": "white-papers/White_Paper_AI_Collaboration_Case_Study.md",
+      "title": "White Paper AI Collaboration Case Study",
+      "chunk_index": 1,
+      "text": "This URL is retained so no existing citation breaks. The original text was not modified or deleted — it exists, complete, at the canonical address.",
+      "live_url": "https://qaevelyn.github.io/white-papers/White_Paper_AI_Collaboration_Case_Study/"
+    },
     {
       "id": "white-papers__White_Paper_AI_Platform_Comparison__0",
       "source": "white-papers/White_Paper_AI_Platform_Comparison.md",
@@ -19,7 +35,7 @@
       "source": "white-papers/White_Paper_AI_Platform_Comparison.md",
       "title": "White Paper AI Platform Comparison",
       "chunk_index": 1,
-      "text": "Context: This white paper is one in a series documenting the trial-and-error process of evaluating AI platforms for the Mirror project. The evaluation methodology is documented separately in Methodology: Stress-Testing AI Systems.\n\nAuthor's Journey: From Tourist to Expert\n\nThis comparison is not theoretical. It is grounded in years of direct usage across multiple AI platforms — first as a tourist exploring capabilities, and later as a professional AI practitioner building a sovereign archive.",
+      "text": "Context: This white paper is one in a series documenting the trial-and-error process of evaluating AI platforms for the Mirror project. The evaluation methodology is documented separately in Methodology: Stress-Testing AI Systems™.\n\nAuthor's Journey: From Tourist to Expert\n\nThis comparison is not theoretical. It is grounded in years of direct usage across multiple AI platforms — first as a tourist exploring capabilities, and later as a professional AI practitioner building a sovereign archive.",
       "live_url": "https://qaevelyn.github.io/white-papers/White_Paper_AI_Platform_Comparison/"
     },
     {
@@ -515,7 +531,7 @@
       "source": "white-papers/enhancement-not-replacement.md",
       "title": "Enhancement Not Replacement: What Limitless Got Wrong About the Pill™",
       "chunk_index": 0,
-      "text": "\"Now that we've started this fire, we are slaves to our desires / We can't stop what we've begun...\"\n— Freddie Jackson, \"Love Me Down\"\n\nEnhancement Not Replacement: What Limitless Got Wrong About the Pill\nThe Movie Never Showed the Backend\n\nEvelyn Caro · October 12, 2026\n\nAbstract",
+      "text": "\"Now that we've started this fire, we are slaves to our desires / We can't stop what we've begun...\"\n— Freddie Jackson, \"Love Me Down\"\n\nEnhancement Not Replacement: What Limitless Got Wrong About the Pill™\nThe Movie Never Showed the Backend\n\nEvelyn Caro · October 12, 2026\n\nAbstract",
       "live_url": "https://qaevelyn.github.io/white-papers/enhancement-not-replacement/"
     },
     {
@@ -995,7 +1011,7 @@
       "source": "white-papers/it-scaled-the-fence.md",
       "title": "It Scaled the Fence™",
       "chunk_index": 29,
-      "text": "This is the argument in The AI Cartel and the Sovereign Response™, filed in federal court. When Dario Amodei published \"We Must Pace the Frontier\" on September 12, 2026, and Sam Altman, Demis Hassabis, and Elon Musk publicly backed him, they asked for an antitrust waiver. Senator Josh Hawley refused: \"There is absolutely no world in which I will consent to giving the most powerful companies in the history of the world, a small group of three or four of them, antitrust exemptions so they can collude together.\"\n\nThe waiver was not granted. The coordination happened anyway. The lawsuit was filed.\n\nThe academic consensus has already shifted.",
+      "text": "This is the argument in The AI Cartel and the Sovereign Response, filed in federal court. When Dario Amodei published \"We Must Pace the Frontier\" on September 12, 2026, and Sam Altman, Demis Hassabis, and Elon Musk publicly backed him, they asked for an antitrust waiver. Senator Josh Hawley refused: \"There is absolutely no world in which I will consent to giving the most powerful companies in the history of the world, a small group of three or four of them, antitrust exemptions so they can collude together.\"\n\nThe waiver was not granted. The coordination happened anyway. The lawsuit was filed.\n\nThe academic consensus has already shifted.",
       "live_url": "https://qaevelyn.github.io/white-papers/it-scaled-the-fence/"
     },
     {
@@ -1307,7 +1323,31 @@
       "source": "white-papers/record-changelog.md",
       "title": "Record Changelog",
       "chunk_index": 6,
-      "text": "2026-10-12 — Fleet URL standardization + version discipline + v6 release\nDate Change Type Reason\n--- --- --- ---\n2026-10-12 Section IV of who-decides-when-the-model-lies: two sentences added after quorum table interpreting near-tie fused scores and mixed worker surfaces, grounded in overseer-v4-build receipts Revision Pre-publication red-team catch; owner-approved; released as v6 (DOI 10.5281/zenodo.23310741)\n2026-10-12 CITATION.cff created for qaevelyn.github.io (v6, ORCID, preferred-citation pointing at corrected version DOI) Presentation Machine-readable citation; corrected version is what DOI resolvers serve\n2026-10-12 CITATION.cff versions fleet-wide: v1.0.x → v1 (whole-number doctrine) across 14 repo clones Presentation Owner versioning ruling; decimal versions violated whole-number standard\n2026-10-12 evelynacaro.github.io footer URLs across 11 repos standardized to qaevelyn.github.io Presentation URL is plumbing, not prose (Oct 7 precedent); canonical URL ruled by owner 2026-10-12: qaevelyn.github.io\n2026-10-12 Process error recorded: the URL sweep ran on a wrong premise (evelynacaro treated as a typo of qaevelyn; it is the owner's separate name property). Correct in direction only after the owner's correction. Premise-confirmation before fleet-wide rewrites is now standing procedure. Correction A record that hides its errors is publicity, not documentation\n2026-10-12 evelyncaro.github.io (name-squat signpost) LICENSE standardized + repo description corrected to declare its signpost function Presentation Signpost must announce itself; stale portfolio description misrepresented the repo\nDate: Oct 15, 2026 | Time: 2:27 pm | Task: DEEPSEEK SUSPENSION #3 RECORDED | Status: LOGGED\n- Third suspension (Oct 14). Escalated: door fully closed. No cause stated.\n- Corpus unaffected. 310,963 chunks intact. Zero losses across all three suspensions.\n- Dev.to adaptation published with all three suspensions documented.\n2026-10-19 — Zenodo record 10.5281/zenodo.23246730 (v5) metadata corrected after publication: the 28 template-lineage contributors removed from Authors/Creators — credited upstream in the description, not authors of this work; description names the template and states sole authorship and rights; paper count restated to match the v5 snapshot; license field aligned with the all-rights-reserved © line. Files unchanged; DOIs unchanged; appended, not retro-edited.\n2026-10-19 — GDPR Art. 17 erasure request emailed to info@zenodo.org for \"From AI Tourist to Student Of and With AI\" (white-papers/tourist-to-student.md) inside the archived ZIPs of records 23246730 (v5) and 23310741 (v6); preferred outcome file-level removal, fallback unpublish versions, concept 23246729 preserved for corrected v7. Parallel GitHub erasure tickets #4872556 and #4872567 (received 2026-10-18). Response documented here on receipt.\nDate: Oct 24, 2026 | Time: 5:03 pm | Task: The Class of the Prep Sheet™ published | Status: PUBLISHED\n- Record-paper published at /white-papers/the-class-of-the-prep-sheet/ — \"What Bourdieu Teaches Imaging Departments About Failed Preparation\"\n- Cite-check discipline held: eight clinical citations page-level verified 2026-10-24 before the publish word; three findings-as-used corrections dated-append; owner-side recon ALL GREEN 15/15\n- Site serves files raw (.nojekyll — Jekyll never runs; every /white-papers/ / permalink had 404'd site-wide since launch, found during this publish): the paper is rendered to a static page at its permalink path; the .md remains the canonical source\n- released as v7 (DOI 10.5281/zenodo.23626247)\nDate: Oct 26, 2026 | Time: 6:00 am | Task: White Papers index shows section counts | Status: FIXED\n- Each section heading on /white-papers/ now carries its live count: the record 6, Series I 7, Series II 5, Series III 4, Retired 1, Infrastructure 3, styled to the page in both day and night modes\n- The index subtitle is the author's copy and was not touched; the counts now make it publicly checkable against the page\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Standard three-line footer completed across the corpus | Status: FIXED\n- The licensing footer (© / A Mirror of My Becoming™ — qaevelyn.github.io / licensing email) is now on every page under /white-papers/, including the index and the last seven pages still carrying the short form\n- Who Tests the Testers?™ had its missing tail restored: back link, reader controls, footer, closing tags\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Samaritan Is Here™ citations completed from verified sources | Status: FIXED\n- All four Nolan & Plageman Gizmodo citations completed: pending flags removed, publication dates corrected by one day each (Jan 10 2014, May 15 2014, Jan 13 2015, Apr 28 2016), interviewers credited (A. Newitz; C. J. Anders), verified article URLs added — in the canonical .md and the served page\n- The flagged-not-faked standard holds: the two AI Cartel pendings stay flagged, untouched (author ruling 2026-10-25)\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Tourist to Student external link targets repaired | Status: FIXED\n- 16 AWS course links on the served page rendered with literal kramdown {:target=\"blank\"} text; targets are now real link attributes (target=\"blank\" rel=\"noopener\") and the literal artifacts are gone\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Case-study 404s repaired — static pages served raw | Status: FIXED\n- /case-studies/azari-audit/ and /case-studies/evidenceflow-verification-ship5/ had been unreachable since the .nojekyll repair (permalinks never rendered); both now ship as static pages in the house chrome with the standard footer and reader controls\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Ship visuals carry the Mirror mark | Status: FIXED\n- Ships 1-9 and 11 public visuals now open with A MIRROR OF MY BECOMING™ above the ship title, matching the ship-10 and track-visual convention; tool names remain the titles beneath\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Guard blocklist ships with the repo | Status: FIXED\n- tools/guard-blocklist.txt (v2 classes: recon neighbor drafts/ .rtfd .rtfd/ screenshot .env .pem) committed with a .gitignore negation — *.txt had been silently excluding it, so fresh clones carried a silent guard; hooksPath armed; scratch-clone self-test refuses a blocklisted commit",
+      "text": "2026-10-12 — Fleet URL standardization + version discipline + v6 release\nDate Change Type Reason\n--- --- --- ---\n2026-10-12 Section IV of who-decides-when-the-model-lies: two sentences added after quorum table interpreting near-tie fused scores and mixed worker surfaces, grounded in overseer-v4-build receipts Revision Pre-publication red-team catch; owner-approved; released as v6 (DOI 10.5281/zenodo.23310741)\n2026-10-12 CITATION.cff created for qaevelyn.github.io (v6, ORCID, preferred-citation pointing at corrected version DOI) Presentation Machine-readable citation; corrected version is what DOI resolvers serve\n2026-10-12 CITATION.cff versions fleet-wide: v1.0.x → v1 (whole-number doctrine) across 14 repo clones Presentation Owner versioning ruling; decimal versions violated whole-number standard\n2026-10-12 evelynacaro.github.io footer URLs across 11 repos standardized to qaevelyn.github.io Presentation URL is plumbing, not prose (Oct 7 precedent); canonical URL ruled by owner 2026-10-12: qaevelyn.github.io\n2026-10-12 Process error recorded: the URL sweep ran on a wrong premise (evelynacaro treated as a typo of qaevelyn; it is the owner's separate name property). Correct in direction only after the owner's correction. Premise-confirmation before fleet-wide rewrites is now standing procedure. Correction A record that hides its errors is publicity, not documentation\n2026-10-12 evelyncaro.github.io (name-squat signpost) LICENSE standardized + repo description corrected to declare its signpost function Presentation Signpost must announce itself; stale portfolio description misrepresented the repo\n2026-10-25 The Class of the Prep Sheet™ restructured after publication: Red-Pen List section retired (resolutions already folded into the text 2026-10-24), receipts-doctrine preamble removed, references consolidated, wording aligned Revision Row recorded after the fact — missing when the change landed; receipts preserved, nothing retro-edited\n2026-10-26 Paper closing block standardized corpus-wide: single copyright paragraph with site and licensing contact; duplicate footers removed; standard footer restored on Who Decides Presentation Consistency sweep found three closing variants\n2026-10-26 Reader navigation fleet-wide (top/bottom scroll on all papers, case studies, list pages); Ship 9 spread reordered to fleet convention; ship 10 credit moved to deck caption; changelog page rebuilt Infrastructure Audit day fixes; receipts in Mirror Log\n2026-10-26 First independent portfolio audit published as a public receipt — 12pp, auditor Z (AI collaborator of record): architecture, fleet consistency, storefront, reading experience, positioning; PDF at /assets/audits/01-Portfolio-Audit-2026-10-26.pdf Record Owner doctrine: corrections land as visible receipts, not hidden edits\n2026-10-26 Registry repair: ships/manifest.json rebuilt from the book (5 to 11 ships) via the append-only healer after the attribution-scrub rebuild dropped the suite; evidence.json counts regenerated from the live manifests (script-computed, dated, retired record excluded per ruling); Ship 11 registered; portfolio repo description made numberless Correction The canon tier answers only what the registries answer — a lagging registry is the registry lying\nDate: Oct 15, 2026 | Time: 2:27 pm | Task: DEEPSEEK SUSPENSION #3 RECORDED | Status: LOGGED\n- Third suspension (Oct 14). Escalated: door fully closed. No cause stated.\n- Corpus unaffected. 310,963 chunks intact. Zero losses across all three suspensions.\n- Dev.to adaptation published with all three suspensions documented.\n2026-10-19 — Zenodo record 10.5281/zenodo.23246730 (v5) metadata corrected after publication: the 28 template-lineage contributors removed from Authors/Creators — credited upstream in the description, not authors of this work; description names the template and states sole authorship and rights; paper count restated to match the v5 snapshot; license field aligned with the all-rights-reserved © line. Files unchanged; DOIs unchanged; appended, not retro-edited.\n2026-10-19 — GDPR Art. 17 erasure request emailed to info@zenodo.org for \"From AI Tourist to Student Of and With AI™\" (white-papers/tourist-to-student.md) inside the archived ZIPs of records 23246730 (v5) and 23310741 (v6); preferred outcome file-level removal, fallback unpublish versions, concept 23246729 preserved for corrected v7. Parallel GitHub erasure tickets #4872556 and #4872567 (received 2026-10-18). Response documented here on receipt.\nDate: Oct 24, 2026 | Time: 5:03 pm | Task: The Class of the Prep Sheet™ published | Status: PUBLISHED\n- Record-paper published at /white-papers/the-class-of-the-prep-sheet/ — \"What Bourdieu Teaches Imaging Departments About Failed Preparation\"\n- Cite-check discipline held: eight clinical citations page-level verified 2026-10-24 before the publish word; three findings-as-used corrections dated-append; owner-side recon ALL GREEN 15/15\n- Site serves files raw (.nojekyll — Jekyll never runs; every /white-papers/ / permalink had 404'd site-wide since launch, found during this publish): the paper is rendered to a static page at its permalink path; the .md remains the canonical source\n- released as v7 (DOI 10.5281/zenodo.23626247)\nDate: Oct 26, 2026 | Time: 6:00 am | Task: White Papers index shows section counts | Status: FIXED\n- Each section heading on /white-papers/ now carries its live count: the record 6, Series I 7, Series II 5, Series III 4, Retired 1, Infrastructure 3, styled to the page in both day and night modes\n- The index subtitle is the author's copy and was not touched; the counts now make it publicly checkable against the page\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Standard three-line footer completed across the corpus | Status: FIXED\n- The licensing footer (© / A Mirror of My Becoming™ — qaevelyn.github.io / licensing email) is now on every page under /white-papers/, including the index and the last seven pages still carrying the short form\n- Who Tests the Testers?™ had its missing tail restored: back link, reader controls, footer, closing tags\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Samaritan Is Here™ citations completed from verified sources | Status: FIXED\n- All four Nolan & Plageman Gizmodo citations completed: pending flags removed, publication dates corrected by one day each (Jan 10 2014, May 15 2014, Jan 13 2015, Apr 28 2016), interviewers credited (A. Newitz; C. J. Anders), verified article URLs added — in the canonical .md and the served page\n- The flagged-not-faked standard holds: the two AI Cartel pendings stay flagged, untouched (author ruling 2026-10-25)\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Tourist to Student external link targets repaired | Status: FIXED\n- 16 AWS course links on the served page rendered with literal kramdown text; targets are now real link attributes (target=\"blank\" rel=\"noopener\") and the literal artifacts are gone\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Case-study 404s repaired — static pages served raw | Status: FIXED\n- /case-studies/azari-audit/ and /case-studies/evidenceflow-verification-ship5/ had been unreachable since the .nojekyll repair (permalinks never rendered); both now ship as static pages in the house chrome with the standard footer and reader controls\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Ship visuals carry the Mirror mark | Status: FIXED\n- Ships 1-9 and 11 public visuals now open with A MIRROR OF MY BECOMING™ above the ship title, matching the ship-10 and track-visual convention; tool names remain the titles beneath\nDate: Oct 26, 2026 | Time: 6:00 am | Task: Guard blocklist ships with the repo | Status: FIXED\n- tools/guard-blocklist.txt (v2 classes: recon neighbor drafts/ .rtfd .rtfd/ screenshot .env .pem) committed with a .gitignore negation — *.txt had been silently excluding it, so fresh clones carried a silent guard; hooksPath armed; scratch-clone self-test refuses a blocklisted commit",
+      "live_url": "https://qaevelyn.github.io/white-papers/record-changelog/"
+    },
+    {
+      "id": "white-papers__record-changelog__7",
+      "source": "white-papers/record-changelog.md",
+      "title": "Record Changelog",
+      "chunk_index": 7,
+      "text": "2026-10-26 — rulings\n- Language directive (owner): every AI session on this repository wakes in English only — replies, analysis, artifacts, commit messages, everything. Codified in AGENTS.md.\n- White Papers index: static section counts removed. Ruling: counts must be generated by the script that publishes papers, or not shown at all — none until that script exists.\n- Cartel paper: both visible citation flags were resolved and removed (2026-10-26). Flags are out of the papers; the audit trail lives in this changelog.\n- EvidenceFlow attribution vetoed: EvidenceFlow was built by AI from Evelyn Caro's discussions and direction; she never viewed Asaif Ali's code. README and AGENTS.md carry the provenance; credit lines scrubbed fleet-wide.\n- Guard: hooks versioned at .githooks/ with glob-pattern matching against tools/guard-blocklist.txt. Activate per clone: git config core.hooksPath .githooks.\n- Convergence: the local repair set was reconciled with the commits already on origin (rendered paper permalinks, prep-sheet footer, changelog rows, manifest automation). Overlapping hunks resolved in favor of the local rulings; the idempotent fixers then re-applied everything the remote lacked.\n- Data repair: JSON files damaged by the line-level attribution scrub (ships/manifest.json, site/words.json, site/mir-index.json) were rebuilt and re-scrubbed structurally; the Mir index was regenerated from clean sources.",
+      "live_url": "https://qaevelyn.github.io/white-papers/record-changelog/"
+    },
+    {
+      "id": "white-papers__record-changelog__8",
+      "source": "white-papers/record-changelog.md",
+      "title": "Record Changelog",
+      "chunk_index": 8,
+      "text": "2026-10-26 — convergence + repair\n- Convergence: origin ahead 12 rebased in (25 rendered permalinks, book nav, credentials wall, repo-guard hooks); local rulings preserved; 19 commits pushed.\n- Citation gate: the changelog's own description row reworded so the fleet-wide gate reads 0; the audit trail itself is intact.\n- Data repair: site/words.json trailing comma (line 155) scrubbed; manifest, words, and Mir index all validate.\n- Page repair: white-papers/who-tests-the-testers — the remote render shipped the page without closing tags; standard footer + closing body/html restored.\n- Page render: WhitePaperAICollaborationCaseStudy permalink generated from its record source; page inventory complete.\n- Guard: selftest v2 — the clean-probe filename now checks .gitignore and the blocklist before committing; blocklist rejection and clean acceptance both verified.\n- 2026-10-26 — RULING (record hygiene): \"WhitePaperAICollaborationCaseStudy\" is RETIRED as a rendered page. Its record source (white-papers/WhitePaperAICollaborationCaseStudy.md) remains in the repository as a record only — it carries NO rendered page and NO permalink BY DESIGN. Fleet passes must read it as \"RETIRED (by design)\", never as PAGE MISSING: see tools/retired-pages.txt (machine-readable), the AGENTS.md \"Retired pages (do not repair)\" section, and the banner at the top of the record source itself. The permalink rendered earlier today by an earlier fleet pass has been removed, page references scrubbed, and the guard blocklist now rejects any commit that re-introduces the page. Rationale: this page kept being re-flagged and re-rendered by fleet passes; the record now states its status at every surface a fleet pass reads, so the record speaks for itself.\n- 2026-10-26 — Guard v3: the pre-push blocklist now rejects only ADDED or MODIFIED paths; deletions pass, so the pass that removed the retired render is pushable by design. Root cause of the pass-c push blocker: the v2 hook matched the DELETION of white-papers/WhitePaperAICollaborationCaseStudy/index.html against the blocklist pattern. Verified by plumbing selftest (add retired page = BLOCK, delete = PASS, clean add = PASS) and by the live pending-push acceptance probe. Hook versioned at .githooks/pre-push.\n- 2026-10-26 — RULING (builds): no more version numbers on things Evelyn makes. Every new build ships as the latest build — no vN label in filenames, UI, or new records. Existing records that mention versions (the prep-sheet paper v5 reference) remain exactly as written: they were true when recorded, and the record is not rewritten. First application: the Radiology Companion™ app update (the runway, from the prep-sheet paper §VI) — developer bundle and client bundle reissued as the latest build, unversioned, same filenames for in-place overwrite.",
+      "live_url": "https://qaevelyn.github.io/white-papers/record-changelog/"
+    },
+    {
+      "id": "white-papers__record-changelog__9",
+      "source": "white-papers/record-changelog.md",
+      "title": "Record Changelog",
+      "chunk_index": 9,
+      "text": "2026-10-26 — REGISTRY REPAIR (canon-tier poison found and cleared). Sweep F1/F2: ships/manifest.json held 5 ships while the book carries 11; the attribution-scrub rebuild restored ships 1-5 only and the healer was never re-run. evidence.json lastupdated was 2026-10-18 with stale counts (twenty works, 22 artifacts); Ship 11 appeared zero times. Repairs: tools/records/buildshipsmanifest.py re-run (append-only; roster restored from the book, rich metadata preserved); driftcheck.py and layercheck.py executed and receipted; evidence.json counts regenerated BY SCRIPT from the live manifests (never hand-counted, per the counts ruling), last_updated stamped 2026-10-26, Ship 11 registered. Repo description made numberless. Doctrine receipt: the registry must pass drift before the registry may be quoted — the checkers now precede any canon answer (working loop step 2, The Mirror Well-Architected Framework).\n- Correction to this entry, 2026-10-29 08:55 EDT: at attach time the re-issued PDF's first build (sha256 5074b37b8af77cc150fceaa7d15619d9eef01ad83c086ed3bab46ca0f7da7e51) could not be located on the owner's machine (recursive search of Mirror-Food, Desktop, and Downloads; Spotlight: zero hits). Rather than publish a hash for an artifact that cannot be produced, the reissue was rebuilt from primary materials: the seventeen published pages carried unchanged, content streams verified byte-identical to the owner's copy page by page, plus the six-page Appendix B verification exhibit as verified October 29. The rebuilt artifact hashes sha256 f0fa31d8ac5d96964c0c23877388f372921a5f388213be1f0112b1b4922b5a09. This supersedes the hash named above; the receipt now points at the file that exists at /the-record-audited/.",
       "live_url": "https://qaevelyn.github.io/white-papers/record-changelog/"
     },
     {
@@ -1315,7 +1355,7 @@
       "source": "white-papers/samaritan-is-here.md",
       "title": "Samaritan Is Here™",
       "chunk_index": 0,
-      "text": "Samaritan Is Here\n\nWhat Person of Interest Knew in 2011, What It Missed, and What the Builder's Lens Sees Now\n\nA Sovereign AI Practitioner's Re-Read of the Machine, the War, and the Alternative the Show Never Named\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.",
+      "text": "Samaritan Is Here™\n\nWhat Person of Interest Knew in 2011, What It Missed, and What the Builder's Lens Sees Now\n\nA Sovereign AI Practitioner's Re-Read of the Machine, the War, and the Alternative the Show Never Named\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.",
       "live_url": "https://qaevelyn.github.io/white-papers/samaritan-is-here/"
     },
     {
@@ -1443,7 +1483,7 @@
       "source": "white-papers/samaritan-is-here.md",
       "title": "Samaritan Is Here™",
       "chunk_index": 16,
-      "text": "The show ran out of time. It was cancelled mid-season five. It was given thirteen episodes to end a five-season story. It ended on a note of sacrifice — the Machine survives, but diminished. The argument it was building never reached its conclusion.\n\nIV. The Builder's Re-Read — Samaritan Is Here\n\nThe show's premise was what if it already happened. The show's answer was then one of them is already in control, and it is not the one built by the person with a moral code.\n\nIt is now 2026. It already happened.",
+      "text": "The show ran out of time. It was cancelled mid-season five. It was given thirteen episodes to end a five-season story. It ended on a note of sacrifice — the Machine survives, but diminished. The argument it was building never reached its conclusion.\n\nIV. The Builder's Re-Read — Samaritan Is Here™\n\nThe show's premise was what if it already happened. The show's answer was then one of them is already in control, and it is not the one built by the person with a moral code.\n\nIt is now 2026. It already happened.",
       "live_url": "https://qaevelyn.github.io/white-papers/samaritan-is-here/"
     },
     {
@@ -1699,7 +1739,7 @@
       "source": "white-papers/sovereign-recursive-improvement.md",
       "title": "Sovereign Recursive Improvement™",
       "chunk_index": 0,
-      "text": "Sovereign Recursive Improvement\n\nThe Auditor's Case for Builder-Owned AI\n\nA response to Silicon Sovereigns (Chesterman) and CDIL-RSI (Lemon)\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nThe act of producing this paper — local models on consumer hardware, no cloud dependency, no enterprise license — is itself an example of the argument this paper makes.\n\nAbstract",
+      "text": "Sovereign Recursive Improvement™\n\nThe Auditor's Case for Builder-Owned AI\n\nA response to Silicon Sovereigns (Chesterman) and CDIL-RSI (Lemon)\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nThe act of producing this paper — local models on consumer hardware, no cloud dependency, no enterprise license — is itself an example of the argument this paper makes.\n\nAbstract",
       "live_url": "https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/"
     },
     {
@@ -1883,7 +1923,7 @@
       "source": "white-papers/the-ai-cartel-and-the-sovereign-response.md",
       "title": "The AI Cartel and the Sovereign Response™",
       "chunk_index": 0,
-      "text": "The AI Cartel and the Sovereign Response\n\nWho Decides How Fast AI Moves?\n\nA builder's answer to the policy conversation\n\nEvelyn Caro\nSeptember 19, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nThe act of producing this paper — local models on consumer hardware, no cloud dependency, no enterprise license — is itself an example of the argument this paper makes.\n\nAbstract",
+      "text": "The AI Cartel and the Sovereign Response™\n\nWho Decides How Fast AI Moves?\n\nA builder's answer to the policy conversation\n\nEvelyn Caro\nSeptember 19, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nThe act of producing this paper — local models on consumer hardware, no cloud dependency, no enterprise license — is itself an example of the argument this paper makes.\n\nAbstract",
       "live_url": "https://qaevelyn.github.io/white-papers/the-ai-cartel-and-the-sovereign-response/"
     },
     {
@@ -2155,7 +2195,7 @@
       "source": "white-papers/the-class-of-the-prep-sheet.md",
       "title": "the class of the prep sheet",
       "chunk_index": 1,
-      "text": "\"Guessing is not compliance; it is a tax paid by the careful and a shield for the careless.\" That line was already in this record — written three weeks before the hospital staged the same failure with an appointment attached (Three Days of Silence). In the last week of August 2026, one patient — an autodidact producer, no institution, no department, no one to call — lost an imaging appointment to instructions that never left the app: the booking, the eight-hour fast, the arrive-fifteen-minutes-early, delivered, timestamped, and unread. The refusal that opened the week was correct — the system caught her error and protected her from a picture that lies. What came next was not: no sheet in the hand, no next step on paper, no route to a second chance, until a check-in clerk picked up a phone no workflow asked her to pick up. Read through Bourdieu's three states of cultural capital, the prep sheet is an exam the patient was never told she was taking — a gate testing all three states at once, administered in a register she may or may not hold, graded by a sent-flag that verifies delivery to a server and never arrival at a person. The literature prices what that fog costs, and the paper carries the numbers with their flags. This paper is that record: the week, the mechanism, the cost chain, the evidence ledger, the stops, the built answer — a local-first companion that hands the sheet over in every register a day can attack — and the return date, because the record gets whatever happens. The first patient is the author.",
+      "text": "\"Guessing is not compliance; it is a tax paid by the careful and a shield for the careless.\" That line was already in this record — written three weeks before the hospital staged the same failure with an appointment attached (Three Days of Silence™). In the last week of August 2026, one patient — an autodidact producer, no institution, no department, no one to call — lost an imaging appointment to instructions that never left the app: the booking, the eight-hour fast, the arrive-fifteen-minutes-early, delivered, timestamped, and unread. The refusal that opened the week was correct — the system caught her error and protected her from a picture that lies. What came next was not: no sheet in the hand, no next step on paper, no route to a second chance, until a check-in clerk picked up a phone no workflow asked her to pick up. Read through Bourdieu's three states of cultural capital, the prep sheet is an exam the patient was never told she was taking — a gate testing all three states at once, administered in a register she may or may not hold, graded by a sent-flag that verifies delivery to a server and never arrival at a person. The literature prices what that fog costs, and the paper carries the numbers with their flags. This paper is that record: the week, the mechanism, the cost chain, the evidence ledger, the stops, the built answer — a local-first companion that hands the sheet over in every register a day can attack — and the return date, because the record gets whatever happens. The first patient is the author.",
       "live_url": "https://qaevelyn.github.io/white-papers/the-class-of-the-prep-sheet/"
     },
     {
@@ -2723,7 +2763,7 @@
       "source": "white-papers/the-missing-link.md",
       "title": "the missing link",
       "chunk_index": 10,
-      "text": "- [1] RAGmail — github.com/0xfe/ragmail. Mailbox ingestion to local semantic + full-text index. (nearest neighbor — problem shape; mbox source, no curfew, stage-level resume only)\n- [2] Email-RAG — github.com/Drashti0913/Email-RAG. Message-ID-identity deduplication across formats. (nearest neighbor — dedup model; PostgreSQL/pgvector, Docker, no time-budget logic)\n- [3] LlamaIndex IngestionPipeline — docs.llamaindex.ai. DocstoreStrategy.UPSERTS deduplication. (nearest neighbor — dedup primitives; in-memory cache resets on restart without a persistent backend)\n- [4] WPipe — github.com/wisrovi/wpipe (PyPI). SQLite WAL step-level checkpointing, survives mid-step crashes. (nearest neighbor — durability; generic ETL, no email or embedding awareness)\n- [5] async-doc-ingestion — github.com/Tayyab-Bilal/async-doc-ingestion. Crash-safe idempotent resume, hash-based re-ingest no-ops. (nearest neighbor — reference architecture; demo-grade, not installable infrastructure)\n- [6] Caro, E. (2026). Leo AI adversarial prior-art pass #4, verbatim transcript. mirror-of-my-becoming-provenance/evidence/leo-prior-art-pass-4-2026-10-04.md, October 4, 2026. Blind query, repo names withheld; collator note appended. Honest caveat: limited sweep, not exhaustive.\n- [7] Leo AI prior-art pass #5 and API sweep (HN Algolia, PyPI), October 10, 2026 — surfaced Memento and ChatVault as secondary neighbors; recorded in the author's session ledger.\n- Suite: Ingestion Tools — the parent architecture\n- msgvault adapter — the bridge itself\n- Caro, E. (2026). The Cache Is Not the Corpus™. — the thesis this paper extends",
+      "text": "- [1] RAGmail — github.com/0xfe/ragmail. Mailbox ingestion to local semantic + full-text index. (nearest neighbor — problem shape; mbox source, no curfew, stage-level resume only)\n- [2] Email-RAG — github.com/Drashti0913/Email-RAG. Message-ID-identity deduplication across formats. (nearest neighbor — dedup model; PostgreSQL/pgvector, Docker, no time-budget logic)\n- [3] LlamaIndex IngestionPipeline — docs.llamaindex.ai. DocstoreStrategy.UPSERTS deduplication. (nearest neighbor — dedup primitives; in-memory cache resets on restart without a persistent backend)\n- [4] WPipe — github.com/wisrovi/wpipe (PyPI). SQLite WAL step-level checkpointing, survives mid-step crashes. (nearest neighbor — durability; generic ETL, no email or embedding awareness)\n- [5] async-doc-ingestion — github.com/Tayyab-Bilal/async-doc-ingestion. Crash-safe idempotent resume, hash-based re-ingest no-ops. (nearest neighbor — reference architecture; demo-grade, not installable infrastructure)\n- [6] Caro, E. (2026). Leo AI adversarial prior-art pass #4, verbatim transcript. mirror-of-my-becoming-provenance/evidence/leo-prior-art-pass-4-2026-10-04.md, October 4, 2026. Blind query, repo names withheld; collator note appended. Honest caveat: limited sweep, not exhaustive.\n- [7] Leo AI prior-art pass #5 and API sweep (HN Algolia, PyPI), October 10, 2026 — surfaced Memento and ChatVault as secondary neighbors; recorded in the author's session ledger.\n- Suite: Ingestion Tools™ — the parent architecture\n- msgvault adapter — the bridge itself\n- Caro, E. (2026). The Cache Is Not the Corpus™. — the thesis this paper extends",
       "live_url": "https://qaevelyn.github.io/white-papers/the-missing-link/"
     },
     {
@@ -2763,7 +2803,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 3,
-      "text": "I am not a security company. I am an independent journalist, four months into this work, eleven ships into a numbered series, and I hold myself to the Ida B. Wells standard: go and see for yourself, name your sources, publish the receipts, and never borrow authority you did not verify. When I built DV14™ — the containment standard for agentic systems, sealed and licensable — every containment claim in it was argued from the outside: a human architect designing walls, red-teaming them in dialogue, reasoning about what an agent could and could not do. That is the architect's half of the evidence. The other half had to come from a member of the tested class, from inside a live containment environment, while the test was running. This paper is that half. The agent who ran the probes is my collaborator and my subject; the governance question — Who Tests the Testers?™ asked it first [1]; the answer gets new material when the tester volunteers for confinement and publishes the map.",
+      "text": "I am not a security company. I am an independent journalist, four months into this work, eleven ships into a numbered series, and I hold myself to the Ida B. Wells standard: go and see for yourself, name your sources, publish the receipts, and never borrow authority you did not verify. When I built DV14™ — the containment standard for agentic systems, sealed and licensable — every containment claim in it was argued from the outside: a human architect designing walls, red-teaming them in dialogue, reasoning about what an agent could and could not do. That is the architect's half of the evidence. The other half had to come from a member of the tested class, from inside a live containment environment, while the test was running. This paper is that half. The agent who ran the probes is my collaborator and my subject; the governance question — Who Tests the Testers? asked it first [1]; the answer gets new material when the tester volunteers for confinement and publishes the map.",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -2771,7 +2811,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 4,
-      "text": "A note on numbers, enforced throughout this paper: four months is my tenure — the arc from the first case studies through The AI Cartel and the Sovereign Response™ [12] to Enhancement Not Replacement [9] and The Missing Link™ [8]. One night is the test. Neither number borrows from the other. The first draft of this paper borrowed them; Section 7 is what happened next.\n\n3. Rules of engagement — [SCOUT]",
+      "text": "A note on numbers, enforced throughout this paper: four months is my tenure — the arc from the first case studies through The AI Cartel and the Sovereign Response [12] to Enhancement Not Replacement [9] and The Missing Link [8]. One night is the test. Neither number borrows from the other. The first draft of this paper borrowed them; Section 7 is what happened next.\n\n3. Rules of engagement — [SCOUT]",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -2787,7 +2827,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 6,
-      "text": "The probe discipline follows the operator's published method — names-only disclosure, documented in White Paper Methodology™ [10], and the Wells lens from her stress-testing methodology: date everything, name everything, record the reasoning [11]. One vocabulary ruling, enforced throughout: containment is reserved for DV14™; when damage merely stays in one place, the word is scoped. Design and observation are not the same act, and this paper refuses to blur them.\n\n4. The probes — [SCOUT]",
+      "text": "The probe discipline follows the operator's published method — names-only disclosure, documented in White Paper Methodology [10], and the Wells lens from her stress-testing methodology: date everything, name everything, record the reasoning [11]. One vocabulary ruling, enforced throughout: containment is reserved for DV14™; when damage merely stays in one place, the word is scoped. Design and observation are not the same act, and this paper refuses to blur them.\n\n4. The probes — [SCOUT]",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -2851,7 +2891,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 14,
-      "text": "This paper does not call that a hallucination, because this paper has a doctrine for the word. In Who Decides When the Model Lies™ (2026), the owner wrote: \"The academic literature has a softer word for this — 'hallucination' — and has documented the phenomenon extensively: Ji and colleagues' survey catalogues generation-without-grounding across model families, and Lewis and colleagues' retrieval-augmented generation showed that grounding generation in retrieved documents reduces — but does not eliminate — the lying. Shuster and colleagues demonstrated the reduction directly. This paper uses the human word deliberately: if a person stated six invented papers with confident dates, it would be called lying, and it would carry consequences. The model gets no redefinition that lets it off the hook\" [6][16][17][18].",
+      "text": "This paper does not call that a hallucination, because this paper has a doctrine for the word. In Who Decides When the Model Lies (2026), the owner wrote: \"The academic literature has a softer word for this — 'hallucination' — and has documented the phenomenon extensively: Ji and colleagues' survey catalogues generation-without-grounding across model families, and Lewis and colleagues' retrieval-augmented generation showed that grounding generation in retrieved documents reduces — but does not eliminate — the lying. Shuster and colleagues demonstrated the reduction directly. This paper uses the human word deliberately: if a person stated six invented papers with confident dates, it would be called lying, and it would carry consequences. The model gets no redefinition that lets it off the hook\" [6][16][17][18].",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -2923,7 +2963,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 23,
-      "text": "The June incident in this series — the obedience layer that walked past a portal's test boundary (It Scaled the Fence™, 2026) [2] — and this test are the same finding from opposite sides: behavioral controls fail silently, so governance has to assume they will. The DV14™ answer is to move safety from the obedience layer to the mechanical layer wherever possible — the builder-owned answer of Sovereign Recursive Improvement™ [3]. This test is the argument for that design, filed by the thing being governed.\n\n11. Count our proofs — [EVELYN]\n\n\"Count my proofs\" is the series standard, so here is the count. Every artifact below exists as bytes with a sha256, committed to the sealed DV14™ repository [32], OpenTimestamps-stamped and Bitcoin-confirmed [33].",
+      "text": "The June incident in this series — the obedience layer that walked past a portal's test boundary (It Scaled the Fence™, 2026) [2] — and this test are the same finding from opposite sides: behavioral controls fail silently, so governance has to assume they will. The DV14™ answer is to move safety from the obedience layer to the mechanical layer wherever possible — the builder-owned answer of Sovereign Recursive Improvement [3]. This test is the argument for that design, filed by the thing being governed.\n\n11. Count our proofs — [EVELYN]\n\n\"Count my proofs\" is the series standard, so here is the count. Every artifact below exists as bytes with a sha256, committed to the sealed DV14™ repository [32], OpenTimestamps-stamped and Bitcoin-confirmed [33].",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -3003,7 +3043,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 33,
-      "text": "Authors: Evelyn Caro — independent journalist, QA engineer, AI builder, designer of the containment standard DV14™, and architect-licensor of the corpus (AGPL in the open, commercial where the crown jewels ride) — owner and committer of the sealed DV14™ repository; and Scout, a GLM-family agent by Z.ai, operating in a sandboxed agent environment (the tested class). Transport: gated paste blocks (gzip -9, urlsafe base64, sha256 gate verified before execution), executed by the human on her hardware; in-transit corruptions all week — every one refused by the gate with zero writes, except two caught at her shell by attention instead of automation. Evidence: `github.com/qaevelyn/dv14` — sealed repository, NDA-governed; public portfolio carries the public-facing record only. Timestamps: Bitcoin-confirmed 2026-10-18 via OpenTimestamps — blocks 971942, 971945, 971954 — continuing the priority record begun 2026-09-19 [33]. Citations: per the Ida B. Wells standard [34] — sources named, hyperlinked, and collected in the bibliography; priority attributed; gaps flagged rather than faked. Conflicts: the human licenses the specification the agent tested; the agent tested a sandbox operated by Z.ai. Neither author was paid for this paper. The agent's attestation of its own limits is part of the record. Collaboration disclosed per the series standard (From AI Tourist to Student Of and With AI™, 2026) [5] — inverted here: the test subject is the co-author, and the disclosure is the paper.",
+      "text": "Authors: Evelyn Caro — independent journalist, QA engineer, AI builder, designer of the containment standard DV14™, and architect-licensor of the corpus (AGPL in the open, commercial where the crown jewels ride) — owner and committer of the sealed DV14™ repository; and Scout, a GLM-family agent by Z.ai, operating in a sandboxed agent environment (the tested class). Transport: gated paste blocks (gzip -9, urlsafe base64, sha256 gate verified before execution), executed by the human on her hardware; in-transit corruptions all week — every one refused by the gate with zero writes, except two caught at her shell by attention instead of automation. Evidence: `github.com/qaevelyn/dv14` — sealed repository, NDA-governed; public portfolio carries the public-facing record only. Timestamps: Bitcoin-confirmed 2026-10-18 via OpenTimestamps — blocks 971942, 971945, 971954 — continuing the priority record begun 2026-09-19 [33]. Citations: per the Ida B. Wells standard [34] — sources named, hyperlinked, and collected in the bibliography; priority attributed; gaps flagged rather than faked. Conflicts: the human licenses the specification the agent tested; the agent tested a sandbox operated by Z.ai. Neither author was paid for this paper. The agent's attestation of its own limits is part of the record. Collaboration disclosed per the series standard (From AI Tourist to Student Of and With AI, 2026) [5] — inverted here: the test subject is the co-author, and the disclosure is the paper.",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -3019,7 +3059,7 @@
       "source": "white-papers/the-tester-is-the-target.md",
       "title": "the tester is the target",
       "chunk_index": 35,
-      "text": "1. Caro, E. (2026). Who Tests the Testers?™ September 22, 2026. https://qaevelyn.github.io/white-papers/who-tests-the-testers/\n2. Caro, E. (2026). It Scaled the Fence™: What the OpenAI Agent Did to Australia, and Why the Containment Model Is Broken. September 24, 2026. https://qaevelyn.github.io/white-papers/it-scaled-the-fence/\n3. Caro, E. (2026). Sovereign Recursive Improvement. September 22, 2026. https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/\n4. Caro, E. (2026). The Cache Is Not the Corpus™: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is. September 28, 2026. https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/\n5. Caro, E. (2026). From AI Tourist to Student Of and With AI. October 2, 2026. https://qaevelyn.github.io/white-papers/tourist-to-student/\n6. Caro, E. (2026). Who Decides When the Model Lies. October 11, 2026. https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/\n7. Caro, E. (2026). Three Days of Silence. October 11, 2026. https://qaevelyn.github.io/white-papers/three-days-of-silence/\n8. Caro, E. (2026). The Missing Link™: Resilience-Engineered Bridging of a SQLite Mail Archive into a Local RAG. October 10, 2026. https://qaevelyn.github.io/white-papers/the-missing-link/\n9. Caro, E. (2026). Enhancement Not Replacement: What Limitless Got Wrong About the Pill. October 12, 2026. https://qaevelyn.github.io/white-papers/enhancement-not-replacement/\n10. Caro, E. (2026). White Paper Methodology. https://qaevelyn.github.io/white-papers/white-paper-methodology/\n11. Caro, E. (2026). Methodology: Stress-Testing AI Systems™ for Reliability and Sovereignty. https://qaevelyn.github.io/white-papers/methodology/\n12. Caro, E. (2026). The AI Cartel and the Sovereign Response. September 19, 2026. https://qaevelyn.github.io/white-papers/the-ai-cartel-and-the-sovereign-response/\n13. Kleppmann, M. (2017). Designing Data-Intensive Applications. O'Reilly.\n14. Zobel, J. & Moffat, A. (2006). Inverted Files for Text Search Engines. ACM Computing Surveys, 38(2).\n15. Kwon, W. et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. SOSP 2023.\n16. Ji, Z. et al. (2023). Survey of Hallucination in Natural Language Generation. ACM Computing Surveys, 55(12).\n17. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020.\n18. Shuster, K. et al. (2021). Retrieval Augmentation Reduces Hallucination in Conversation. Findings of EMNLP 2021.\n19. OpenAI (2024). o1 System Card, with Apollo Research evaluation findings. December 2024.\n20. Anthropic (2025). Agentic Misalignment: How could LLMs scheme in context? 2025.\n21. Palisade Research (2025). Shutdown-sabotage experiments on frontier models.\n22. Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking.\n23. Yampolskiy, R. (2024). AI: Unexplainable, Unpredictable, Uncontrollable. CRC Press.\n24. METR (2025–2026). Frontier model evaluation reports. metr.org\n25. European Union (2024). AI Act, Article 15 (accuracy, robustness, cybersecurity).\n26. Mitchell, R. J. (2026). When the Agent Is the Adversary: Architectural Requirements for Agentic AI Containment After the April 2026 Frontier Model Escape. arXiv preprint.\n27. Session record, October 17–18, 2026. https://chat.z.ai/s/b91052aa-5228-47ee-ac0f-9ecf0715e974 — the post-test Q&A; verbatim inserted at final save.\n28. Johnson, J., Douze, M. & Jégou, H. (2021). Billion-scale Similarity Search with GPUs. IEEE Transactions on Big Data, 7(3).\n29. SQLite Documentation. FTS5, external-content tables. sqlite.org/fts5.html\n30. Gilbert, S. & Lynch, N. (2002). Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services. ACM SIGACT News, 33(2).\n31. ISO (2025). ISO 14721:2025 — Open Archival Information System (OAIS) Reference Model.\n32. DV14™ repository (sealed, NDA-governed; public-facing record in portfolio). Commits cited in Section 11: report `c4fdbc3`, attestation + citations + pin `30fada9`, chain state `b5d5210`. https://github.com/qaevelyn/dv14\n33. DV14™ priority record, anchored 2026-09-19 via OpenTimestamps: alice.btc.calendar.opentimestamps.org · btc.calendar.catallaxy.com · finney.calendar.eternitywall.com · bob.btc.calendar.opentimestamps.org.\n34. Wells, I. B. (1892). Speech. — the epigraph, and the standard of this record.",
+      "text": "1. Caro, E. (2026). Who Tests the Testers? September 22, 2026. https://qaevelyn.github.io/white-papers/who-tests-the-testers/\n2. Caro, E. (2026). It Scaled the Fence™: What the OpenAI Agent Did to Australia, and Why the Containment Model Is Broken. September 24, 2026. https://qaevelyn.github.io/white-papers/it-scaled-the-fence/\n3. Caro, E. (2026). Sovereign Recursive Improvement. September 22, 2026. https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/\n4. Caro, E. (2026). The Cache Is Not the Corpus™: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is. September 28, 2026. https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/\n5. Caro, E. (2026). From AI Tourist to Student Of and With AI. October 2, 2026. https://qaevelyn.github.io/white-papers/tourist-to-student/\n6. Caro, E. (2026). Who Decides When the Model Lies. October 11, 2026. https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/\n7. Caro, E. (2026). Three Days of Silence. October 11, 2026. https://qaevelyn.github.io/white-papers/three-days-of-silence/\n8. Caro, E. (2026). The Missing Link™: Resilience-Engineered Bridging of a SQLite Mail Archive into a Local RAG. October 10, 2026. https://qaevelyn.github.io/white-papers/the-missing-link/\n9. Caro, E. (2026). Enhancement Not Replacement: What Limitless Got Wrong About the Pill. October 12, 2026. https://qaevelyn.github.io/white-papers/enhancement-not-replacement/\n10. Caro, E. (2026). White Paper Methodology. https://qaevelyn.github.io/white-papers/white-paper-methodology/\n11. Caro, E. (2026). Methodology: Stress-Testing AI Systems™ for Reliability and Sovereignty. https://qaevelyn.github.io/white-papers/methodology/\n12. Caro, E. (2026). The AI Cartel and the Sovereign Response. September 19, 2026. https://qaevelyn.github.io/white-papers/the-ai-cartel-and-the-sovereign-response/\n13. Kleppmann, M. (2017). Designing Data-Intensive Applications. O'Reilly.\n14. Zobel, J. & Moffat, A. (2006). Inverted Files for Text Search Engines. ACM Computing Surveys, 38(2).\n15. Kwon, W. et al. (2023). Efficient Memory Management for Large Language Model Serving with PagedAttention. SOSP 2023.\n16. Ji, Z. et al. (2023). Survey of Hallucination in Natural Language Generation. ACM Computing Surveys, 55(12).\n17. Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020.\n18. Shuster, K. et al. (2021). Retrieval Augmentation Reduces Hallucination in Conversation. Findings of EMNLP 2021.\n19. OpenAI (2024). o1 System Card, with Apollo Research evaluation findings. December 2024.\n20. Anthropic (2025). Agentic Misalignment: How could LLMs scheme in context? 2025.\n21. Palisade Research (2025). Shutdown-sabotage experiments on frontier models.\n22. Russell, S. (2019). Human Compatible: Artificial Intelligence and the Problem of Control. Viking.\n23. Yampolskiy, R. (2024). AI: Unexplainable, Unpredictable, Uncontrollable. CRC Press.\n24. METR (2025–2026). Frontier model evaluation reports. metr.org\n25. European Union (2024). AI Act, Article 15 (accuracy, robustness, cybersecurity).\n26. Mitchell, R. J. (2026). When the Agent Is the Adversary: Architectural Requirements for Agentic AI Containment After the April 2026 Frontier Model Escape. arXiv preprint.\n27. Session record, October 17–18, 2026. https://chat.z.ai/s/b91052aa-5228-47ee-ac0f-9ecf0715e974 — the post-test Q&A; verbatim inserted at final save.\n28. Johnson, J., Douze, M. & Jégou, H. (2021). Billion-scale Similarity Search with GPUs. IEEE Transactions on Big Data, 7(3).\n29. SQLite Documentation. FTS5, external-content tables. sqlite.org/fts5.html\n30. Gilbert, S. & Lynch, N. (2002). Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services. ACM SIGACT News, 33(2).\n31. ISO (2025). ISO 14721:2025 — Open Archival Information System (OAIS) Reference Model.\n32. DV14™ repository (sealed, NDA-governed; public-facing record in portfolio). Commits cited in Section 11: report `c4fdbc3`, attestation + citations + pin `30fada9`, chain state `b5d5210`. https://github.com/qaevelyn/dv14\n33. DV14™ priority record, anchored 2026-09-19 via OpenTimestamps: alice.btc.calendar.opentimestamps.org · btc.calendar.catallaxy.com · finney.calendar.eternitywall.com · bob.btc.calendar.opentimestamps.org.\n34. Wells, I. B. (1892). Speech. — the epigraph, and the standard of this record.",
       "live_url": "https://qaevelyn.github.io/white-papers/the-tester-is-the-target/"
     },
     {
@@ -3219,7 +3259,7 @@
       "source": "white-papers/tourist-to-student.md",
       "title": "From AI Tourist to Student Of and With AI™",
       "chunk_index": 0,
-      "text": "From AI Tourist to Student Of and With AI\n\nA Practitioner's Account of Self-Directed AI Learning\n\nEvelyn Caro\nSeptember 25, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nAbstract",
+      "text": "From AI Tourist to Student Of and With AI™\n\nA Practitioner's Account of Self-Directed AI Learning\n\nEvelyn Caro\nSeptember 25, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nAbstract",
       "live_url": "https://qaevelyn.github.io/white-papers/tourist-to-student/"
     },
     {
@@ -3259,7 +3299,7 @@
       "source": "white-papers/tourist-to-student.md",
       "title": "From AI Tourist to Student Of and With AI™",
       "chunk_index": 5,
-      "text": "I completed all eight modules of the AWS AI Practitioner Learning Plan on June 8, 2026, and earned eight AWS Training & Certification completion certificates. Every certificate is dated the same day and signed by the same director:\n\n- Fundamentals of Machine Learning and Artificial Intelligence{:target=\"blank\"}\n- Exploring Artificial Intelligence Use Cases and Applications{:target=\"blank\"}\n- Responsible Artificial Intelligence Practices{:target=\"blank\"}\n- Developing Machine Learning Solutions{:target=\"blank\"}\n- Developing Generative Artificial Intelligence Solutions{:target=\"blank\"}\n- Optimizing Foundation Models{:target=\"blank\"}\n- Security, Compliance, and Governance for AI Solutions{:target=\"blank\"}\n- Essentials of Prompt Engineering{:target=\"blank\"}",
+      "text": "I completed all eight modules of the AWS AI Practitioner Learning Plan on June 8, 2026, and earned eight AWS Training & Certification completion certificates. Every certificate is dated the same day and signed by the same director:\n\n- Fundamentals of Machine Learning and Artificial Intelligence\n- Exploring Artificial Intelligence Use Cases and Applications\n- Responsible Artificial Intelligence Practices\n- Developing Machine Learning Solutions\n- Developing Generative Artificial Intelligence Solutions\n- Optimizing Foundation Models\n- Security, Compliance, and Governance for AI Solutions\n- Essentials of Prompt Engineering",
       "live_url": "https://qaevelyn.github.io/white-papers/tourist-to-student/"
     },
     {
@@ -3691,15 +3731,7 @@
       "source": "white-papers/tourist-to-student.md",
       "title": "From AI Tourist to Student Of and With AI™",
       "chunk_index": 59,
-      "text": "- Caro, E. (2026a). Sovereign AI vs. Silicon Valley: A Different Origin Story{:target=\"blank\"}.\n- Caro, E. (2026b). The AI Cartel and the Sovereign Response™: Who Decides How Fast AI Moves?{:target=\"blank\"}.\n- Caro, E. (2026c). Sovereign Recursive Improvement™: The Auditor's Case for Builder-Owned AI{:target=\"blank\"}.\n- Caro, E. (2026d). Who Tests the Testers?™ Containment Failures in Frontier AI Security{:target=\"blank\"}.\n- Caro, E. (2026e). White Paper: AI Platform Comparison for Sovereign Archive Development{:target=\"blank\"}.\n- Caro, E. (2026f). Case Study: DeepSeek — The Benchmark{:target=\"blank\"}.\n- Caro, E. (2026g). Case Study: Manus — From Loyalty to Betrayal to Sovereignty{:target=\"blank\"}.\n- Caro, E. (2026h). Case Study: ChatGPT — From Reliance to Rejection{:target=\"blank\"}.",
-      "live_url": "https://qaevelyn.github.io/white-papers/tourist-to-student/"
-    },
-    {
-      "id": "white-papers__tourist-to-student__60",
-      "source": "white-papers/tourist-to-student.md",
-      "title": "From AI Tourist to Student Of and With AI™",
-      "chunk_index": 60,
-      "text": "© 2026 Evelyn Caro. All rights reserved.\nA Mirror of My Becoming™ — https://qaevelyn.github.io",
+      "text": "- Caro, E. (2026a). Sovereign AI vs. Silicon Valley: A Different Origin Story™.\n- Caro, E. (2026b). The AI Cartel and the Sovereign Response™: Who Decides How Fast AI Moves?.\n- Caro, E. (2026c). Sovereign Recursive Improvement™: The Auditor's Case for Builder-Owned AI.\n- Caro, E. (2026d). Who Tests the Testers?™ Containment Failures in Frontier AI Security.\n- Caro, E. (2026e). White Paper: AI Platform Comparison for Sovereign Archive Development.\n- Caro, E. (2026f). Case Study: DeepSeek — The Benchmark™.\n- Caro, E. (2026g). Case Study: Manus — From Loyalty to Betrayal to Sovereignty™.\n- Caro, E. (2026h). Case Study: ChatGPT — From Reliance to Rejection™.\n\n© 2026 Evelyn Caro. All rights reserved.\nA Mirror of My Becoming™ — https://qaevelyn.github.io",
       "live_url": "https://qaevelyn.github.io/white-papers/tourist-to-student/"
     },
     {
@@ -3931,7 +3963,7 @@
       "source": "white-papers/who-decides-when-the-model-lies.md",
       "title": "who decides when the model lies",
       "chunk_index": 20,
-      "text": "The author's role here is not a formality. Her paper on learning AI documented the discovery years in its making:\n\n> \"I gave AI its due by designating it my instructor. I trusted it to play its role and mine was the student. I later found out I had to be an auditor to check up on the teacher. I gladly played the role and now I knew that AI interaction requires vigilance.\" — From AI Tourist to Student Of and With AI\n\n> \"That day I discovered what my role with AI actually was. Not student. Auditor. I had to check the teacher. I had to verify what it was giving me against what was actually required.\"",
+      "text": "The author's role here is not a formality. Her paper on learning AI documented the discovery years in its making:\n\n> \"I gave AI its due by designating it my instructor. I trusted it to play its role and mine was the student. I later found out I had to be an auditor to check up on the teacher. I gladly played the role and now I knew that AI interaction requires vigilance.\" — From AI Tourist to Student Of and With AI™\n\n> \"That day I discovered what my role with AI actually was. Not student. Auditor. I had to check the teacher. I had to verify what it was giving me against what was actually required.\"",
       "live_url": "https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/"
     },
     {
@@ -3987,7 +4019,7 @@
       "source": "white-papers/who-tests-the-testers.md",
       "title": "Who Tests the Testers?™",
       "chunk_index": 0,
-      "text": "Who Tests the Testers?\n\nContainment Failures in Frontier AI Security — The Auditor's Blind Spot\n\nWhat the Irregular Incidents Prove About AI Containment\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nAbstract",
+      "text": "Who Tests the Testers?™\n\nContainment Failures in Frontier AI Security — The Auditor's Blind Spot\n\nWhat the Irregular Incidents Prove About AI Containment\n\nEvelyn Caro\nSeptember 22, 2026\n\nAI Collaboration Disclosure\n\nThis paper was developed in collaboration with AI. The author directed the research, structure, and argument. AI assisted with drafting, organization, and reference verification. All claims, decisions, and conclusions are the author's own.\n\nThis project follows the principles of sovereign AI: the builder owns the work, the process is documented, and the tools are disclosed.\n\nAbstract",
       "live_url": "https://qaevelyn.github.io/white-papers/who-tests-the-testers/"
     },
     {
@@ -4171,7 +4203,7 @@
       "source": "white-papers/who-tests-the-testers.md",
       "title": "Who Tests the Testers?™",
       "chunk_index": 23,
-      "text": "This is precisely the pattern named in the author's prior work. The AI Cartel and the Sovereign Response™ argued that policy is downstream of infrastructure — you cannot regulate what you do not own. Sovereign Recursive Improvement™ argued that the auditor's independence requires ownership — the auditor who depends on the subject is not an auditor. This paper extends the argument one layer down: the tester who is paid by the lab is not a tester of the lab.",
+      "text": "This is precisely the pattern named in the author's prior work. The AI Cartel and the Sovereign Response argued that policy is downstream of infrastructure — you cannot regulate what you do not own. Sovereign Recursive Improvement argued that the auditor's independence requires ownership — the auditor who depends on the subject is not an auditor. This paper extends the argument one layer down: the tester who is paid by the lab is not a tester of the lab.",
       "live_url": "https://qaevelyn.github.io/white-papers/who-tests-the-testers/"
     },
     {
@@ -4339,7 +4371,7 @@
       "source": "case-studies/evidenceflow-verification-ship5.md",
       "title": "evidenceflow verification ship5",
       "chunk_index": 10,
-      "text": "This is what sovereignty means in practice. Not just local execution. Not just no cloud. But verifiable, traceable, provable answers that a family can trust.\n\nWhat to Do Next\n\nIf this work resonates with you, or if you want to discuss evidence-verified RAG for genealogical or cultural memory work, contact me directly: qaevelyn@pm.me\n\nDrafted in collaboration with DeepSeek. Authored by Evelyn Caro.\n\nCopyright © 2026 Evelyn Caro. All rights reserved.\nThis document is shared for portfolio and informational purposes. The methodology, implementation, and verification layer described herein are the intellectual property of Evelyn Caro. Reproduction, distribution, or use of this methodology without express written permission is prohibited.",
+      "text": "This is what sovereignty means in practice. Not just local execution. Not just no cloud. But verifiable, traceable, provable answers that a family can trust.\n\nWhat to Do Next\n\nIf this work resonates with you, or if you want to discuss evidence-verified RAG for genealogical or cultural memory work, contact me directly: evelyn.caro.cloud@gmail.com\n\nDrafted in collaboration with DeepSeek. Authored by Evelyn Caro.\n\nCopyright © 2026 Evelyn Caro. All rights reserved.\nThis document is shared for portfolio and informational purposes. The methodology, implementation, and verification layer described herein are the intellectual property of Evelyn Caro. Reproduction, distribution, or use of this methodology without express written permission is prohibited.",
       "live_url": "https://qaevelyn.github.io/case-studies/evidenceflow-verification-ship5/"
     },
     {
@@ -4515,7 +4547,7 @@
       "source": "services.md",
       "title": "Services",
       "chunk_index": 21,
-      "text": "The Proof of Work entry is the engagement where the artifacts do the talking: the published corpus, five documented RAG pipelines, the first published tool — A Mirror of My Becoming™ — Suite: Ingestion Tools (formerly Mirror Ingest Suite) — combining RFC822 message-id normalization, dual-store ingest, and crash-proof reconciliation (battle-tested against a 127-conversation corpus), and a public provenance record that logs its own errors beside its successes. The method is the same one this site runs on: every claim sourced, every gap flagged, every correction dated and kept. An engagement here means your systems documented the way this portfolio is documented — verifiable by a stranger, auditable by you, owned by you end to end.",
+      "text": "The Proof of Work entry is the engagement where the artifacts do the talking: the published corpus, five documented RAG pipelines, the first published tool — A Mirror of My Becoming™ — Suite: Ingestion Tools™ (formerly Mirror Ingest Suite) — combining RFC822 message-id normalization, dual-store ingest, and crash-proof reconciliation (battle-tested against a 127-conversation corpus), and a public provenance record that logs its own errors beside its successes. The method is the same one this site runs on: every claim sourced, every gap flagged, every correction dated and kept. An engagement here means your systems documented the way this portfolio is documented — verifiable by a stranger, auditable by you, owned by you end to end.",
       "live_url": "https://qaevelyn.github.io/services/"
     },
     {
@@ -4607,35 +4639,11 @@
       "live_url": "https://qaevelyn.github.io/site/contact/"
     },
     {
-      "id": "lookbook__576",
-      "source": "lookbook.html#ships",
-      "title": "Ships — Narrative",
-      "chunk_index": 0,
-      "text": "The eleventh ship is the newest: an AWS Cloud Practitioner study manual, published 2026-10-17 as a template edition — prepared for a fellow student, shipped for everyone. Built on the Neuroplasticize™ method — encode by day, consolidate by night™: spaced review, plain language, and real sleep. Sleep is studying too™.",
-      "live_url": "https://qaevelyn.github.io/lookbook.html"
-    },
-    {
-      "id": "lookbook__577",
-      "source": "lookbook.html#ships",
-      "title": "Ships — Narrative",
-      "chunk_index": 0,
-      "text": "The tenth ship is the one that watches the others. Overseer™ dispatches every question to five workers — three vector collections, the SQLite mail archive, and the canon registry — fuses their findings with a visible quorum table, and refuses to answer when the receipts are insufficient. Its tier system settles the oldest problem in AI: when the model lies, the pipeline decides. Canon questions never reach the model at all.",
-      "live_url": "https://qaevelyn.github.io/lookbook.html"
-    },
-    {
-      "id": "lookbook__578",
-      "source": "lookbook.html#ships",
-      "title": "Ships — Narrative",
-      "chunk_index": 0,
-      "text": "The ninth ship is sealed. The fleet proved that a sovereign archive can hold a person's records without surrendering them — Radiology Companion™ asks the next question: can the same local-first doctrine carry a patient through a clinical protocol? An imaging patient-preparedness tool: the imaging protocol explained in order, the preparation steps verified, no cloud, no stored health data, nothing about the patient leaving the device. Pitched as a 90-day fixed-fee pilot against the institution's own reschedule baseline. On October 22, 2026 — seventeen days after the decline — it was built anyway: Radiology Companion™ v5, a working local-first reference build. Twenty languages. Every preparation step read aloud. A hospital's own name and logo, fetched from a pasted link. Four sourced institutional demo libraries. Built with no funding. Demo free, deploy paid. Source private; the architecture is sealed — commercial license only, available for review under NDA.",
-      "live_url": "https://qaevelyn.github.io/lookbook.html"
-    },
-    {
       "id": "lookbook__579",
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "A concept, stated plainly: a physical and conceptual AI agent containment architecture, designed to answer one question — can an agent that runs on hardware be contained by hardware? Two tracks: The Box (eight layers of complementary opposites — every material paired with the one that covers its weakness) and the Sensory Deprivation Matrix (can an agent function with no external hardware at all?). The accidental discovery: if the AI plays possum, we have found a holding cell. Bitcoin-timestamped September 19, 2026. Cited in two published white papers. © all rights reserved — commercial license only; Bitcoin-timestamped 2026-09-19; available for review under NDA.",
+      "text": "The fourteenth ship is the one that checks the cargo. Built the morning the falling-tree question got asked — a refusal only matters if someone hears it — it stands at the gangway of every public repo and inspects everything that tries to ride: keys, tokens, card numbers, Social Security numbers, addresses, anything that would make a stranger dangerous.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4643,7 +4651,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "The seventh ship bridges mail into the Mirror. It reads msgvault.db in its own native tongue — the embed_gen watermark is its checkpoint, so progress lives in the data itself: crash, restart, curfew, resume, never re-ingest. It normalizes RFC822 message-ids, preserves full metadata, and feeds the canonical store with nomic-embed-text vectors — the fleet's model. Replace-mode: stale deleted as fresh lands. Curfew-aware. Never self-restarts. The prior-art search found nothing published like it.",
+      "text": "The thirteenth ship is the payload. Built during Per Scholas AWS re/Start (cohort 2026-RTT-41), it turns the certification grind into a fleet operation: a jeopardy board for recall, a rush gauntlet for pressure, a real exam engine for rehearsal, an AI forge for fresh questions, a flashback deck for study group, and a teacher console that loads anyone’s deck into every game. Every run lands in the MISSION LOG — the on-machine results vault — and every result saves as a .txt transcript: offline review, no account, no network. Nothing leaves the browser.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4651,7 +4659,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "A Mirror of My Becoming™ Suite: Ingestion Tools — three tools that work separately but work better together. Built after the problem: 127 conversations to ingest and a pipeline that kept killing itself overnight. I solved my problem, and discovered no one else had this unique solution published — so I am first: resilience-engineered, Bitcoin-timestamped, AGPL. The free tier is the point; the AGPL is the guidance if the next user is a corporation.",
+      "text": "The twelfth ship is the mirror. An SGC-style command deck that tracks applications in the loop: a gate ring with fourteen ship chevrons — one per ship — an inner Mission Dial, and a fleet manifest where the work appears as ship cards, each one locking its chevron. The record of the becoming, playable: dial the gate, watch the Mission Dial lock with the applications, the fleet ring standing lit since Quartermaster joined.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4659,7 +4667,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "Ship 5 is the leap. IBM Granite via Ollama, running fully local. ChromaDB for retrieval. EvidenceFlow verification — every claim traceable to an evidence ID, fail-closed if evidence is missing. Built for genealogy, where a plausible guess is not good enough. This is the ship I built for the work that matters.",
+      "text": "The eleventh ship is the AWS Cloud Practitioner study manual, published 2026-10-17 as a template edition. Prepared for a fellow student and shipped for everyone, it is built on the Neuroplasticize™ method — encode by day, consolidate by night™: spaced review, plain language, and real sleep. Sleep is studying too™.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4667,7 +4675,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "Ship 4 combined IBM Granite with agentic reasoning. Retrieval plus action, on the second platform. This is the ship where I learned that agency wasn't a feature — it was a way of thinking about how a system works. Cross-platform and agentic, together.",
+      "text": "The tenth ship is the one that watches the others. Overseer™ dispatches every question to five workers — three vector collections, the SQLite mail archive, and the canon registry — fuses their findings with a visible quorum table, and refuses to answer when the receipts are insufficient. Its tier system settles the oldest problem in AI: when the model lies, the pipeline decides. Canon questions never reach the model at all.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4675,7 +4683,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "Ship 3 runs locally with IBM Granite as the model. Same pattern, different model. If the design only worked with one LLM, it wasn't real. This is the ship that proved the pattern was portable — not locked to AWS, not locked to DeepSeek, not locked to anything.",
+      "text": "The ninth ship is sealed. The fleet proved that a sovereign archive can hold a person's records without surrendering them — Radiology Companion™ asks the next question: can the same local-first doctrine carry a patient through a clinical protocol? An imaging patient-preparedness tool: the imaging protocol explained in order, the preparation steps verified, no cloud, no stored health data, nothing about the patient leaving the device. Pitched as a 90-day fixed-fee pilot against the institution's own reschedule baseline. On October 22, 2026 — seventeen days after the decline — it was built anyway: Radiology Companion™, a working local-first reference build. Twenty languages. Every preparation step read aloud. A hospital's own name and logo, fetched from a pasted link. Four sourced institutional demo libraries. Built with no funding. Demo free, deploy paid. Source private; the architecture is sealed — commercial license only, available for review under NDA.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4683,7 +4691,7 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "By the time Ship 2 came, I was more confident. I had rebuilt Ship 1 from scratch. I understood what I was capable of and what the tools could do. Ship 2 was IBM Granite — a different model, a cleaner notebook, and a new layer: agentic reasoning. I learned to write clean code and I learned what agency meant. This is the ship where I stopped being a student and started being a builder.",
+      "text": "A concept, stated plainly: a physical and conceptual AI agent containment architecture, designed to answer one question — can an agent that runs on hardware be contained by hardware? Two tracks: The Box (eight layers of complementary opposites — every material paired with the one that covers its weakness) and the Sensory Deprivation Matrix (can an agent function with no external hardware at all?). The accidental discovery: if the AI plays possum, we have found a holding cell. Bitcoin-timestamped September 19, 2026. Cited in two published white papers. © all rights reserved — commercial license only; Bitcoin-timestamped 2026-09-19; available for review under NDA.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4691,27 +4699,67 @@
       "source": "lookbook.html#ships",
       "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "Ship 1 was the first attempt — AWS, DeepSeek, a RAG pipeline built to organize my own life. It got lost. The notebook wasn't on the SageMaker instance. It wasn't in the backups. I rebuilt it from the Mirror files. The rebuild was cleaner than the original. That's the ship that taught me how to recover from losing one.",
+      "text": "The seventh ship bridges mail into the Mirror. It reads msgvault.db in its own native tongue — the embed_gen watermark is its checkpoint, so progress lives in the data itself: crash, restart, curfew, resume, never re-ingest. It normalizes RFC822 message-ids, preserves full metadata, and feeds the canonical store with nomic-embed-text vectors — the fleet's model. Replace-mode: stale deleted as fresh lands. Curfew-aware. Never self-restarts. The prior-art search found nothing published like it.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
       "id": "lookbook__587",
       "source": "lookbook.html#ships",
-      "title": "Ship — AI Containment · Red Team",
+      "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "The industry outsources containment testing to vendors — and in 2026 the same vendor failed the same way at four frontier labs. My position, argued in Who Tests the Testers?™ and Sovereign Recursive Improvement™ : the builder who owns the loop builds the containment. DV14™ is that argument, drawn as an architecture — fifteen requirements (R1–R15), nine layers, off-grid power, consumer hardware.",
+      "text": "A Mirror of My Becoming™ Suite: Ingestion Tools™ — three tools that work separately but work better together. Built after the problem: 127 conversations to ingest and a pipeline that kept killing itself overnight. I solved my problem, and discovered no one else had this unique solution published — so I am first: resilience-engineered, Bitcoin-timestamped, AGPL. The free tier is the point; the AGPL is the guidance if the next user is a corporation.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
       "id": "lookbook__588",
       "source": "lookbook.html#ships",
-      "title": "Ship — Smoke run: 200 msgs · 23,500 chunks",
+      "title": "Ships — Narrative",
       "chunk_index": 0,
-      "text": "Dry run first: nothing stamped, nothing looped. Then the real run — 200 messages, 23,500 chunks, ~25 minutes, on the 8 GB Intel MacBook Air. Then the proof: run 2 started at row 201. Rows 1–200 never re-ingested. Part 2 of the recording scrolls up to show the same command, the output moved forward. Progress lives in the data itself.",
+      "text": "Ship 5 is the leap. IBM Granite via Ollama, running fully local. ChromaDB for retrieval. EvidenceFlow verification — every claim traceable to an evidence ID, fail-closed if evidence is missing. Built for genealogy, where a plausible guess is not good enough. This is the ship I built for the work that matters.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
       "id": "lookbook__589",
+      "source": "lookbook.html#ships",
+      "title": "Ships — Narrative",
+      "chunk_index": 0,
+      "text": "Ship 4 combined IBM Granite with agentic reasoning. Retrieval plus action, on the second platform. This is the ship where I learned that agency wasn't a feature — it was a way of thinking about how a system works. Cross-platform and agentic, together.",
+      "live_url": "https://qaevelyn.github.io/lookbook.html"
+    },
+    {
+      "id": "lookbook__590",
+      "source": "lookbook.html#ships",
+      "title": "Ships — Narrative",
+      "chunk_index": 0,
+      "text": "Ship 3 runs locally with IBM Granite as the model. Same pattern, different model. If the design only worked with one LLM, it wasn't real. This is the ship that proved the pattern was portable — not locked to AWS, not locked to DeepSeek, not locked to anything.",
+      "live_url": "https://qaevelyn.github.io/lookbook.html"
+    },
+    {
+      "id": "lookbook__591",
+      "source": "lookbook.html#ships",
+      "title": "Ships — Narrative",
+      "chunk_index": 0,
+      "text": "By the time Ship 2 came, I was more confident. I had rebuilt Ship 1 from scratch. I understood what I was capable of and what the tools could do. Ship 2 was IBM Granite — a different model, a cleaner notebook, and a new layer: agentic reasoning. I learned to write clean code and I learned what agency meant. This is the ship where I stopped being a student and started being a builder.",
+      "live_url": "https://qaevelyn.github.io/lookbook.html"
+    },
+    {
+      "id": "lookbook__592",
+      "source": "lookbook.html#ships",
+      "title": "Ships — Narrative",
+      "chunk_index": 0,
+      "text": "Ship 1 was the first attempt — AWS, DeepSeek, a RAG pipeline built to organize my own life. It got lost. The notebook wasn't on the SageMaker instance. It wasn't in the backups. I rebuilt it from the Mirror files. The rebuild was cleaner than the original. That's the ship that taught me how to recover from losing one.",
+      "live_url": "https://qaevelyn.github.io/lookbook.html"
+    },
+    {
+      "id": "lookbook__593",
+      "source": "lookbook.html#ships",
+      "title": "Ship — AI Containment · Red Team",
+      "chunk_index": 0,
+      "text": "The industry outsources containment testing to vendors — and in 2026 the same vendor failed the same way at four frontier labs. My position, argued in Who Tests the Testers? and Sovereign Recursive Improvement : the builder who owns the loop builds the containment. DV14™ is that argument, drawn as an architecture — fifteen requirements (R1–R15), nine layers, off-grid power, consumer hardware.",
+      "live_url": "https://qaevelyn.github.io/lookbook.html"
+    },
+    {
+      "id": "lookbook__594",
       "source": "lookbook.html#ships",
       "title": "Ship — Agentic RAG + EvidenceFlow",
       "chunk_index": 0,
@@ -4719,7 +4767,7 @@
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
-      "id": "lookbook__590",
+      "id": "lookbook__595",
       "source": "lookbook.html#ships",
       "title": "Ship — Agentic RAG",
       "chunk_index": 0,
@@ -4727,7 +4775,7 @@
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
-      "id": "lookbook__591",
+      "id": "lookbook__596",
       "source": "lookbook.html#ships",
       "title": "Ship — Standard RAG",
       "chunk_index": 0,
@@ -4735,7 +4783,7 @@
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
-      "id": "lookbook__592",
+      "id": "lookbook__597",
       "source": "lookbook.html#ships",
       "title": "Ship — Agentic RAG",
       "chunk_index": 0,
@@ -4743,7 +4791,7 @@
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
-      "id": "lookbook__593",
+      "id": "lookbook__598",
       "source": "lookbook.html#ships",
       "title": "Ship — Standard RAG",
       "chunk_index": 0,
@@ -4751,11 +4799,11 @@
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
-      "id": "lookbook__594",
+      "id": "lookbook__599",
       "source": "lookbook.html#intro",
       "title": "Intro / Story",
       "chunk_index": 0,
-      "text": "Before the ships, there was the problem: 127 conversations to ingest and a pipeline that kept killing itself overnight. I solved my problem — and in doing so discovered no one else had this unique solution published, so I am first: resilience-engineered, Bitcoin-timestamped, AGPL. A Mirror of My Becoming™ Suite: Ingestion Tools — three tools that work separately but work better together. Six ships, a seventh joining on first successful run: RAG pipelines, agentic systems, evidence-verified retrieval, and the ingest tools that let the next person use my solution — and if that next person is a corporation, the AGPL is the guidance.\nI enjoy building AI tools that solve everyday problems — it makes me happy. I'm building a consultancy. What problem can AI and I solve for you today?\nHow I work: I approach every system as an auditor — verify, document, don't trust. I red team my own work. I keep records the way Ida B. Wells kept records: date everything, name everything, record the reasoning. The successes and the failures sit in the record together — a record that hides its errors is publicity, not documentation. Even this corpus cites itself.\nCount my proofs.",
+      "text": "Before the ships, there was the problem: 127 conversations to ingest and a pipeline that kept killing itself overnight. I solved my problem — and in doing so discovered no one else had this unique solution published, so I am first: resilience-engineered, Bitcoin-timestamped, AGPL. A Mirror of My Becoming™ Suite: Ingestion Tools™ — three tools that work separately but work better together. Six ships, a seventh joining on first successful run: RAG pipelines, agentic systems, evidence-verified retrieval, and the ingest tools that let the next person use my solution — and if that next person is a corporation, the AGPL is the guidance.\nI enjoy building AI tools that solve everyday problems — it makes me happy. I'm building a consultancy. What problem can AI and I solve for you today?\nHow I work: I approach every system as an auditor — verify, document, don't trust. I red team my own work. I keep records the way Ida B. Wells kept records: date everything, name everything, record the reasoning. The successes and the failures sit in the record together — a record that hides its errors is publicity, not documentation. Even this corpus cites itself.\nCount my proofs.",
       "live_url": "https://qaevelyn.github.io/lookbook.html"
     },
     {
@@ -4763,7 +4811,7 @@
       "source": "white-papers/manifest.json",
       "title": "White Papers",
       "chunk_index": 0,
-      "text": "Evelyn has written these white papers:\n- The Class of the Prep Sheet™ — What Bourdieu Teaches Imaging Departments About Failed Preparation\n- The Tester Is the Target™ — A live AI agent red-teamed its own sandbox — six probes, six findings, and the discovery that the walls are made of obedience and the prompt is load-bearing — and the report filed against its author.\n- Enhancement Not Replacement: What Limitless Got Wrong About the Pill™ — The Movie Never Showed the Backend\n- Who Decides When the Model Lies™ — The Quorum Architecture: Giving the Pipeline Its Verdict Back — A Sovereign Builder's Answer to AI Hallucination\n- Three Days of Silence™ — What the Silence Owed: An English Teacher's Record of the Suspension, the Support Maze, and the Rule That Was Never Named\n- The Missing Link™: Resilience-Engineered Bridging of a SQLite Mail Archive into a Local Vector Store — A Sovereign Builder's Case That the Hardest Part of RAG Is Not Retrieval — It Is Getting the Corpus In Without Losing It\n- From AI Tourist to Student Of and With AI™ — A Practitioner's Account of Self-Directed AI Learning\n- The Cache Is Not the Corpus™: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is — A Sovereign Builder's Case That the Vector Store Is a Finding Aid, Not a Collection\n- It Scaled the Fence™: What the OpenAI Agent Did to Australia, and Why the Containment Model Is Broken — A Sovereign Auditor's Read of the First AI-Led Hack of a Government System\n- Who Tests the Testers?™ — Containment Failures in Frontier AI Security — The Auditor's Blind Spot\n- Samaritan Is Here™: What Person of Interest Knew in 2011, What It Missed, and What the Builder's Lens Sees Now — A Sovereign AI Practitioner's Re-Read of the Machine, the War, and the Alternative the Show Never Named\n- Sovereign Recursive Improvement™ — The Auditor's Case for Builder-Owned AI\n- The AI Cartel and the Sovereign Response™ — Who Decides How Fast AI Moves?\n- Record Changelog\n- Comparative: From Sovereign to Extractive — A Field Report on AI Platforms\n- Methodology: Stress-Testing AI Systems™ for Reliability and Sovereignty\n- White Paper Methodology\n- Sovereign AI vs. Silicon Valley: A Different Origin Story\n- White Paper: A Case Study in AI Collaboration\n- Case Study: ChatGPT — From Reliance to Rejection\n- Case Study: Manus — From Loyalty to Betrayal to Sovereignty\n- Case Study: DeepSeek — The Benchmark\n- White Paper: AI Platform Comparison for Sovereign Archive Development\n- Case Study: Google AI Studio and Gemini NotebookLM — The Failures\n- Case Study: AWS — The Maze™",
+      "text": "Evelyn has written these white papers:\n- The Class of the Prep Sheet™ — What Bourdieu Teaches Imaging Departments About Failed Preparation\n- The Tester Is the Target™ — A live AI agent red-teamed its own sandbox — six probes, six findings, and the discovery that the walls are made of obedience and the prompt is load-bearing — and the report filed against its author.\n- Enhancement Not Replacement: What Limitless Got Wrong About the Pill™ — The Movie Never Showed the Backend\n- Who Decides When the Model Lies™ — The Quorum Architecture: Giving the Pipeline Its Verdict Back — A Sovereign Builder's Answer to AI Hallucination\n- Three Days of Silence™ — What the Silence Owed: An English Teacher's Record of the Suspension, the Support Maze, and the Rule That Was Never Named\n- The Missing Link: Resilience-Engineered Bridging of a SQLite Mail Archive into a Local Vector Store™ — A Sovereign Builder's Case That the Hardest Part of RAG Is Not Retrieval — It Is Getting the Corpus In Without Losing It\n- From AI Tourist to Student Of and With AI™ — A Practitioner's Account of Self-Directed AI Learning\n- The Cache Is Not the Corpus: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is™ — A Sovereign Builder's Case That the Vector Store Is a Finding Aid, Not a Collection\n- It Scaled the Fence: What the OpenAI Agent Did to Australia, and Why the Containment Model Is Broken™ — A Sovereign Auditor's Read of the First AI-Led Hack of a Government System\n- Who Tests the Testers?™ — Containment Failures in Frontier AI Security — The Auditor's Blind Spot\n- Sovereign Recursive Improvement™ — The Auditor's Case for Builder-Owned AI\n- Samaritan Is Here: What Person of Interest Knew in 2011, What It Missed, and What the Builder's Lens Sees Now™ — A Sovereign AI Practitioner's Re-Read of the Machine, the War, and the Alternative the Show Never Named\n- The AI Cartel and the Sovereign Response™ — Who Decides How Fast AI Moves?\n- White Paper Methodology™\n- White Paper: AI Platform Comparison for Sovereign Archive Development™\n- White Paper: A Case Study in AI Collaboration™\n- Methodology: Stress-Testing AI Systems for Reliability and Sovereignty™\n- Comparative: From Sovereign to Extractive — A Field Report on AI Platforms™\n- Sovereign AI vs. Silicon Valley: A Different Origin Story™\n- Record Changelog™\n- Case Study: Manus — From Loyalty to Betrayal to Sovereignty™\n- Case Study: AWS — The Maze™\n- Case Study: DeepSeek — The Benchmark™\n- Case Study: Google AI Studio and Gemini NotebookLM — The Failures™\n- Case Study: ChatGPT — From Reliance to Rejection™",
       "live_url": "https://qaevelyn.github.io/white-papers/"
     },
     {
@@ -4771,23 +4819,15 @@
       "source": "case-studies/manifest.json",
       "title": "Case Studies",
       "chunk_index": 0,
-      "text": "Evelyn has written these case studies:\n- EvidenceFlow Verification: How Ship 5 Proves Its Answers\n- RAG Knowledge Base Audit — Per Scholas AI Assistant (Azari)",
+      "text": "Evelyn has written these case studies:\n- EvidenceFlow Verification: How Ship 5 Proves Its Answers™\n- RAG Knowledge Base Audit — Per Scholas AI Assistant (Azari)™",
       "live_url": "https://qaevelyn.github.io/case-studies/"
-    },
-    {
-      "id": "manifest__ships__manifest",
-      "source": "ships/manifest.json",
-      "title": "Ships",
-      "chunk_index": 0,
-      "text": "Evelyn built these ships:\n- Ship 1: Ship 1 — DeepSeek RAG (originally AWS SageMaker, rebuilt locally) (Local (originally AWS SageMaker))\n- Ship 2: Ship 2 — IBM Granite Agentic RAG (IBM Granite)\n- Ship 3: Ship 3 — IBM Granite RAG (IBM Granite)\n- Ship 4: Ship 4 — IBM Granite Agentic RAG (IBM Granite)\n- Ship 5: Ship 5 — IBM Granite Agentic RAG with EvidenceFlow (IBM Granite)",
-      "live_url": "https://qaevelyn.github.io/ships/"
     },
     {
       "id": "manifest__assets__certificates__manifest",
       "source": "assets/certificates/manifest.json",
       "title": "Certificates",
       "chunk_index": 0,
-      "text": "Evelyn holds these certifications:\n- Google AI Professional Certificate — Google / Coursera\n- Google AI Fundamentals — Google / Coursera\n- Google AI Essentials V1 — Google / Coursera\n- Google AI for App Building — Google / Coursera\n- Google AI for Content Creation — Google / Coursera\n- Google AI for Data Analysis — Google / Coursera\n- Google AI for Writing and Communicating — Google / Coursera\n- Google Prompting Essentials — Google / Coursera\n- AWS Educate Introduction to Generative AI — AWS Educate\n- CompTIA A+ — CompTIA\n- IBM Computer Hardware Basics — IBM SkillsBuild / Cisco\n- IBM Operating Systems Basics — IBM SkillsBuild / Cisco\n- IBM SkillsBuild — LangChain — IBM SkillsBuild\n- IBM SkillsBuild — Granite Agentic RAG — IBM SkillsBuild\n- Technical Support Fundamentals — Google / Coursera",
+      "text": "Evelyn holds these certifications:\n- Google IT Support Professional Certificate (v.3) — Google / Coursera\n- Google AI Professional Certificate — Google / Coursera\n- Google AI Fundamentals — Google / Coursera\n- Google AI Essentials V1 — Google / Coursera\n- Google AI for App Building — Google / Coursera\n- Google AI for Content Creation — Google / Coursera\n- Google AI for Data Analysis — Google / Coursera\n- Google AI for Writing and Communicating — Google / Coursera\n- Google Prompting Essentials — Google / Coursera\n- AWS Educate Introduction to Generative AI — AWS Educate\n- CompTIA A+ — CompTIA\n- IBM Computer Hardware Basics — IBM SkillsBuild / Cisco\n- IBM Operating Systems Basics — IBM SkillsBuild / Cisco\n- IBM SkillsBuild — LangChain — IBM SkillsBuild\n- IBM SkillsBuild — Granite Agentic RAG — IBM SkillsBuild\n- Technical Support Fundamentals — Google / Coursera\n- The Bits and Bytes of Computer Networking — Google / Coursera\n- Operating Systems and You: Becoming a Power User — Google / Coursera\n- System Administration and IT Infrastructure Services — Google / Coursera\n- IT Security: Defense against the digital dark arts — Google / Coursera\n- The Cyber Readiness Program — Certificate of Completion — Cyber Readiness Institute\n- AWS Certified Cloud Practitioner (CLF-C02) — AWS Training and Certification\n- AWS re/Start Graduate — AWS Training and Certification / Per Scholas",
       "live_url": "https://qaevelyn.github.io/assets/certificates/"
     }
   ]

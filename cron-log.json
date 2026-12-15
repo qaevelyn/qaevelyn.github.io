@@ -1,0 +1,65 @@
+{
+  "_contract": "CRON BAY document — read live by the deck's CRON BAY tab. Written by the agent of record from the real scheduler record. The owner's Mac receipts land two ways: she pastes a receipt into the PASTE RECEIPT box (client-side only), or a watcher script commits into this file. A receipt beats an assumption — the bay shows what RAN, not what was hoped.",
+  "updated": "Nov 11, 2026, 5:15 AM ET",
+  "agentJobs": [
+    {
+      "name": "Evelyn ATS — 24/7 sweep + briefing (v5)",
+      "schedule": "every 2 hours, on the even hours, America/New_York — around the clock, no curfew",
+      "cron": "0 0 */2 * * ?",
+      "tz": "America/New_York",
+      "jobId": 505786,
+      "status": "ACTIVE — last execution succeeded",
+      "runs": 71,
+      "lastRun": "Nov 11, 4:00 AM ET",
+      "lastResult": "succeeded",
+      "nextRun": "Nov 11, 6:00 AM ET",
+      "since": "Nov 5, 2026",
+      "does": "Reads estate/00-CRAWLER-RULES.md first (the file wins), sweeps public job postings read-only, runs every candidate through the 60-second gate in data/operator.json, writes survivors into the tracker of record. The 8 AM ET run carries the daily briefing (self-heals to 10 AM if 8 AM failed).",
+      "neverDoes": "never submits, never contacts an employer or recruiter, never opens a form, never logs in, never touches an account — email-only world, public postings only.",
+      "watch": "estate/OWNER-QUEUE-VIEW application tracker -2026-11-04.md (the tracker of record — every run lands there)"
+    }
+  ],
+  "watchdog": {
+    "name": "Project-repo auto-commit watchdog",
+    "what": "the workshop commits its own state to the project git history on a schedule — these are the cron-suffixed commits in the project log (message ends in -cron)",
+    "how": "git log --oneline --all | grep cron",
+    "lastSeen": "Nov 11, 4:26 AM ET (commit 275e112)"
+  },
+  "localWatchers": [
+    {
+      "name": "Mirror-food ingest (the overnight run on the owner's Mac)",
+      "law": "the corpus is the collection; the vector store is the finding aid — the cache is not the corpus",
+      "receipt": "the ingest writes its DONE receipt to site/evidence.json in the mirror project on the Mac (last canon receipt: 2026-09-29 04:41:59 — written 55, sidecar total 127, zero losses)",
+      "howTo": "run the WATCH COMMANDS below in Terminal, then paste the output into the PASTE RECEIPT box — the bay renders it as receipts instantly (stays in this browser until she SYNCs)"
+    }
+  ],
+  "commands": [
+    "# WHAT IS SCHEDULED ON THE MAC",
+    "crontab -l",
+    "launchctl list | grep -iE 'mirror|ingest|evelyn|caro'",
+    "# WHAT THE INGEST DID MOST RECENTLY (receipt of record)",
+    "python3 -c \"import json;print(json.load(open('site/evidence.json'))['last_run'])\"   # inside the mirror project",
+    "# FIND EVERY MENTION OF THE MIR CHATBOT ON THIS MAC (the spec hunt)",
+    "mdfind -name 'mir.py'",
+    "mdfind 'mir chatbot'",
+    "mdfind 'mirror food'",
+    "mdfind 'mirror project trio'"
+  ],
+  "receipts": [
+    {
+      "t": "2026-09-29 04:41:59",
+      "src": "site/evidence.json (the Mac)",
+      "line": "overnight ingest DONE — written 55, sidecar total 127, zero losses; last file 'Per Scholas Handover'"
+    },
+    {
+      "t": "2026-09-27 → 09-28",
+      "src": "The Cache Is Not the Corpus™ §2",
+      "line": "nineteen complete cycles of start, wedge, kill, relaunch — ingested nothing, LOST nothing; the corpus survived every death of the cache"
+    },
+    {
+      "t": "Nov 5, 2026 → now",
+      "src": "the scheduler record",
+      "line": "ATS sweep v5 armed: 71 runs logged, every even hour ET, no missed nights"
+    }
+  ]
+}

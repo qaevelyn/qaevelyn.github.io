@@ -1,0 +1,27 @@
+# SHIP 13 — CCP Academy. Build once, run anywhere:
+#   docker build -t ccp-academy .
+#   docker run -p 3000:3000 -v ccp_data:/app/db ccp-academy
+# Open http://localhost:3000 — the academy is the whole ship.
+FROM oven/bun:1 AS deps
+WORKDIR /app
+COPY package.json bun.lock* ./
+RUN bun install
+
+FROM oven/bun:1 AS build
+WORKDIR /app
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+RUN bunx prisma generate && bun run build
+
+FROM oven/bun:1 AS run
+WORKDIR /app
+ENV NODE_ENV=production DATABASE_URL="file:/app/db/custom.db"
+COPY --from=build /app/.next/standalone ./
+COPY --from=build /app/.next/static ./.next/static
+COPY --from=build /app/public ./public
+COPY --from=build /app/estate ./estate
+COPY --from=build /app/prisma ./prisma
+COPY --from=build /app/node_modules/.prisma ./node_modules/.prisma
+RUN mkdir -p db
+EXPOSE 3000
+CMD ["bun", "./server.js"]

@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Mirror of My Becoming™ Tools — TriviaGate™ · Ship 13</title>
+<style>
+  :root{
+    --bg:#0a0a0a; --panel:#171717; --panel2:#262626; --line:rgba(255,255,255,.1);
+    --amber:#fafafa; --blue:#7dd3fc; --text:#fafafa; --dim:#a1a1a1;
+    --red:#f87171; --green:#4ade80; --purple:#c4b5fd; --yellow:#facc15;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:var(--bg); color:var(--text); min-height:100vh;
+    font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    display:flex; flex-direction:column;
+  }
+  /* ship bar */
+  .shipbar{
+    display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
+    padding:10px 16px; border-bottom:1px solid var(--line); background:rgba(10,16,24,.85);
+    font-size:11px; letter-spacing:1.6px; text-transform:uppercase; color:var(--dim);
+  }
+  .shipbar b{ color:var(--text); letter-spacing:2px }
+  .shipbar .stats b{ color:var(--text) }
+  .chiprow{ display:flex; gap:8px; align-items:center; flex-wrap:wrap }
+  .chip{
+    border:1px solid var(--line); border-radius:20px; padding:4px 10px; font-size:10px;
+    letter-spacing:1.5px; color:var(--dim); background:#0c141f;
+  }
+  .chip.gold{ border-color:#7a5a1e; color:var(--amber) }
+  button.ctl{
+    background:linear-gradient(#18242f,#111a24); color:var(--text);
+    border:1px solid var(--line); border-radius:8px; padding:8px 14px;
+    font-size:11px; letter-spacing:1.8px; text-transform:uppercase; cursor:pointer;
+    transition:border-color .15s, color .15s, transform .06s;
+  }
+  button.ctl:hover{ border-color:var(--dim); color:var(--text) }
+  button.ctl:active{ transform:translateY(1px) }
+  main{ flex:1; display:flex; justify-content:center; padding:18px 14px 30px }
+  .wrap{ width:min(1020px,100%) }
+  .hidden{ display:none !important }
+
+  /* boot */
+  #boot{ text-align:center; padding:26px 10px }
+  #boot .ship13{ font-size:12px; letter-spacing:4px; color:var(--blue); text-transform:uppercase }
+  #boot h1{ font-size:clamp(34px,6vw,58px); letter-spacing:6px; color:var(--text); margin:8px 0 2px;
+    text-shadow:0 0 30px rgba(79,195,247,.25) }
+  #boot .tm{ font-size:20px; color:var(--amber); vertical-align:super }
+  #boot .sub{ color:var(--dim); font-size:13px; margin-bottom:22px }
+  .modes{ display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px; margin-top:8px }
+  .mode{
+    text-align:left; background:linear-gradient(#121d29,#0d1520); border:1px solid var(--line);
+    border-radius:12px; padding:16px 16px 14px; cursor:pointer; transition:transform .12s, border-color .15s;
+  }
+  .mode:hover{ transform:translateY(-3px); border-color:var(--dim) }
+  .mode .k{ font-size:10px; letter-spacing:2px; color:var(--dim) }
+  .mode h3{ font-size:16px; letter-spacing:1.5px; margin:3px 0 6px; color:var(--text) }
+  .mode p{ font-size:11.5px; line-height:1.5; color:var(--dim) }
+  .mode.j h3{ color:var(--blue) } .mode.r h3{ color:var(--red) }
+  .mode.e h3{ color:var(--green) } .mode.f h3{ color:var(--purple) } .mode.fb h3{ color:var(--yellow) }
+  .qabar{
+    margin-top:18px; font-size:11px; color:var(--dim); letter-spacing:1.2px;
+    border:1px dashed var(--line); border-radius:10px; padding:10px 14px; display:inline-block;
+  }
+  .keys{ margin-top:10px; font-size:11px; color:#5d7488 }
+  kbd{ background:#131e2c; border:1px solid var(--line); border-bottom-width:2px; border-radius:5px;
+    padding:1px 6px; font-family:inherit; font-size:10px; color:var(--text) }
+
+  /* game shell */
+  .topbar{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px }
+  .topbar .mtitle{ font-size:13px; letter-spacing:2.5px; text-transform:uppercase }
+  .mtitle.j{ color:var(--blue) } .mtitle.r{ color:var(--red) } .mtitle.e{ color:var(--green) } .mtitle.f{ color:var(--purple) }
+  .hud{ display:flex; gap:14px; align-items:center; font-size:12px; color:var(--dim) }
+  .hud b{ color:var(--amber); font-size:15px }
+  .bar{ height:8px; background:#0c141f; border:1px solid var(--line); border-radius:6px; overflow:hidden }
+  .bar > i{ display:block; height:100%; background:linear-gradient(90deg,var(--amber),#ffd27a); width:100%;
+    transition:width .2s linear }
+  .bar.blue > i{ background:linear-gradient(90deg,#2f9fd8,var(--blue)) }
+
+  /* jeopardy board */
+  .jboard{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px }
+  .jhead{ background:#101a26; border:1px solid var(--line); border-radius:8px; padding:10px 6px;
+    text-align:center; font-size:10.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--blue) }
+  .jtile{
+    background:linear-gradient(#132033,#0e1725); border:1px solid var(--line); border-radius:8px;
+    text-align:center; padding:18px 6px; font-size:20px; font-weight:800; color:var(--amber);
+    cursor:pointer; transition:transform .1s, box-shadow .15s; user-select:none;
+  }
+  .jtile:hover{ transform:scale(1.04); box-shadow:0 0 0 1px var(--amber) }
+  .jtile.used{ opacity:.22; pointer-events:none; transform:none }
+  .jtile.dd::after{ content:"◆"; display:block; font-size:10px; color:var(--red) }
+
+  /* question card */
+  .qcard{ background:linear-gradient(#121d29,#0d1520); border:1px solid var(--line); border-radius:14px; padding:20px }
+  .qmeta{ display:flex; justify-content:space-between; font-size:10.5px; letter-spacing:2px;
+    text-transform:uppercase; color:var(--dim); margin-bottom:10px }
+  .qtext{ font-size:17px; line-height:1.5; margin-bottom:16px }
+  .choices{ display:grid; grid-template-columns:1fr 1fr; gap:10px }
+  @media (max-width:640px){ .choices{ grid-template-columns:1fr } .jboard{ grid-template-columns:repeat(4,1fr); gap:6px }
+    .jtile{ font-size:14px; padding:12px 2px } .jhead{ font-size:8.5px } }
+  .choice{
+    display:flex; align-items:center; gap:10px; border:1px solid var(--line); border-radius:10px;
+    padding:12px 12px; cursor:pointer; background:#0f1a27; transition:transform .08s, border-color .1s, background .1s;
+    font-size:14px; line-height:1.35;
+  }
+  .choice:hover{ border-color:var(--blue) }
+  .choice .key{ width:24px; height:24px; border-radius:6px; display:flex; align-items:center; justify-content:center;
+    font-size:11px; font-weight:800; flex:none }
+  .choice.c0 .key{ background:var(--red); color:#fff } .choice.c1 .key{ background:var(--blue); color:#fff }
+  .choice.c2 .key{ background:var(--yellow); color:#1a1a1a } .choice.c3 .key{ background:var(--green); color:#06130a }
+  .choice.right{ border-color:var(--green); background:rgba(62,207,114,.12) }
+  .choice.wrong{ border-color:var(--red); background:rgba(233,79,90,.12) }
+  .explain{ margin-top:14px; font-size:12.5px; line-height:1.55; color:var(--dim);
+    border-left:3px solid var(--line); padding-left:10px }
+  .explain b{ color:var(--text) }
+  .pop{
+    position:fixed; left:50%; top:34%; transform:translateX(-50%); z-index:80; pointer-events:none;
+    font-size:26px; font-weight:900; letter-spacing:2px; opacity:0; text-shadow:0 0 24px rgba(0,0,0,.6);
+  }
+  .pop.go{ animation:pop .8s ease-out }
+  @keyframes pop{ 0%{opacity:0; transform:translateX(-50%) scale(.6)} 25%{opacity:1; transform:translateX(-50%) scale(1.15)}
+    70%{opacity:1; transform:translateX(-50%) scale(1)} 100%{opacity:0; transform:translateX(-50%) translateY(-30px)} }
+
+  /* exam */
+  .exnav{ display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 }
+  .exnav .dot{ width:30px; height:26px; border-radius:6px; border:1px solid var(--line); background:#0f1a27;
+    color:var(--dim); font-size:10.5px; display:flex; align-items:center; justify-content:center; cursor:pointer }
+  .exnav .dot.cur{ border-color:var(--blue); color:var(--blue) }
+  .exnav .dot.done{ background:#12331f; color:var(--green); border-color:#1e5c36 }
+  .exnav .dot.flag{ box-shadow:inset 0 -3px 0 var(--amber) }
+
+  /* forge */
+  .forgebox{ background:linear-gradient(#121d29,#0d1520); border:1px solid var(--line); border-radius:14px; padding:18px }
+  .forgebox h3{ font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px }
+  .forgebox p{ font-size:12.5px; color:var(--dim); line-height:1.6; margin-bottom:12px }
+  .row{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:10px }
+  select,input[type=text],input[type=password]{
+    background:#0c141f; border:1px solid var(--line); color:var(--text); border-radius:8px;
+    padding:9px 10px; font-size:12.5px; outline:none;
+  }
+  input:focus,select:focus{ border-color:var(--blue) }
+  .fgen{ border-top:1px dashed var(--line); margin-top:14px; padding-top:12px }
+
+  /* summary */
+  .summary{ text-align:center; padding:34px 16px }
+  .summary h2{ font-size:22px; letter-spacing:3px; text-transform:uppercase }
+  .bigscore{ font-size:52px; font-weight:900; color:var(--text); margin:10px 0 }
+  .substats{ display:flex; gap:18px; justify-content:center; flex-wrap:wrap; color:var(--dim); font-size:12.5px; margin-bottom:18px }
+  .substats b{ color:var(--text) }
+  .domgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; max-width:640px; margin:0 auto 18px }
+  .dom{ background:#0f1a27; border:1px solid var(--line); border-radius:10px; padding:10px }
+  .dom .dname{ font-size:10px; letter-spacing:1.5px; color:var(--dim); text-transform:uppercase }
+  .dom .dscore{ font-size:20px; font-weight:800; color:var(--blue) }
+
+  .review{ text-align:left; max-width:760px; margin:0 auto }
+  .rev{ background:#0f1a27; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:8px; font-size:12.5px; line-height:1.55 }
+  .rev .tag{ font-size:10px; letter-spacing:1.5px; padding:1px 8px; border-radius:20px; margin-right:8px }
+  .rev.ok .tag{ background:#12331f; color:var(--green) } .rev.no .tag{ background:#3a1518; color:var(--red) }
+  .rev .ex{ color:var(--dim); margin-top:6px }
+
+  .spec p, .spec li{ font-size:13px; line-height:1.65; color:var(--text) }
+  .spec .small{ color:var(--dim); font-size:11.5px }
+  .overlay{ position:fixed; inset:0; display:none; align-items:center; justify-content:center;
+    z-index:50; background:rgba(3,6,10,.88); backdrop-filter:blur(3px) }
+  .overlay.show{ display:flex }
+  .panel{ width:min(680px,92vw); max-height:86vh; overflow:auto; background:linear-gradient(#101a26,#0b121b);
+    border:1px solid var(--line); border-radius:14px; padding:24px 28px }
+  .panel h2{ font-size:15px; letter-spacing:3px; color:var(--text); text-transform:uppercase; margin-bottom:8px }
+  #toast{ position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(16px); background:#101a26;
+    border:1px solid var(--line); color:var(--text); padding:10px 16px; border-radius:9px; font-size:12.5px;
+    opacity:0; pointer-events:none; transition:all .2s; z-index:90 }
+  #toast.show{ opacity:1; transform:translateX(-50%) translateY(0) }
+  
+body[data-skin="GATE ROOM"]{
+  --bg:#120c06; --panel:#1d1309; --panel2:#241809; --line:#4a3418;
+  --amber:#ffb84d; --blue:#d4b670; --text:#f0e2c8; --dim:#9c8468;
+  --red:#e0563f; --green:#7bb661; --purple:#c99bff; --yellow:#ffd23e;
+}
+body[data-skin="ARCADE NIGHT"]{
+  --bg:#0a0714; --panel:#161028; --panel2:#1d1436; --line:#3d2b66;
+  --amber:#ff5fa8; --blue:#7c5cff; --text:#e9e2ff; --dim:#8f83b8;
+  --red:#ff4f6e; --green:#3ee6a0; --purple:#b07cff; --yellow:#ffe14f;
+}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} }
+</style>
+</head>
+<body>
+
+<div class="shipbar">
+  <span><b>A MIRROR OF MY BECOMING™ TOOLS · TRIVIAGATE™</b> — Ship 13 · Fleet of Commander E. Caro · single file, zero accounts</span>
+  <span class="stats">
+    RANK <b id="rankName">RECRUIT</b> · XP <b id="xpVal">0</b> / <b id="xpNext">100</b> · BEST STREAK <b id="bsVal">0</b> · BADGES <b id="bdVal">0</b>
+  </span>
+  <span class="chiprow">
+    <button class="ctl" id="canonBtn">Canon</button>
+    <button class="ctl" id="instBtn">Teacher Console</button>
+    <button class="ctl" id="skinBtn">Skin</button>
+    <button class="ctl" id="specBtn">Spec</button>
+    <button class="ctl" id="soundBtn">♪ On</button>
+  </span>
+</div>
+
+<main><div class="wrap">
+
+  <!-- ============ BOOT ============ -->
+  <section id="boot">
+    <div class="ship13">Fleet of Commander E. Caro · Ship 13</div>
+    <h1>TRIVIAGATE<span class="tm">™</span></h1>
+    <div class="sub">the AWS CLF-C02 grind, played like a fleet operation — jeopardy · rush · exam · forge · flashback — six ways in, one gate</div>
+    <div class="modes">
+      <div class="mode j" data-go="jeopardy">
+        <div class="k">MODE 01 · KEYS 1–4</div><h3>JEOPARDY</h3>
+        <p>4 domains × 5 values, one hidden Daily Double. Wrong answers cost the tile. Clear the board.</p>
+      </div>
+      <div class="mode r" data-go="rush">
+        <div class="k">MODE 02 · SPEED KILLS</div><h3>RUSH</h3>
+        <p>15 questions, 20 seconds each. Speed bonus, streak multipliers, kahoot tiles. Chain it.</p>
+      </div>
+      <div class="mode e" data-go="exam">
+        <div class="k">MODE 03 · 70% TO PASS</div><h3>EXAM</h3>
+        <p>20 questions, 25-minute clock, flag &amp; review, domain breakdown. CLF-C02 rehearsal.</p>
+      </div>
+      <div class="mode f" data-go="forge">
+        <div class="k">MODE 04 · AI QUESTION GEN</div><h3>FORGE</h3>
+        <p>Offline pattern-forge from the verified fact pool — or plug your own API key and generate fresh questions.</p>
+      </div>
+      <div class="mode fb" data-go="flashback">
+        <div class="k">MODE 05 · SELF-GRADED</div><h3>FLASHBACK</h3>
+        <p>The whole verified bank as flashcards. Flip, be honest with yourself, chain the deck.</p>
+      </div>
+    </div>
+    <div class="qabar">QA ACCEPTANCE BAR — two gamers, one professional: keyboard-first · &lt;16 ms input echo · zero layout shift · mute anytime · reduced-motion respected</div>
+    <div class="keys"><kbd>1</kbd>–<kbd>4</kbd> answer · <kbd>Enter</kbd> confirm/next/flip · <kbd>F</kbd> flag (exam) · <kbd>Esc</kbd> abort to menu</div>
+  </section>
+
+  <!-- ============ GAME AREA ============ -->
+  <section id="game" class="hidden">
+    <div class="topbar">
+      <span class="mtitle" id="mTitle">MODE</span>
+      <span class="hud" id="hud"></span>
+      <button class="ctl" id="quitBtn">Esc · Menu</button>
+    </div>
+    <div id="stage"></div>
+  </section>
+
+  <!-- ============ SUMMARY ============ -->
+  <section id="summary" class="hidden summary"></section>
+
+</div></main>
+
+
+<!-- ============ CANON OVERLAY ============ -->
+<div class="overlay" id="canonOv">
+  <div class="panel">
+    <h2>Canon — where the facts come from</h2>
+    <p class="spec small" style="color:var(--dim); font-size:12px">House law: a question that cannot be sourced gets fixed or cut. Every answer in a drill, board, exam or review links its canonical AWS page when one exists — items marked "source pending" are awaiting their receipt and can be fixed in the Teacher Console.</p>
+    <div id="canonList" class="spec" style="margin-top:10px"></div>
+    <div style="margin-top:14px"><button class="ctl" id="canonClose">Close canon</button></div>
+  </div>
+</div>
+
+<!-- ============ INSTRUCTOR OVERLAY ============ -->
+<div class="overlay" id="instOv">
+  <div class="panel" style="width:min(760px,94vw)">
+    <h2>Teacher Console — the bank is yours</h2>
+    <p class="spec small" style="color:var(--dim); font-size:12px">Edits, additions and deletions live on this device (localStorage) and are signed into an append-only corrections ledger. Export the bank to move it to another device or classroom machine; import accepts the same shape back.</p>
+    <div class="row" style="margin-top:10px">
+      <select id="iDom"></select>
+      <input type="text" id="iSearch" placeholder="search the bank…" style="flex:1; min-width:180px">
+      <button class="ctl" id="iAdd">Add question</button>
+    </div>
+    <div id="iList" style="max-height:260px; overflow:auto; margin:10px 0"></div>
+    <div id="iForm" class="hidden forgebox"></div>
+    <div class="row" style="margin-top:12px">
+      <button class="ctl" id="iExport">Export bank JSON</button>
+      <label class="ctl" style="cursor:pointer">Import bank JSON<input type="file" id="iImport" accept=".json,application/json" style="display:none"></label>
+      <button class="ctl" id="iLedger">Corrections ledger</button>
+      <button class="ctl" id="iReset">Reset to ship bank</button>
+      <button class="ctl" id="instClose">Close teacher console</button>
+    </div>
+    <div id="iLedgerBox" class="forgebox hidden" style="margin-top:10px; max-height:220px; overflow:auto"></div>
+    <p class="spec small" id="iMsg" style="color:var(--green); margin-top:8px"></p>
+  </div>
+</div>
+
+<!-- ============ SPEC OVERLAY ============ -->
+<div class="overlay" id="specOv">
+  <div class="panel spec">
+    <h2>Ship 13 — spec of record</h2>
+    <p class="small">Everything the Commander put on the table, nailed down so nothing gets lost. Build target: full Ship 13 after the job board is cleared.</p>
+    <p><b style="color:var(--blue)">The ask:</b> a trivia / quiz / test engine that plays like a game — several distinct games, plus AI question generation. QA bar: two gamers, one of them a professional.</p>
+    <p><b style="color:var(--blue)">Shipped:</b></p>
+    <ol>
+      <li>Jeopardy — 4 CLF-C02 domains × 5 values, Daily Double, negative scoring.</li>
+      <li>Rush — 15-question kahoot gauntlet, 20 s timer, speed bonus, streak multiplier.</li>
+      <li>Exam — 20 questions, 25-minute clock, flagging, review with explanations, domain breakdown, 70% pass line.</li>
+      <li>Forge — offline pattern generator from the verified fact pool, plus optional bring-your-own-key generation against any OpenAI-compatible endpoint. The key stays in this browser.</li>
+      <li>Flashback — self-paced flashcard deck over the whole verified bank, self-graded.</li>
+      <li>Teacher Console — author, import (JSON), export and manage the bank; an append-only corrections ledger signs every change. The verified bank stays intact underneath.</li>
+      <li>Gamification — XP, 11 ranks up to Commander, badges, best-streak memory (localStorage, nothing leaves the machine).</li>
+    </ol>
+    <p><b style="color:var(--blue)">Roadmap for full Ship 13:</b> real wagering with Daily Double bets · host mode + room codes for head-to-head play · adaptive difficulty · shareable deck codes · AI difficulty tuning · sound themes · team play.</p>
+    <p class="small">Canonical name: A Mirror of My Becoming™ Tools — TriviaGate™. QA acceptance: response echo under 16 ms, no layout shift mid-question, every animation skippable, full keyboard play.</p>
+    <div style="margin-top:14px"><button class="ctl" id="specClose">Close spec</button></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+<div class="pop" id="pop"></div>
+
+<script>
+"use strict";
+/* ===================== QUESTION BANK — CLF-C02 style, 60 verified items ===================== */
+const DOMAINS = { CC:"Cloud Concepts", SEC:"Security & Compliance", TEC:"Technology", BIL:"Billing & Support" };
+const BASE_BANK = [{"d": "CC", "q": "What is the definition of cloud computing?", "c": ["On-demand delivery of IT resources over the internet with pay-as-you-go pricing", "Owning all physical servers in a private data center", "Running virtual machines only on local hardware", "Buying software licenses with a perpetual upfront cost"], "a": 0, "e": "AWS defines cloud computing as on-demand delivery of IT resources over the internet with pay-as-you-go pricing — no upfront provisioning.", "src": "https://aws.amazon.com/what-is-cloud-computing/", "srcLabel": "AWS — What is cloud computing?"}, {"d": "CC", "q": "Which advantage of cloud computing replaces large upfront capital expenditure?", "c": ["Trade capital expense for variable expense", "Achieve economies of scale alone", "Increase speed and agility only", "Stop spending money on hardware entirely"], "a": 0, "e": "You pay only when you consume computing resources, turning CapEx into variable operational expense.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "What does 'economies of scale' mean in cloud computing?", "c": ["Aggregate usage from hundreds of thousands of customers lowers pay-as-you-go prices", "AWS bills less for larger single customers", "The first 12 months are always free", "Larger companies pay proportionally more"], "a": 0, "e": "Massive aggregate cloud usage lets AWS achieve lower pay-as-you-go prices than on-premises.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "What is an AWS Region?", "c": ["A geographic area containing multiple, isolated Availability Zones", "A single data center", "A caching node at an internet exchange", "A billing zone defined by currency"], "a": 0, "e": "A Region is a physical geographic location with multiple isolated AZs; you pick Regions to place workloads.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "What is an Availability Zone (AZ)?", "c": ["One or more discrete data centers with redundant power, networking and connectivity", "A type of reserved instance", "A compliance certification", "A global DNS zone"], "a": 0, "e": "Each AZ is one or more data centers; AZs in a Region are connected with low-latency links but isolated from failures.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Which AWS feature uses edge locations to cache content close to users?", "c": ["Amazon CloudFront", "Amazon Route 53", "AWS Organizations", "Amazon EC2 Auto Scaling"], "a": 0, "e": "CloudFront is the CDN: content is cached in edge locations worldwide for low latency.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "In the AWS Shared Responsibility Model, who is responsible for security OF the cloud?", "c": ["AWS — hardware, facilities, global infrastructure", "The customer only", "Both patch guest operating systems", "Third-party auditors only"], "a": 0, "e": "AWS secures the cloud (hardware, software, facilities); customers secure what they put IN the cloud.", "src": "https://aws.amazon.com/compliance/shared-responsibility-model/", "srcLabel": "AWS Shared Responsibility Model"}, {"d": "CC", "q": "Under the Shared Responsibility Model, which task belongs to the CUSTOMER?", "c": ["Encrypting customer data and managing IAM permissions", "Replacing failing physical drives", "Maintaining the physical fire suppression systems", "Patching hypervisor software"], "a": 0, "e": "Data protection, encryption, and access management are customer-side 'security in the cloud' duties.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Which is an example of SaaS?", "c": ["Using a web-based email or CRM product without managing servers", "Running a database engine on an EC2 instance", "Renting raw virtual machines and managing the OS", "Owning rack space in a colocation facility"], "a": 0, "e": "SaaS delivers complete applications; the provider runs everything, the user simply uses the product.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Amazon EC2 is best classified as which service model?", "c": ["IaaS — resizable virtual compute", "SaaS — finished application", "Serverless functions only", "Managed Kubernetes only"], "a": 0, "e": "EC2 gives raw resizable virtual machines; you manage the OS and above, so it is IaaS.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Which framework provides best practices across pillars like operational excellence, security, reliability, performance efficiency, cost optimization and sustainability?", "c": ["AWS Well-Architected Framework", "AWS CLI", "AWS Step Functions", "AWS Artifact"], "a": 0, "e": "The Well-Architected Framework defines those six pillars for designing and reviewing workloads.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "What does elasticity let an application do?", "c": ["Automatically add or remove resources to match demand", "Increase physical rack space quarterly", "Lock capacity for a 3-year term only", "Move data centers by truck"], "a": 0, "e": "Elasticity = resources scale in and out with demand so you pay only for what you need at any moment.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Why does 'going global in minutes' matter as a cloud advantage?", "c": ["Deploy workloads in new Regions without building physical infrastructure", "Free data transfer worldwide always", "Regions are only in the United States", "Latency laws require it"], "a": 0, "e": "Cloud removes the physical barrier: launch in new geographic Regions on demand and reach users with low latency.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "How does the AWS Free Tier work for new accounts?", "c": ["A 12-month free tier, an always-free set of services, and short-term trials", "Everything is free forever on all services", "Only EC2 is free for 3 years", "Free tier applies only to government accounts"], "a": 0, "e": "The Free Tier has three parts: 12-month offers, always-free offers, and free trials.", "src": "https://aws.amazon.com/free/", "srcLabel": "AWS Free Tier"}, {"d": "CC", "q": "Which scenario shows 'stop guessing capacity' in practice?", "c": ["Scaling a web tier with Auto Scaling instead of buying peak-load hardware years early", "Buying servers for projected 5-year peak", "Running only at night", "Eliminating monitoring"], "a": 0, "e": "Auto Scaling matches capacity to real demand, removing speculative hardware purchases.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "What is the security best practice for the AWS account root user?", "c": ["Enable MFA, stop using it for daily tasks, and create IAM users or roles instead", "Use it for daily administration with a strong password", "Share root credentials with the DevOps team", "Delete the root user after setup"], "a": 0, "e": "Root should be MFA-protected and reserved for rare account tasks; daily work uses IAM identities.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "What does the principle of least privilege require?", "c": ["Grant only the permissions needed to perform a task", "Grant AdministratorAccess to everyone for flexibility", "Grant no permissions until incidents occur", "Use the same access for humans and workloads"], "a": 0, "e": "Least privilege: start with minimal permissions and add only what is genuinely required.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "When should an IAM role be used instead of an IAM user?", "c": ["When an AWS service or application needs temporary credentials", "When a human needs console access with a password", "When billing must be consolidated", "When DNS records must be changed"], "a": 0, "e": "Roles provide temporary security credentials that services or federated users assume — no long-lived keys.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which control filters traffic to a single EC2 instance and is STATEFUL?", "c": ["Security groups", "Network ACLs", "Route tables", "Internet gateways"], "a": 0, "e": "Security groups act as instance-level firewalls; return traffic is allowed automatically (stateful).", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "How do Network ACLs differ from security groups?", "c": ["NACLs are stateless and operate at the subnet level", "NACLs are stateful and instance-level", "NACLs only block outbound HTTPS", "NACLs replace IAM policies"], "a": 0, "e": "NACLs evaluate rules for whole subnets and remember nothing — every packet is checked both directions.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which service performs continuous threat detection using machine learning on account and network activity?", "c": ["Amazon GuardDuty", "AWS Config", "Amazon Inspector", "AWS CloudTrail"], "a": 0, "e": "GuardDuty analyzes CloudTrail, VPC Flow Logs and DNS logs with ML to surface malicious activity.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "What does AWS Shield Standard provide?", "c": ["Automatic DDoS protection at no extra cost for all customers", "A paid 24/7 response team by default", "Antivirus for EC2 instances", "Compliance report storage"], "a": 0, "e": "Shield Standard defends against common DDoS layers 3/4 automatically and free; Shield Advanced adds cost and the SRT team.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which service runs automated vulnerability assessments against EC2 and container workloads?", "c": ["Amazon Inspector", "AWS Shield", "Amazon Macie", "AWS Systems Manager"], "a": 0, "e": "Inspector scans for exposures and vulnerabilities and prioritizes findings.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Where can a customer download AWS compliance and audit reports such as PCI documents?", "c": ["AWS Artifact", "AWS Config", "Amazon S3 console", "AWS Marketplace"], "a": 0, "e": "Artifact is the self-service portal for compliance documentation and agreements.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "What is the primary purpose of AWS CloudTrail?", "c": ["Record an audit log of API calls and who made them", "Cache content at the edge", "Encrypt EBS volumes", "Manage DNS records"], "a": 0, "e": "CloudTrail logs account API activity — the 'who did what, when' record for audits and incident response.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which service helps track resource configuration changes and compare them against desired baselines?", "c": ["AWS Config", "Amazon CloudWatch", "AWS Budgets", "Amazon Inspector"], "a": 0, "e": "Config records configuration timelines and evaluates rules for compliance drift.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "What does an IAM policy document define?", "c": ["Permissions — which actions are allowed or denied on which resources", "A list of regions an account may use", "The customer's compliance certifications", "Network routing tables"], "a": 0, "e": "IAM policies are JSON permission documents evaluated against actions, resources and conditions.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "In AWS Organizations, what is a Service Control Policy (SCP)?", "c": ["A guardrail limiting what actions accounts in the organization can perform", "A billing discount program", "A type of health check", "A DNS delegation record"], "a": 0, "e": "SCPs centrally restrict the maximum available permissions for member accounts — guardrails, not grants.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which practice secures data at rest on EBS volumes and S3 objects?", "c": ["Encryption with AWS KMS keys", "Disabling versioning", "Using edge locations", "Turning off CloudTrail"], "a": 0, "e": "KMS manages the keys that encrypt storage services; enabling encryption protects data at rest.", "src": "", "srcLabel": ""}, {"d": "SEC", "q": "Which service discovers and protects sensitive data stored in S3, such as personally identifiable information?", "c": ["Amazon Macie", "Amazon Inspector", "AWS Shield Advanced", "Amazon CloudFront"], "a": 0, "e": "Macie uses ML to find and classify sensitive data (PII, credentials) in S3.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "What is Amazon EC2?", "c": ["Resizable virtual compute capacity in the cloud", "A managed Kubernetes control plane", "An object storage service", "A DNS routing service"], "a": 0, "e": "EC2 provides virtual servers (instances) launched from AMIs with chosen instance types.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "What is the maximum execution time of a single Amazon Lambda invocation?", "c": ["15 minutes", "5 minutes", "2 hours", "Unlimited while billed per second"], "a": 0, "e": "Lambda runs code without servers, but a single invocation caps at 15 minutes — long jobs need other services.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which service deploys and scales web applications automatically while the developer only provides code and configuration?", "c": ["AWS Elastic Beanstalk", "Amazon EC2 Auto Scaling alone", "Amazon S3", "AWS Glue"], "a": 0, "e": "Beanstalk orchestrates EC2, load balancing and scaling — you keep control of the resources with less operational overhead.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "What durability does Amazon S3 Standard design for?", "c": ["99.999999999% (11 nines) of objects over a given year", "99% of objects", "90% with replication fees", "Durability is not defined"], "a": 0, "e": "S3 Standard is designed for 11 nines durability by redundantly storing objects across multiple AZs.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which storage type provides block-level volumes attached to EC2 instances?", "c": ["Amazon EBS", "Amazon S3", "Amazon Route 53", "AWS Snowball"], "a": 0, "e": "EBS volumes behave like virtual disks for instances; snapshots back them up to S3.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which S3 storage class targets rarely accessed data with the cheapest retrieval-safe archive pricing?", "c": ["S3 Glacier Deep Archive", "S3 Standard", "S3 Standard-IA", "S3 One Zone-IA"], "a": 0, "e": "Glacier Deep Archive is for long-term archive accessed a couple of times per year at the lowest storage cost.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which service gives you a managed relational database with automated backups and patching?", "c": ["Amazon RDS", "Amazon DynamoDB", "Amazon ElastiCache", "Amazon S3"], "a": 0, "e": "RDS manages MySQL, PostgreSQL, MariaDB, Oracle and SQL Server — OS, patching and backups handled for you.", "src": "https://aws.amazon.com/rds/", "srcLabel": "Amazon RDS"}, {"d": "TEC", "q": "Which database is a serverless NoSQL key-value store with single-digit millisecond performance at any scale?", "c": ["Amazon DynamoDB", "Amazon RDS for Oracle", "Amazon Redshift", "Amazon Aurora"], "a": 0, "e": "DynamoDB is fully managed NoSQL designed for near-any scale with consistent single-digit millisecond latency.", "src": "https://aws.amazon.com/dynamodb/", "srcLabel": "Amazon DynamoDB"}, {"d": "TEC", "q": "What does a VPC provide?", "c": ["A logically isolated virtual network you control, with public and private subnets", "A physical dedicated server", "Global DNS registration", "Automatic content caching"], "a": 0, "e": "A VPC is your own slice of the AWS network: IP ranges, subnets, route tables and gateways.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which service registers domain names and routes end users to applications with managed DNS?", "c": ["Amazon Route 53", "Amazon CloudFront", "AWS Direct Connect", "Amazon API Gateway"], "a": 0, "e": "Route 53 is AWS DNS — highly available name registration and routing policies like weighted or failover.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which pair delivers high availability for a web tier behind one DNS name?", "c": ["Elastic Load Balancing plus Auto Scaling across multiple AZs", "A single large EC2 instance plus EBS", "S3 plus Glacier", "Route 53 plus IAM"], "a": 0, "e": "ELB spreads traffic; Auto Scaling replaces unhealthy instances and matches demand across AZs.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "CloudWatch is to METRICS as CloudTrail is to ______.", "c": ["API audit logs", "Edge caching", "Instance block storage", "Managed databases"], "a": 0, "e": "CloudWatch monitors performance metrics and alarms; CloudTrail records who made which API call.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "A petabyte-scale dataset must reach AWS from a site with poor internet bandwidth. Which service fits?", "c": ["AWS Snow Family (Snowball Edge) physical transfer", "S3 Transfer Acceleration only", "Route 53", "Direct Connect within a week"], "a": 0, "e": "The Snow family ships encrypted physical storage devices for large one-time or periodic bulk transfers.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "What is AWS Marketplace?", "c": ["A catalog of third-party software and services that run on AWS and bill through the AWS account", "A marketplace to sell used servers", "The support ticketing system", "The free-tier enrollment portal"], "a": 0, "e": "Marketplace lists AMIs, SaaS and tools from vendors; charges can appear consolidated on the AWS bill.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which compute option requires NO infrastructure management at all — just code and event triggers?", "c": ["AWS Lambda", "Amazon EC2 with AMIs", "Amazon Lightsail containers", "Elastic Beanstalk with EC2"], "a": 0, "e": "Lambda is serverless: AWS handles all provisioning, scaling and patching; you supply code and triggers.", "src": "", "srcLabel": ""}, {"d": "TEC", "q": "Which service connects an on-premises data center to AWS over a dedicated private network link?", "c": ["AWS Direct Connect", "Amazon VPC peering", "AWS Site-to-Site VPN over the public internet", "Amazon CloudFront"], "a": 0, "e": "Direct Connect provides a private, consistent-bandwidth physical link between your site and AWS.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which pricing model offers the deepest discount for steady-state, predictable workloads?", "c": ["Reserved Instances / Savings Plans with a 1- or 3-year commitment", "On-Demand", "Spot Instances", "Pay-as-you-go per second"], "a": 0, "e": "Committing to 1 or 3 years (Reserved/Savings Plans) cuts costs dramatically versus On-Demand for steady workloads.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Spot Instances can offer up to 90% off On-Demand prices. What is the trade-off?", "c": ["AWS can reclaim them with a short interruption notice", "They cannot be terminated", "They exclude all storage", "They require Enterprise Support"], "a": 0, "e": "Spot capacity is interruptible with a two-minute warning — ideal for fault-tolerant, flexible workloads.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which workload should run on On-Demand rather than Spot?", "c": ["A short-term, spiky, uninterruptible production API", "A fault-tolerant batch render farm", "A genomic checkpointing pipeline", "A container fleet of stateless workers"], "a": 0, "e": "On-Demand suits short-term and uninterruptible needs; Spot suits interruptible, flexible jobs.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which tool models and compares the total cost of on-premises versus AWS deployments?", "c": ["AWS Pricing Calculator", "AWS Budgets", "Cost Explorer only", "AWS Artifact"], "a": 0, "e": "The Pricing Calculator estimates TCO and monthly costs for candidate architectures before you commit.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which Support plan includes a Technical Account Manager (TAM)?", "c": ["Enterprise", "Business", "Developer", "Basic"], "a": 0, "e": "Enterprise Support adds a TAM, concierge billing and response-time SLAs measured in minutes.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which Support plan is included free with every AWS account?", "c": ["Basic", "Business", "Developer", "Enterprise Lite"], "a": 0, "e": "Basic Support: 24/7 account service, documentation, whitepapers and forums — no technical case support.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Under Business Support, what is the target response time for a production system down case?", "c": ["1 hour", "24 hours", "12 hours", "15 minutes"], "a": 0, "e": "Business Support targets under one hour for production-down; Enterprise improves on it further.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "What does consolidated billing in AWS Organizations do?", "c": ["Combines payment across member accounts, with volume discounts applied on the aggregated usage", "Hides individual account charges from the payer", "Separates each account into its own invoice permanently", "Deletes unused accounts automatically"], "a": 0, "e": "One payer account receives a single bill; aggregated usage can unlock tiered pricing benefits.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which tool visualizes spending patterns and forecasts future costs from usage history?", "c": ["AWS Cost Explorer", "AWS Trusted Advisor", "AWS Config", "Amazon Inspector"], "a": 0, "e": "Cost Explorer graphs costs and usage over time, groups by service or tag, and forecasts up to 12 months.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "What is the fastest way to get alerted BEFORE costs exceed a set threshold?", "c": ["Create an AWS Budget with an alert threshold", "Read the monthly PDF invoice", "Call Basic Support", "Check S3 versioning"], "a": 0, "e": "AWS Budgets triggers alarms (email/SNS) when cost or usage forecasts cross your custom thresholds.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which mechanism attributes AWS spend to projects or departments?", "c": ["Cost allocation tags", "S3 lifecycle policies", "IAM instance profiles", "Availability Zone placement"], "a": 0, "e": "Activating cost allocation tags lets Cost Explorer and budgets group spend by team, project or environment.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which two cost-optimization moves fit 'pay only for what you use'?", "c": ["Right-size over-provisioned instances and stop idle development instances overnight", "Buy larger instances for headroom and leave them always on", "Enable CloudTrail and Macie", "Move all workloads to Snowball"], "a": 0, "e": "Right-sizing plus scheduled shutdown of non-production resources is classic cost hygiene.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "S3 Standard pricing charges for which dimensions?", "c": ["Storage used, requests made, and data transfer out (retrieval for archive classes)", "A flat monthly fee per bucket", "Only the number of buckets", "Per-IAM-user surcharges"], "a": 0, "e": "You pay for what you store, how often you call it, and egress — no minimums on Standard.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "Which plan adds a 24/7 cloud-support engineer with chat and phone for anyone in the account?", "c": ["Business", "Basic", "Developer", "Enterprise only"], "a": 0, "e": "Business Support unlocks 24/7 phone/chat technical support with unlimited contacts.", "src": "", "srcLabel": ""}, {"d": "BIL", "q": "What is one financial benefit of the AWS Free Tier during a proof-of-concept?", "c": ["Eligible services cost nothing within free-tier limits for 12 months", "All Region data transfer is free forever", "Reserved Instances refund themselves", "Enterprise Support is included"], "a": 0, "e": "Free Tier lets POCs run within limits at no cost — watch usage to avoid surprise charges.", "src": "", "srcLabel": ""}, {"d": "CC", "q": "Which of these is a stated benefit of moving to the AWS Cloud?", "c": ["Trade capital expense (buying servers up front) for variable expense (pay only when you use it)", "You must sign a 5-year contract before using any service", "You have to guess your server capacity months in advance", "All AWS services cost the same no matter how much you use"], "a": 0, "e": "This is advantage #1 of AWS's 'Six Advantages of Cloud Computing': trade capital expense for variable expense. Instead of buying servers before you know how much you'll use them, you pay only when you consume the resource — and you stop paying when you stop.", "src": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html", "srcLabel": "AWS Overview whitepaper — Six advantages of cloud computing"}, {"d": "CC", "q": "You launch an EC2 instance. Under the Shared Responsibility Model, which task is YOURS, not AWS's?", "c": ["Patching the guest operating system running on the instance", "Powering the physical data center", "Repairing the physical host server's failed disk", "Securing the building the data center is in"], "a": 0, "e": "Security IN the cloud is the customer's job: the guest OS (including updates and security patches), applications, IAM configuration, and data. The physical plant — power, building, host hardware repairs — stays with AWS.", "src": "https://aws.amazon.com/compliance/shared-responsibility-model/", "srcLabel": "AWS Shared Responsibility Model"}, {"d": "CC", "q": "What does running an application across MULTIPLE Availability Zones inside one Region give you?", "c": ["Improved fault tolerance — one zone failing does not take your app down", "A discount on your AWS bill", "A single data center that runs faster", "Automatic database encryption"], "a": 0, "e": "Each Region has multiple, physically isolated Availability Zones (each an independent group of data centers with its own power, cooling, and networking). Deploying across several AZs keeps the application alive if one zone fails — that is fault tolerance and high availability.", "src": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/", "srcLabel": "AWS Global Infrastructure — Regions and Availability Zones"}, {"d": "CC", "q": "Which AWS tool gives you a cost estimate for an architecture BEFORE you build it?", "c": ["AWS Pricing Calculator", "AWS CloudTrail", "Amazon CloudWatch", "AWS Artifact"], "a": 0, "e": "The AWS Pricing Calculator lets you model services, configure options, and get a monthly cost estimate before you provision anything. CloudTrail is audit logging, CloudWatch is monitoring, Artifact is compliance documents — none of them price things.", "src": "https://calculator.aws/", "srcLabel": "AWS Pricing Calculator"}, {"d": "CC", "q": "In cloud terms, what does ELASTICITY mean?", "c": ["Acquire as much capacity as you need now, scale down when you don't, and pay only for what you use", "The ability to physically stretch a server rack", "Paying the same fixed amount every month no matter what you use", "Keeping every server running at 100% all the time"], "a": 0, "e": "Elasticity is the cloud advantage that kills 'guessing capacity': you provision what you need this week, shrink it when demand drops, and the bill follows usage. AWS's own words: stop guessing capacity — and stop paying for idle resources.", "src": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html", "srcLabel": "AWS Overview whitepaper — Six advantages of cloud computing"}, {"d": "CC", "q": "'Go global in minutes' is part of which cloud advantage?", "c": ["Increased speed and agility", "Trade capital expense for variable expense", "Benefit from massive economies of scale", "Stop spending money running and maintaining data centers"], "a": 0, "e": "Under 'Increase speed and agility', AWS lists the ability to deploy applications in Regions around the world in minutes — resources are a click away instead of a shipping-and-install project. It's about how FAST you can expand, not how cheap.", "src": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html", "srcLabel": "AWS Overview whitepaper — Six advantages of cloud computing"}, {"d": "SEC", "q": "Which of these follows the IAM best practice of LEAST PRIVILEGE?", "c": ["Grant only the permissions a user needs to do their job — start with the minimum and add as required", "Give every user AdministratorAccess so they never get blocked", "Share one IAM user among the whole team", "Attach full permissions to every policy 'just in case'"], "a": 0, "e": "IAM best practices: start with minimum permissions and grant additional ones as needed (least privilege), and one IAM identity per human/user — never share accounts. Blanket Admin access violates the principle and is a classic exam distractor.", "src": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html", "srcLabel": "IAM Best Practices — AWS documentation"}, {"d": "SEC", "q": "What is the difference between an IAM ROLE and an IAM USER?", "c": ["A role provides temporary credentials that services or users can assume — no long-lived access keys", "A role is a permanent user account with a stored password", "Roles are only for humans; users are only for AWS services", "A role is a region; a user is a service"], "a": 0, "e": "An IAM user is a permanent identity with long-term credentials. An IAM role is assumable: it hands out temporary security credentials and is the right tool for EC2 instances, Lambda functions, and cross-account access — no hardcoded keys to leak.", "src": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html", "srcLabel": "IAM Roles — AWS documentation"}, {"d": "SEC", "q": "Which security layer acts as a virtual firewall at the INSTANCE level (stateful)?", "c": ["Security Groups", "Network Access Control Lists (NACLs)", "AWS Shield", "Route 53"], "a": 0, "e": "A security group controls traffic to a single EC2 instance and is stateful (return traffic is automatically allowed). A NACL filters at the subnet level and is stateless — every return packet is checked against rules. Exam favorite: know the pair.", "src": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-security-groups.html", "srcLabel": "EC2 Security Groups — AWS documentation"}, {"d": "SEC", "q": "An auditor asks for AWS's SOC compliance reports. Where do you download them?", "c": ["AWS Artifact", "AWS Trusted Advisor", "AWS Cost Explorer", "Amazon Inspector"], "a": 0, "e": "AWS Artifact is the self-service portal for AWS compliance documents — SOC reports, PCI attestations, and agreements, on demand, no support ticket required. This is the classic 'where do I get the audit report' answer.", "src": "https://aws.amazon.com/artifact/", "srcLabel": "AWS Artifact"}, {"d": "SEC", "q": "Which service RECORDS API calls and activity in your AWS account for auditing ('who did what, when')?", "c": ["AWS CloudTrail", "Amazon CloudWatch", "AWS Config", "Amazon Inspector"], "a": 0, "e": "CloudTrail logs every API call — who made it, from where, when, and with what result. It's the account's flight recorder for audits and investigations. CloudWatch is about performance metrics and alarms, not the audit trail.", "src": "https://aws.amazon.com/cloudtrail/", "srcLabel": "AWS CloudTrail"}, {"d": "SEC", "q": "Which service creates, stores, and rotates ENCRYPTION KEYS for you?", "c": ["AWS Key Management Service (KMS)", "AWS Secrets Manager", "Amazon S3", "AWS Certificate Manager"], "a": 0, "e": "KMS is the managed key service: create keys, control their use with policies, rotate them, and integrate encryption with S3, EBS, RDS, and more. (Secrets Manager stores credentials like passwords — a good distractor, but it's not the key-management answer.)", "src": "https://aws.amazon.com/kms/", "srcLabel": "AWS KMS"}, {"d": "SEC", "q": "Which AWS service protects against Distributed Denial of Service (DDoS) attacks — with Standard tier free for everyone?", "c": ["AWS Shield", "AWS WAF", "Amazon GuardDuty", "AWS Firewall Manager"], "a": 0, "e": "AWS Shield Standard is automatically included at no cost for all customers and defends against the most common DDoS layers; Shield Advanced is the paid tier. WAF filters web requests by rules — related, but the DDoS shield is Shield.", "src": "https://aws.amazon.com/shield/", "srcLabel": "AWS Shield"}, {"d": "SEC", "q": "In AWS Organizations, what do Service Control Policies (SCPs) do?", "c": ["Set account-level guardrails that limit what member accounts can do, even their admins", "Automatically pay all member accounts' bills", "Create IAM users for every account in the organization", "Monitor CloudWatch alarms across regions"], "a": 0, "e": "SCPs are central guardrails: attached at the organization, OU, or account level, they define the MAXIMUM available permissions for member accounts — an SCP denial wins even over an account admin's IAM allow. That's central governance.", "src": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html", "srcLabel": "Service Control Policies — AWS Organizations docs"}, {"d": "TEC", "q": "Which compute service runs your code WITHOUT provisioning or managing servers, billing per request — with a 15-minute maximum execution time per invocation?", "c": ["AWS Lambda", "Amazon EC2", "Amazon RDS", "AWS Elastic Beanstalk"], "a": 0, "e": "Lambda is serverless compute: upload code, AWS runs it in response to triggers, you pay per request and per millisecond of compute. The 15-minute cap per invocation is a classic exam detail — long-running jobs belong on EC2.", "src": "https://aws.amazon.com/lambda/", "srcLabel": "AWS Lambda"}, {"d": "TEC", "q": "Which service is AWS's object storage, built for 99.999999999% (11 nines) durability?", "c": ["Amazon S3", "Amazon EBS", "Amazon DynamoDB", "Amazon EFS"], "a": 0, "e": "S3 stores objects (files) in buckets and is engineered for 11 nines of durability by redundantly storing data across multiple facilities. EBS is block storage attached to one EC2 instance; EFS is shared file storage; DynamoDB is a database.", "src": "https://aws.amazon.com/s3/", "srcLabel": "Amazon S3"}, {"d": "TEC", "q": "You must archive compliance tapes that will almost never be read (maybe once a year) for the LOWEST possible cost. Which S3 storage class?", "c": ["S3 Glacier Deep Archive", "S3 Standard", "S3 Standard-IA", "S3 One Zone-IA"], "a": 0, "e": "Glacier Deep Archive is the cheapest S3 class — designed for archival accessed roughly once or twice a year, with retrieval measured in hours. Standard is frequent access; Standard-IA and One Zone-IA sit in the middle for less-frequent access.", "src": "https://aws.amazon.com/s3/storage-classes/", "srcLabel": "Amazon S3 Storage Classes"}, {"d": "TEC", "q": "What does Amazon CloudFront do?", "c": ["Caches content at edge locations around the world so users get it from the nearest one — a Content Delivery Network", "Stores database backups in one region", "Runs monthly billing reports", "Manages SSH keys for EC2"], "a": 0, "e": "CloudFront is AWS's CDN: your content is cached in edge locations worldwide, so a viewer in Manila fetches from an edge near Manila instead of crossing the ocean to us-east-1. Lower latency, less load on the origin.", "src": "https://aws.amazon.com/cloudfront/", "srcLabel": "Amazon CloudFront"}, {"d": "TEC", "q": "Which service MONITORS performance — collecting metrics, logs, and triggering alarms when something crosses a threshold?", "c": ["Amazon CloudWatch", "AWS CloudTrail", "AWS Artifact", "Amazon Inspector"], "a": 0, "e": "CloudWatch = performance: metrics, logs, dashboards, alarms (CPU high? disk full? trigger an action). CloudTrail = audit (API activity). The pair is the most-confused duo on the exam — remember: Watch the health, Trail the history.", "src": "https://aws.amazon.com/cloudwatch/", "srcLabel": "Amazon CloudWatch"}, {"d": "TEC", "q": "A small team wants to deploy a web application quickly WITHOUT managing the underlying infrastructure — AWS handles capacity, load balancing, and health checks from their code. Which service fits?", "c": ["AWS Elastic Beanstalk", "AWS Organizations", "Amazon Route 53", "AWS Budgets"], "a": 0, "e": "Elastic Beanstalk is the platform-as-a-service answer: upload code, Beanstalk provisions EC2, load balancing, auto scaling, and health monitoring for you — you manage the application, it manages the plumbing. (Lightsail is the other 'simplified' option — a fixed-size VPS; Beanstalk is the deploy-your-app answer.)", "src": "https://aws.amazon.com/elasticbeanstalk/", "srcLabel": "AWS Elastic Beanstalk"}, {"d": "BIL", "q": "A database runs steadily 24/7 and will for years. Which EC2 pricing model gives the BIGGEST discount for that commitment?", "c": ["Reserved Instances (1- or 3-year commitment)", "On-Demand", "Spot Instances", "Dedicated Hosts billed hourly at list price"], "a": 0, "e": "Reserved Instances trade a 1- or 3-year commitment for the largest discount (up to ~72% vs On-Demand) — the right model for steady, always-on workloads. Spot (up to ~90% off) can be interrupted with 2 minutes' notice, so it's wrong for a steady production database.", "src": "https://aws.amazon.com/ec2/pricing/", "srcLabel": "Amazon EC2 Pricing"}, {"d": "BIL", "q": "A fault-tolerant batch job can be interrupted and restarted safely. Which pricing model saves the MOST money (up to ~90% off)?", "c": ["Spot Instances", "Reserved Instances", "On-Demand", "Scheduled Instances"], "a": 0, "e": "Spot Instances are AWS's spare capacity, sold at up to ~90% off — but AWS can reclaim them with a 2-minute warning. Fault-tolerant, interruptible work (batch, rendering, CI) is exactly the Spot use case; a steady database is not.", "src": "https://aws.amazon.com/ec2/spot/", "srcLabel": "Amazon EC2 Spot Instances"}, {"d": "BIL", "q": "What does PAY-AS-YOU-GO pricing mean on AWS?", "c": ["You pay only for the resources you actually use, and stop paying when you stop using them", "You pay one flat fee for all services every month", "You pay for a whole year of every service up front", "You pay only when something breaks"], "a": 0, "e": "Pay-as-you-go is the core pricing model: per hour, per gigabyte, per request. Terminate the instance, close the bill line. No idle hardware invoices — the anti-'capital expense' principle from Domain 1, seen from the billing side.", "src": "https://aws.amazon.com/pricing/", "srcLabel": "AWS Pricing — How it works"}, {"d": "BIL", "q": "Which tool sends you an ALERT (email/SNS) when your spending crosses a custom threshold you set?", "c": ["AWS Budgets", "AWS Cost Explorer", "AWS Pricing Calculator", "AWS Trusted Advisor"], "a": 0, "e": "AWS Budgets watches actual or forecasted spend against thresholds you define and fires alerts. Cost Explorer VISUALIZES and analyzes spend after the fact; the Pricing Calculator estimates before; neither alerts on its own.", "src": "https://aws.amazon.com/aws-cost-management/aws-budgets/", "srcLabel": "AWS Budgets"}, {"d": "BIL", "q": "What is the benefit of CONSOLIDATED BILLING in AWS Organizations?", "c": ["One bill for all member accounts — and their combined usage can unlock volume discount tiers", "Each account gets its own separate invoice", "It eliminates all AWS charges", "It converts all costs to a single currency automatically"], "a": 0, "e": "Consolidated billing rolls every member account into one payer bill, and — the exam point — usage across accounts is COMBINED for volume discounts and RI sharing. Simpler paperwork, cheaper aggregate spend.", "src": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html", "srcLabel": "Consolidated billing — AWS Billing docs"}, {"d": "BIL", "q": "A company runs production workloads and needs 24/7 access to Cloud Support Engineers (phone and chat). Which Support plan?", "c": ["Business Support", "Basic Support", "Developer Support", "AWS Free Tier support"], "a": 0, "e": "Business Support adds 24/7 phone/chat with Cloud Support Engineers and unlimited contacts/cases — the 'production workload' plan. Basic is free (account questions, documentation); Developer is for experimenting/testing, not production.", "src": "https://aws.amazon.com/premiumsupport/plans/", "srcLabel": "AWS Support Plans"}, {"d": "BIL", "q": "Which tool automatically checks your environment against AWS best practices across cost optimization, performance, security, and fault tolerance?", "c": ["AWS Trusted Advisor", "AWS Artifact", "Amazon CloudFront", "AWS WAF"], "a": 0, "e": "Trusted Advisor is the built-in advisor: it scans your account and flags best-practice gaps in cost, performance, security, and fault tolerance (plus service limits). Core checks are available to every customer — the classic 'who watches my account's hygiene' answer.", "src": "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/", "srcLabel": "AWS Trusted Advisor"}];
+
+let BANK = (function(){
+  try{
+    const o = JSON.parse(localStorage.getItem("tg-bank-v1"));
+    if (Array.isArray(o) && o.length >= 20 && o.every(q => q && q.q && Array.isArray(q.c) && q.c.length===4 && Number.isInteger(q.a) && q.a>=0 && q.a<4)) return o;
+  }catch(e){}
+  return BASE_BANK;
+})();
+
+/* ===================== PERSISTENCE ===================== */
+const SKEY = "triviagate-v1";
+let P = { xp:0, best:0, badges:[], forgeKeys:"" };
+try{ const s = JSON.parse(localStorage.getItem(SKEY)); if(s) P = Object.assign(P, s); }catch(e){}
+const saveP = () => localStorage.setItem(SKEY, JSON.stringify(P));
+
+const RANKS = [[0,"RECRUIT"],[100,"AIRMAN"],[250,"SENIOR AIRMAN"],[450,"TECH SERGEANT"],[700,"MASTER SERGEANT"],
+  [1000,"SECOND LIEUTENANT"],[1400,"FIRST LIEUTENANT"],[1900,"CAPTAIN"],[2500,"MAJOR"],[3200,"COLONEL"],[4000,"COMMANDER"]];
+const BADGE_NAMES = { first:"FIRST BLOOD", board:"BOARD CLEAR", streak10:"RUSH 10-STREAK", exam:"EXAM PASS 70+", forge:"FORGE SMITH", perfect:"PERFECT EXAM" };
+function rankFor(xp){ let r = RANKS[0][1]; RANKS.forEach(([t,n])=>{ if(xp>=t) r=n; }); return r; }
+function nextRankXP(xp){ for(const [t] of RANKS){ if(xp<t) return t; } return xp; }
+function award(k){ if(!P.badges.includes(k)){ P.badges.push(k); toast("BADGE UNLOCKED — " + BADGE_NAMES[k]); } }
+function addXP(n){ P.xp = Math.max(0, P.xp + n); saveP(); refreshShipbar(); }
+function refreshShipbar(){
+  document.getElementById("rankName").textContent = rankFor(P.xp);
+  document.getElementById("xpVal").textContent = P.xp;
+  document.getElementById("xpNext").textContent = nextRankXP(P.xp);
+  document.getElementById("bsVal").textContent = P.best;
+  document.getElementById("bdVal").textContent = P.badges.length;
+}
+
+/* ===================== AUDIO ===================== */
+let AC = null;
+function ac(){ return AC = AC || new (window.AudioContext||window.webkitAudioContext)(); }
+function tone(f, d, type, g, when){
+  if(!SOUND) return;
+  try{ const c=ac(), o=c.createOscillator(), gn=c.createGain();
+    o.type=type||"sine"; o.frequency.value=f;
+    gn.gain.setValueAtTime(g||0.05, c.currentTime+(when||0));
+    gn.gain.exponentialRampToValueAtTime(0.0001, c.currentTime+(when||0)+d);
+    o.connect(gn).connect(c.destination);
+    o.start(c.currentTime+(when||0)); o.stop(c.currentTime+(when||0)+d+0.05);
+  }catch(e){}
+}
+const sfx = {
+  ok(){ tone(660,0.09,"triangle",0.06); tone(990,0.14,"triangle",0.05,0.07); },
+  no(){ tone(160,0.16,"sawtooth",0.05); tone(110,0.22,"sawtooth",0.04,0.07); },
+  tick(){ tone(880,0.02,"sine",0.02); },
+  go(){ tone(440,0.08,"square",0.05); tone(660,0.1,"square",0.05,0.08); tone(880,0.14,"square",0.05,0.16); },
+};
+
+/* ===================== UI HELPERS ===================== */
+let SOUND = P.sound !== false;
+const $ = id => document.getElementById(id);
+let toastT = null;
+function toast(m){ const t=$("toast"); t.textContent=m; t.classList.add("show");
+  clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove("show"),2400); }
+function clearFx(){ const p=$("pop"); if(p) p.classList.remove("go"); const t=$("toast"); if(t) t.classList.remove("show"); clearTimeout(toastT); }
+function pop(txt, color){ const p=$("pop"); p.textContent=txt; p.style.color=color||"#3ecf72";
+  p.classList.remove("go"); void p.offsetWidth; p.classList.add("go"); }
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+function withShuffledChoices(q){
+  const idx = shuffle([0,1,2,3]);
+  return { d:q.d, q:q.q, e:q.e,
+    c: idx.map(i=>q.c[i]), a: idx.indexOf(q.a) };
+}
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const KEYS = ["1","2","3","4"];
+
+/* mode state */
+let MODE = null;            // "jeopardy" | "rush" | "exam" | "forge"
+let timerId = null, timeLeft = 0, acceptInput = false, advanceT = null, pendingAdvance = null;
+function setTimer(sec, onTick, onEnd){
+  clearInterval(timerId); timeLeft = sec;
+  timerId = setInterval(()=>{ timeLeft--; onTick && onTick(timeLeft);
+    if(timeLeft<=0){ clearInterval(timerId); onEnd && onEnd(); } }, 1000);
+}
+function stopTimers(){ clearInterval(timerId); timerId=null; clearTimeout(advanceT); advanceT=null; pendingAdvance=null; }
+function armAdvance(fn, ms){ pendingAdvance = fn; advanceT = setTimeout(()=>{ advanceT=null; const f=pendingAdvance; pendingAdvance=null; if(f) f(); }, ms); }
+function skipAdvance(){ if(advanceT){ clearTimeout(advanceT); advanceT=null; const f=pendingAdvance; pendingAdvance=null; if(f) f(); } }
+function setHud(html){ $("hud").innerHTML = html; }
+
+function show(id){ ["boot","game","summary"].forEach(s=>$(s).classList.toggle("hidden", s!==id)); }
+function goMenu(){ stopTimers(); MODE=null; acceptInput=false; setHud(""); clearFx(); show("boot"); }
+
+/* ===================== JEOPARDY ===================== */
+const J_VALUES = [100,200,300,400,500];
+const J = {};
+function startJeopardy(){
+  MODE="jeopardy"; clearFx(); show("game"); $("mTitle").textContent="JEOPARDY · 4 DOMAINS × 5 VALUES";
+  J.score=0; J.streak=0; J.done=0; J.dd=Math.floor(Math.random()*20);
+  J.byCat={};
+  Object.keys(DOMAINS).forEach(d=>{
+    let col = shuffle(BANK.filter(q=>q.d===d)).slice(0,5);
+    if(col.length<5) col = col.concat(shuffle(BANK.filter(q=>col.indexOf(q)<0)).slice(0,5-col.length));
+    J.byCat[d]=col;
+  });
+  renderJeopardy(); updHud("SCORE","0");
+}
+function renderJeopardy(){
+  let html = '<div class="jboard">';
+  Object.keys(DOMAINS).forEach(d=>{ html += '<div class="jhead">'+esc(DOMAINS[d])+'</div>'; });
+  for(let row=0; row<5; row++)
+    Object.keys(DOMAINS).forEach((d,col)=>{
+      const i = row*4+col, v = J_VALUES[row];
+      const used = J["used"+i], dd = (i===J.dd && !used);
+      html += '<div class="jtile'+(used?" used":"")+(dd?" dd":"")+'" data-i="'+i+'" data-v="'+v+'">'+v+'</div>';
+    });
+  html += '</div><div class="keys" style="margin-top:12px">click a value — wrong answers pay the house · ◆ hides a Daily Double</div>';
+  $("stage").innerHTML = html;
+  document.querySelectorAll(".jtile").forEach(t=>t.addEventListener("click",()=>openJTile(+t.dataset.i, +t.dataset.v)));
+}
+function updHud(label, val){
+  const n = lockedRemainingJ();
+  $("hud").innerHTML = label+' <b>'+val+'</b> · STREAK <b>'+(J.streak||0)+'</b> · TILES LEFT <b>'+n+'</b>';
+}
+function lockedRemainingJ(){ return 20 - J.done; }
+function openJTile(i, v){
+  const tile = document.querySelector('.jtile[data-i="'+i+'"]');
+  if(!tile || tile.classList.contains("used")) return;
+  const qq = J.byCat[Object.keys(DOMAINS)[i%4]][Math.floor(i/4)];
+  if(!qq){ toast("The bank has no question for this tile — pick another."); return; }
+  J.cur = { i, v, q: withShuffledChoices(qq), dd: i===J.dd };
+  J["used"+i] = true; J.done++;
+  tile.classList.add("used");
+  sfx.go();
+  $("stage").innerHTML = qCardHTML(J.cur.q, (J.cur.dd?"DAILY DOUBLE — DOUBLE VALUE":"JEOPARDY · $"+v));
+  bindChoices(answerJeopardy);
+  acceptInput = true;
+  setTimer(30, (s)=>{ const b=document.getElementById("tbar"); if(b) b.style.width=(s/30*100)+"%"; }, ()=>answerJeopardy(-1));
+}
+function answerJeopardy(pick){
+  if(!acceptInput) return; acceptInput=false; stopTimers();
+  const q = J.cur.q, right = pick===q.a;
+  const gain = J.cur.v * (J.cur.dd?2:1);
+  if(right){ J.score += gain; J.streak++; sfx.ok(); pop("+$"+gain,"#3ecf72"); if(!P.badges.includes("first")) award("first"); }
+  else { J.score = Math.max(0, J.score - gain); J.streak = 0; sfx.no(); pop(pick===-1?"TIME OUT":"−$"+gain,"#e94f5a"); }
+  markChoices(right);
+  updHud("SCORE", "$"+J.score);
+  armAdvance(()=>{ if(MODE!=="jeopardy") return; if(J.done>=20) endRound("BOARD CLEARED", "$"+J.score, [["Final score","$"+J.score],["Best streak this board", String(J.streak)]], Math.max(0,Math.round(J.score/10))); else renderJeopardy(); }, 1750);
+}
+
+/* ===================== RUSH ===================== */
+const R = {};
+function startRush(){
+  MODE="rush"; clearFx(); show("game"); $("mTitle").textContent="RUSH · 15 QUESTIONS · 20s EACH";
+  R.list = shuffle(BANK).slice(0,15).map(withShuffledChoices);
+  R.i=0; R.score=0; R.streak=0; R.best=0; R.correct=0;
+  setHud('SCORE <b>0</b> · STREAK <b>0</b> · DONE <b>0/'+R.list.length+'</b>');
+  sfx.go(); nextRushQ();
+}
+function rushHud(){
+  setHud('SCORE <b>'+R.score+'</b> · STREAK <b>'+R.streak+'</b> · DONE <b>'+Math.min(R.i, R.list.length)+'/'+R.list.length+'</b>');
+}
+function nextRushQ(){
+  if(R.i>=R.list.length){ endRush(); return; }
+  R.cur = R.list[R.i]; R.startT = Date.now();
+  rushHud();
+  $("stage").innerHTML = qCardHTML(R.cur, "RUSH · Q "+(R.i+1)+"/"+R.list.length,
+    '<div class="bar blue" style="margin-bottom:12px"><i id="tbar" style="width:100%"></i></div>');
+  bindChoices(answerRush);
+  acceptInput = true;
+  setTimer(20, (s)=>{ const b=$("tbar"); if(b){ b.style.width=(s/20*100)+"%"; if(s<=5) sfx.tick(); } }, ()=>answerRush(-1));
+}
+function answerRush(pick){
+  if(!acceptInput) return; acceptInput=false; stopTimers();
+  const q = R.cur, right = pick===q.a;
+  const secLeft = Math.max(0, Math.round((20000-(Date.now()-R.startT))/1000));
+  if(right){
+    R.streak++; R.correct++;
+    R.best = Math.max(R.best, R.streak);
+    const mult = 1 + Math.min(R.streak-1,10)*0.1;
+    const pts = Math.round((100 + secLeft*10) * mult);
+    R.score += pts; sfx.ok(); pop("+"+pts + (mult>1?"  ×"+mult.toFixed(1):""), "#3ecf72");
+    if(R.streak>=10) award("streak10");
+    if(!P.badges.includes("first")) award("first");
+  } else { R.streak=0; sfx.no(); pop(pick===-1?"TIME OUT":"MISS","#e94f5a"); }
+  markChoices(right);
+  R.i++;
+  rushHud();
+  armAdvance(nextRushQ, right?750:1600);
+}
+function endRush(){
+  P.best = Math.max(P.best, R.best); saveP();
+  endRound("RUSH COMPLETE", R.score, [["Score", String(R.score)],["Correct", R.correct+" / "+R.list.length],["Best streak", String(R.best)]], R.correct*10 + (R.best>=10?50:0));
+}
+
+/* ===================== FLASHBACK ===================== */
+const FB = {};
+function startFlashback(){
+  MODE="flashback"; clearFx(); show("game"); $("mTitle").textContent="FLASHBACK · SELF-GRADED DECK";
+  FB.list = shuffle(BANK); FB.i=0; FB.knew=0; FB.missed=0; FB.flipped=false;
+  fbCard();
+}
+function fbHud(){
+  setHud('CARD <b>'+Math.min(FB.i+1, FB.list.length)+'/'+FB.list.length+'</b> · KNEW <b>'+FB.knew+'</b> · MISSED <b>'+FB.missed+'</b>');
+}
+function fbCard(){
+  if(FB.i>=FB.list.length){
+    endRound("FLASHBACK COMPLETE", FB.knew+" / "+FB.list.length,
+      [["Knew it", String(FB.knew)],["Missed it", String(FB.list.length-FB.knew)]], FB.knew*5);
+    return;
+  }
+  FB.flipped=false; acceptInput=true; fbHud();
+  const q = FB.list[FB.i];
+  $("stage").innerHTML =
+    '<div class="qcard" style="text-align:center; padding:44px 24px">'+
+    '<div class="qmeta"><span>FLASHBACK · CARD '+(FB.i+1)+'/'+FB.list.length+'</span></div>'+
+    '<div class="qtext" style="font-size:20px; margin-bottom:20px">'+esc(q.q)+'</div>'+
+    '<div id="fbBack" class="explain hidden" style="text-align:left; border-left:none; font-size:15px; margin-bottom:16px">'+
+    '<b style="color:var(--green)">'+esc(q.c[q.a])+'</b><br>'+esc(q.e)+canonHTML(q)+'</div>'+
+    '<button class="ctl" id="fbFlip">'+(FB.flipped?"":"Flip · Enter")+'</button></div>'+
+    '<div class="keys" style="margin-top:12px; text-align:center">grade yourself honestly — <kbd>1</kbd> knew it · <kbd>2</kbd> missed it</div>';
+  $("fbFlip").addEventListener("click", fbFlip);
+}
+function fbFlip(){
+  if(FB.flipped) return;
+  FB.flipped=true; sfx.tick();
+  const b=$("fbBack"); if(b) b.classList.remove("hidden");
+  const f=$("fbFlip"); if(f) f.classList.add("hidden");
+}
+function fbGrade(knew){
+  if(!FB.flipped) return;
+  if(knew){ FB.knew++; sfx.ok(); pop("KNEW IT","#4ade80"); }
+  else { FB.missed++; sfx.no(); pop("MISSED IT","#f87171"); }
+  FB.i++; fbCard();
+}
+
+/* ===================== EXAM ===================== */
+const E = {};
+function startExam(){
+  MODE="exam"; clearFx(); show("game"); $("mTitle").textContent="EXAM · 20 QUESTIONS · 25 MIN";
+  E.picks = Array(20).fill(-1); E.flags = Array(20).fill(false);
+  E.qs = shuffle(BANK).slice(0,20).map(withShuffledChoices);
+  E.i=0; E.done=false; E._confirmed=false;
+  setHud('ANSWERED <b>0/20</b> · FLAGGED <b>0</b>');
+  renderExamQ();
+  setTimer(25*60, (s)=>{ const b=$("tbar"); if(b) b.style.width=(s/(25*60)*100)+"%";
+    const t=$("tclock"); if(t) t.textContent = Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+    if(s===60) toast("One minute left on the clock.");
+  }, ()=>{ toast("Time — auto-submitting."); submitExam(); });
+}
+function renderExamQ(){
+  const q = E.qs[E.i];
+  setHud('ANSWERED <b>'+E.picks.filter(p=>p>=0).length+'/20</b> · FLAGGED <b>'+E.flags.filter(Boolean).length+'</b>');
+  let nav = '<div class="exnav">';
+  for(let k=0;k<20;k++)
+    nav += '<div class="dot'+(k===E.i?" cur":"")+(E.picks[k]>=0?" done":"")+(E.flags[k]?" flag":"")+'" data-k="'+k+'">'+(k+1)+'</div>';
+  nav += '</div>';
+  $("stage").innerHTML = nav + qCardHTML(q, "EXAM · Q "+(E.i+1)+" OF 20",
+      '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px">'+
+      '<span style="font-size:13px; color:var(--amber)" id="tclock">25:00</span>'+
+      '<button class="ctl" id="flagBtn">'+(E.flags[E.i]?"Unflag":"Flag for review")+'</button></div>'+
+      '<div class="bar" style="margin-bottom:14px"><i id="tbar" style="width:100%"></i></div>', true) +
+    '<div style="margin-top:14px; display:flex; gap:10px; justify-content:flex-end">'+
+    (E.i>0?'<button class="ctl" id="prevBtn">Prev</button>':'')+
+    '<button class="ctl" id="nextBtn">'+(E.i<19?"Next":"Submit exam")+'</button></div>';
+  document.querySelectorAll(".exnav .dot").forEach(d=>d.addEventListener("click",()=>{ E.i=+d.dataset.k; renderExamQ(); }));
+  const fb=$("flagBtn"); if(fb) fb.addEventListener("click",()=>{ E.flags[E.i]=!E.flags[E.i]; renderExamQ(); });
+  const pb=$("prevBtn"); if(pb) pb.addEventListener("click",()=>{ E.i--; renderExamQ(); });
+  $("nextBtn").addEventListener("click",()=>{ if(E.i<19){ E.i++; renderExamQ(); } else submitExam(); });
+  acceptInput = true;
+  bindChoices(pick=>{ E.picks[E.i]=pick; renderExamQ(); }, E.picks[E.i]);
+}
+function submitExam(){
+  if(E.done) return;
+  const unanswered = E.picks.filter(p=>p<0).length;
+  if(unanswered>0 && !E._confirmed){
+    E._confirmed = true;
+    toast(unanswered+" unanswered — pressing submit again hands it in.");
+    return;
+  }
+  E.done = true; stopTimers();
+  let correct=0; const byDom={};
+  E.qs.forEach((q,i)=>{ byDom[q.d]=byDom[q.d]||[0,0]; byDom[q.d][1]++;
+    if(E.picks[i]===q.a){ correct++; byDom[q.d][0]++; } });
+  const pct = Math.round(correct/20*100);
+  const pass = pct>=70;
+  if(pass) award("exam");
+  if(pct===100) award("perfect");
+  let review = '<div class="review">';
+  E.qs.forEach((q,i)=>{
+    const ok = E.picks[i]===q.a;
+    review += '<div class="rev '+(ok?"ok":"no")+'"><span class="tag">'+(ok?"CORRECT":"MISSED")+'</span>'+
+      '<b>Q'+(i+1)+'.</b> '+esc(q.q)+'<br>Your answer: '+(E.picks[i]>=0?esc(q.c[E.picks[i]]):"—")+
+      '<br>Correct: <b>'+esc(q.c[q.a])+'</b><div class="ex">'+esc(q.e)+canonHTML(q)+'</div></div>';
+  });
+  review += '</div>';
+  $("stage").innerHTML =
+    '<div class="summary"><h2 style="color:'+(pass?"var(--green)":"var(--red)")+'">'+(pass?"PASS":"FAIL")+" — "+pct+"%</h2>"+
+    '<div class="bigscore">'+correct+' / 20</div>'+
+    '<div class="substats"><span>Pass line <b>70%</b></span><span>CLF-C02 scaled note <b>700 / 1000</b></span></div>'+
+    '<div class="domgrid">'+Object.keys(byDom).map(d=>'<div class="dom"><div class="dname">'+esc(DOMAINS[d])+'</div><div class="dscore">'+byDom[d][0]+"/"+byDom[d][1]+'</div></div>').join("")+'</div>'+
+    '<button class="ctl" id="revBtn">Toggle review</button> <button class="ctl" id="againBtn">Retake</button> <button class="ctl" id="menuBtn">Menu</button>'+
+    '<div id="revWrap" class="hidden" style="margin-top:16px">'+review+'</div></div>';
+  $("revBtn").addEventListener("click",()=>$("revWrap").classList.toggle("hidden"));
+  $("againBtn").addEventListener("click",startExam);
+  $("menuBtn").addEventListener("click",goMenu);
+  addXP(correct*10);
+  sfx[pass?"ok":"no"]();
+}
+
+/* ===================== FORGE ===================== */
+const F = {};
+function startForge(){
+  MODE="forge"; clearFx(); show("game"); $("mTitle").textContent="FORGE · AI QUESTION GENERATION";
+  setHud('BANK <b>'+BANK.length+'</b> · offline pattern forge + bring-your-own-key');
+  $("stage").innerHTML =
+    '<div class="forgebox">'+
+    '<h3 style="color:var(--purple)">Pattern Forge — offline</h3>'+
+    '<p>Builds fresh-feeling drills by rephrasing and reshuffling the verified '+BANK.length+'-item fact pool. No network, no keys, works on a plane. Honest label: pattern-generated, same facts.</p>'+
+    '<div class="row"><select id="fDomain">'+
+      Object.keys(DOMAINS).map(d=>'<option value="'+d+'">'+esc(DOMAINS[d])+'</option>').join("")+
+      '<option value="ALL">All domains</option></select>'+
+      '<button class="ctl" id="forgeOffline">Forge 5 drills</button></div>'+
+    '<div class="fgen">'+
+    '<h3 style="color:var(--blue)">Bring-your-own-key — real generation</h3>'+
+    '<p>Paste a key for any OpenAI-compatible endpoint. The key is stored in this browser only (localStorage) and sent straight to the endpoint you name — nowhere else.</p>'+
+    '<div class="row"><input type="text" id="fEp" style="flex:1; min-width:220px" placeholder="https://api.openai.com/v1/chat/completions">'+
+    '<input type="text" id="fModel" style="width:150px" placeholder="model (gpt-4o-mini)"></div>'+
+    '<div class="row"><input type="password" id="fKey" style="flex:1; min-width:220px" placeholder="API key — stays in this browser">'+
+    '<button class="ctl" id="forgeAI">Generate 5 via API</button></div>'+
+    '<p class="small" id="fStatus" style="color:var(--dim)"></p></div>'+
+    '<div id="fDrills" style="margin-top:16px"></div></div>';
+  $("fEp").value = P.forgeEp || "https://api.openai.com/v1/chat/completions";
+  $("fModel").value = P.forgeModel || "gpt-4o-mini";
+  $("fKey").value = P.forgeKeys || "";
+  $("forgeOffline").addEventListener("click",()=>forgeOffline($("fDomain").value));
+  $("forgeAI").addEventListener("click",forgeAI);
+}
+function drillUI(list, label){
+  let idx=0, right=0;
+  const box = $("fDrills");
+  function showQ(){
+    if(idx>=list.length){
+      box.innerHTML = '<p><b style="color:var(--green)">'+right+' / '+list.length+' forged drills correct</b> — XP earned, '+(right*20)+'.</p>';
+      addXP(right*20); sfx.ok(); award("forge"); refreshShipbar();
+      return;
+    }
+    const q = list[idx];
+    box.innerHTML = '<div class="qcard"><div class="qmeta"><span>'+esc(label)+' · DRILL '+(idx+1)+'/'+list.length+'</span></div>'+
+      '<div class="qtext">'+esc(q.q)+'</div><div class="choices">'+
+      q.c.map((c,i)=>'<div class="choice c'+i+'" data-p="'+i+'"><span class="key">'+KEYS[i]+'</span>'+esc(c)+'</div>').join("")+
+      '</div><div class="explain hidden" id="fEx"></div></div>';
+    box.querySelectorAll(".choice").forEach(el=>el.addEventListener("click",()=>pick(+el.dataset.p)));
+    acceptInput = true;
+  }
+  function pick(p){
+    if(!acceptInput) return; acceptInput=false;
+    const q = list[idx], ok = p===q.a;
+    if(ok){ right++; sfx.ok(); pop("+20","#3ecf72"); } else { sfx.no(); pop("MISS","#e94f5a"); }
+    box.querySelectorAll(".choice").forEach((el,i)=>{ if(i===q.a) el.classList.add("right"); if(i===p&&!ok) el.classList.add("wrong"); });
+    const ex = $("fEx"); ex.classList.remove("hidden"); ex.innerHTML = "<b>"+esc(q.c[q.a])+"</b> — "+esc(q.e)+canonHTML(q);
+    idx++; setTimeout(()=>{ if(MODE==="forge") showQ(); }, ok?900:1900);
+  }
+  showQ();
+}
+function forgeOffline(dom){
+  let pool = BANK.filter(q=>dom==="ALL"||q.d===dom);
+  if(pool.length<5) pool = BANK.slice();
+  const list = shuffle(pool).slice(0,5).map(q=>{
+    const stems = ["Quick drill: ", "Board check: ", "Rapid recall — ", "Proctor asks: ", "Chevron check: "];
+    const s = stems[Math.floor(Math.random()*stems.length)];
+    const nq = withShuffledChoices(q);
+    nq.q = s + nq.q; return nq;
+  });
+  sfx.go(); drillUI(list, "PATTERN FORGE · "+(dom==="ALL"?"ALL":DOMAINS[dom]));
+}
+async function forgeAI(){
+  const ep=$("fEp").value.trim(), model=$("fModel").value.trim(), key=$("fKey").value.trim(), dom=$("fDomain").value;
+  P.forgeEp=ep; P.forgeModel=model; P.forgeKeys=key; saveP();
+  if(!ep||!key){ $("fStatus").textContent = "Endpoint and key are both required."; return; }
+  $("fStatus").textContent = "Forging via "+model+" …";
+  const domainTxt = dom==="ALL" ? "AWS Certified Cloud Practitioner (CLF-C02)" : DOMAINS[dom]+" for the AWS CLF-C02 exam";
+  const prompt = 'Write 5 multiple-choice questions at AWS CLF-C02 difficulty about '+domainTxt+'. '+
+    'Reply with ONLY a JSON array, each item: {"q":"question","c":["choice1","choice2","choice3","choice4"],"a":0-3,"e":"one-sentence explanation"}. Facts must be accurate.';
+  try{
+    const res = await fetch(ep, { method:"POST",
+      headers:{ "Content-Type":"application/json", "Authorization":"Bearer "+key },
+      body: JSON.stringify({ model, temperature:0.7, messages:[{role:"user",content:prompt}] }) });
+    if(!res.ok) throw new Error("HTTP "+res.status);
+    const data = await res.json();
+    let txt = data.choices[0].message.content.trim().replace(/^```(json)?|```$/g,"");
+    const arr = JSON.parse(txt);
+    const list = arr.filter(x=>x.q&&x.c&&x.c.length===4).slice(0,5).map(x=>({ q:x.q, c:x.c, a:Math.max(0,Math.min(3,Number(x.a)||0)), e:x.e||"" }));
+    if(!list.length) throw new Error("no parseable questions");
+    $("fStatus").textContent = "Forged "+list.length+" questions — drill them below.";
+    sfx.go(); drillUI(list, "AI FORGE · "+(dom==="ALL"?"ALL":DOMAINS[dom]));
+  }catch(err){
+    $("fStatus").textContent = "Forge failed — "+err.message+". Check endpoint, key and model name.";
+    sfx.no();
+  }
+}
+
+/* ===================== SHARED QUESTION CARD ===================== */
+function qCardHTML(q, meta, extraHTML, noBar){
+  return '<div class="qcard"><div class="qmeta"><span>'+meta+'</span></div>'+
+    (extraHTML||"")+
+    '<div class="qtext">'+esc(q.q)+'</div><div class="choices">'+
+    q.c.map((c,i)=>'<div class="choice c'+i+'" data-p="'+i+'"><span class="key">'+KEYS[i]+'</span>'+esc(c)+'</div>').join("")+
+    '</div><div class="explain hidden" id="expl"></div></div>';
+}
+function bindChoices(handler, preselect){
+  document.querySelectorAll("#stage .choice").forEach(el=>{
+    el.addEventListener("click", ()=>handler(+el.dataset.p));
+    if(preselect!==undefined && +el.dataset.p===preselect) el.style.borderColor="var(--blue)";
+  });
+}
+
+function canonHTML(q){
+  if(!q.src) return "";
+  return ' <a href="'+esc(q.src)+'" target="_blank" rel="noopener" style="color:var(--blue)">CANON · '+esc(q.srcLabel||"source")+'</a>';
+}
+
+function markChoices(rightPickIdx){
+  const q = MODE==="jeopardy" ? J.cur.q : (MODE==="rush" ? R.cur : E.qs[E.i]);
+  document.querySelectorAll("#stage .choice").forEach((el,i)=>{
+    if(i===q.a) el.classList.add("right");
+    el.style.pointerEvents="none";
+  });
+  const ex = $("expl");
+  if(ex){ ex.classList.remove("hidden"); ex.innerHTML = "<b>"+esc(q.c[q.a])+"</b> — "+esc(q.e)+canonHTML(q); }
+}
+
+/* ===================== END ROUND ===================== */
+function endRound(title, score, statPairs, xpEarned){
+  stopTimers(); MODE=null; acceptInput=false; clearFx();
+  if(title==="BOARD CLEARED") award("board");
+  addXP(xpEarned);
+  $("summary").innerHTML =
+    '<h2>'+esc(title)+'</h2><div class="bigscore">'+esc(String(score))+'</div>'+
+    '<div class="substats">'+statPairs.map(([k,v])=>"<span>"+esc(k)+": <b>"+esc(v)+"</b></span>").join("")+
+    "<span>XP earned: <b>+"+xpEarned+"</b></span></div>"+
+    '<button class="ctl" id="sAgain">Run it back</button> <button class="ctl" id="sMenu">Menu</button>'+
+    '<div class="keys" style="margin-top:16px">rank: '+rankFor(P.xp)+' · '+P.badges.length+' badge(s) earned</div>';
+  show("summary");
+  $("sAgain").addEventListener("click",()=>{ if(title.indexOf("RUSH")===0) startRush(); else if(title.indexOf("BOARD")===0||title.indexOf("GATE")===0) startJeopardy(); else if(title.indexOf("FLASHBACK")===0) startFlashback(); else goMenu(); });
+  $("sMenu").addEventListener("click",goMenu);
+  refreshShipbar();
+}
+
+/* ===================== WIRING ===================== */
+document.querySelectorAll(".mode").forEach(m=>m.addEventListener("click",()=>{
+  const g=m.dataset.go;
+  if(g==="jeopardy") startJeopardy(); else if(g==="rush") startRush();
+  else if(g==="exam") startExam(); else if(g==="forge") startForge();
+  else if(g==="flashback") startFlashback();
+}));
+$("quitBtn").addEventListener("click",goMenu);
+$("specBtn").addEventListener("click",()=>$("specOv").classList.add("show"));
+$("specClose").addEventListener("click",()=>$("specOv").classList.remove("show"));
+$("soundBtn").addEventListener("click",()=>{ SOUND=!SOUND; P.sound=SOUND; saveP();
+  $("soundBtn").textContent = SOUND ? "♪ On" : "♪ Off"; });
+$("soundBtn").textContent = SOUND ? "♪ On" : "♪ Off";
+
+document.addEventListener("keydown",(e)=>{
+  for (const ov of ["instOv","canonOv","specOv"]) {
+    if($(ov).classList.contains("show") && e.key==="Escape"){ $(ov).classList.remove("show"); return; }
+  }
+  if(/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement && document.activeElement.tagName) || "")) return;
+  if(MODE==="flashback"){
+    if(e.key==="Escape") goMenu();
+    else if(e.key==="Enter"){ if(!FB.flipped) fbFlip(); }
+    else if(e.key==="1"){ if(acceptInput) fbGrade(true); }
+    else if(e.key==="2"){ if(acceptInput) fbGrade(false); }
+    return;
+  }
+  if(!MODE){ return; }
+  if(MODE==="forge"){
+    if(e.key==="Escape") goMenu();
+    else if(acceptInput && e.key>="1" && e.key<="4"){
+      const el = document.querySelector('#stage .choice[data-p="'+KEYS.indexOf(e.key)+'"]');
+      if(el && acceptInput) el.click();
+    }
+    return;
+  }
+  if(e.key>="1" && e.key<="4"){
+    const idx = KEYS.indexOf(e.key);
+    const el = document.querySelector('#stage .choice[data-p="'+idx+'"]');
+    if(el && acceptInput) el.click();
+  } else if(e.key==="Enter"){
+    if(MODE==="exam"){ const nb=$("nextBtn"); if(nb) nb.click(); }
+    else if(!acceptInput) skipAdvance();
+  } else if(e.key==="f"||e.key==="F"){
+    if(MODE==="exam"){ const fb=$("flagBtn"); if(fb) fb.click(); }
+  } else if(e.key==="Escape"){ goMenu(); }
+});
+const DOM_MAP = {"1":"CC","2":"SEC","3":"TEC","4":"BIL"};
+
+/* ===================== CANON ===================== */
+const CANON_PAGES = [
+  {label:"AWS Certified Cloud Practitioner — official exam page", url:"https://aws.amazon.com/certification/certified-cloud-practitioner/"},
+  {label:"CLF-C02 Exam Guide (official domain weightings)", url:"https://d1.awsstatic.com/training-and-certification/docs-ccp/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf"},
+  {label:"AWS Skill Builder — Cloud Practitioner Essentials (free course)", url:"https://skillbuilder.aws/"},
+  {label:"AWS Shared Responsibility Model", url:"https://aws.amazon.com/compliance/shared-responsibility-model/"},
+  {label:"AWS Global Infrastructure — Regions and Availability Zones", url:"https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"},
+  {label:"AWS Free Tier", url:"https://aws.amazon.com/free/"}
+];
+function renderCanon(){
+  const bySrc = {};
+  BANK.forEach(q=>{ if(q.src){ bySrc[q.src] = (bySrc[q.src]||0)+1; } });
+  const pending = BANK.filter(q=>!q.src).length;
+  let html = '<p style="font-size:12.5px; line-height:1.6; color:var(--text)"><b style="color:var(--blue)">'+BANK.length+
+    ' questions</b> in the live bank · <b style="color:var(--green)">'+Object.keys(bySrc).length+
+    ' canonical pages cited</b> · <b style="color:var(--amber)">'+pending+' source pending</b></p>'+
+    '<p style="font-size:11.5px; color:var(--dim); margin:6px 0 10px">The six pages every CLF-C02 fact ultimately hangs from:</p>';
+  html += CANON_PAGES.map(p=>'<div style="margin:4px 0"><a href="'+esc(p.url)+'" target="_blank" rel="noopener" style="color:var(--blue)">'+esc(p.label)+'</a></div>').join("");
+  html += '<p style="font-size:11.5px; color:var(--dim); margin:10px 0 4px">Per-question receipts cited in this bank:</p>';
+  html += Object.keys(bySrc).sort().map(u=>'<div style="margin:4px 0; font-size:12px"><a href="'+esc(u)+'" target="_blank" rel="noopener" style="color:var(--blue)">'+esc(u)+'</a> <span style="color:var(--dim)">×'+bySrc[u]+'</span></div>').join("");
+  $("canonList").innerHTML = html;
+}
+
+/* ===================== INSTRUCTOR (device-local bank ownership) ===================== */
+const LEDGER_KEY = "tg-ledger-v1";
+function getLedger(){ try{ return JSON.parse(localStorage.getItem(LEDGER_KEY)) || []; }catch(e){ return []; } }
+function logLedger(action, note){
+  const L = getLedger();
+  L.push({ ts:new Date().toISOString(), action:action, note:note });
+  while(L.length > 500) L.shift();
+  localStorage.setItem(LEDGER_KEY, JSON.stringify(L));
+}
+function persistBank(){
+  localStorage.setItem("tg-bank-v1", JSON.stringify(BANK));
+}
+function flash(msg){ const el=$("iMsg"); el.textContent=msg; setTimeout(()=>{ el.textContent=""; }, 3500); }
+function renderInstList(){
+  const dom = $("iDom").value, term = $("iSearch").value.trim().toLowerCase();
+  let idxs = BANK.map((q,i)=>({q,i}));
+  if(dom!=="ALL") idxs = idxs.filter(x=>x.q.d===dom);
+  if(term) idxs = idxs.filter(x=>(x.q.q||"").toLowerCase().indexOf(term)>=0);
+  $("iList").innerHTML = idxs.map(x=>
+    '<div style="display:flex; gap:8px; align-items:center; border:1px solid var(--line); border-radius:8px; padding:7px 9px; margin:5px 0; font-size:12px">'+
+    '<span style="flex:1">'+esc((x.q.q||"").slice(0,90))+'</span>'+
+    (x.q.src?'<span style="color:var(--green)">✓src</span>':'<span style="color:var(--amber)">pending</span>')+
+    '<button class="ctl" data-edit="'+x.i+'" style="padding:4px 9px">Edit</button>'+
+    '<button class="ctl" data-del="'+x.i+'" style="padding:4px 9px; color:var(--red)">Cut</button></div>').join("") ||
+    '<p style="color:var(--dim); font-size:12px">Nothing matches.</p>';
+  document.querySelectorAll("#iList [data-edit]").forEach(b=>b.addEventListener("click",()=>editForm(+b.dataset.edit)));
+  document.querySelectorAll("#iList [data-del]").forEach(b=>b.addEventListener("click",()=>{
+    const i = +b.dataset.del;
+    logLedger("CUT", BANK[i].q.slice(0,80));
+    BANK.splice(i,1); persistBank(); renderInstList(); flash("Question cut — signed to the ledger.");
+  }));
+}
+function editForm(i){
+  const q = i>=0 ? BANK[i] : {d:$("iDom").value==="ALL"?"CC":$("iDom").value, q:"", c:["","","",""], a:0, e:"", src:"", srcLabel:""};
+  const f = $("iForm"); f.classList.remove("hidden");
+  f.innerHTML =
+    '<div class="row"><select id="eD">'+Object.keys(DOMAINS).map(d=>'<option value="'+d+'"'+(q.d===d?" selected":"")+'>'+esc(DOMAINS[d])+'</option>').join("")+'</select>'+
+    '<span style="font-size:11px; color:var(--dim)">correct answer index: <input type="text" id="eA" style="width:40px" value="'+q.a+'"></span></div>'+
+    '<textarea id="eQ" rows="2" style="width:100%" placeholder="question text">'+esc(q.q)+'</textarea>'+
+    '<div class="row">'+[0,1,2,3].map(k=>'<input type="text" id="eC'+k+'" style="flex:1; min-width:150px" value="'+esc(q.c[k]||"")+'" placeholder="choice '+(k+1)+'">').join("")+'</div>'+
+    '<textarea id="eE" rows="2" style="width:100%" placeholder="explanation">'+esc(q.e||"")+'</textarea>'+
+    '<div class="row"><input type="text" id="eSrc" style="flex:1; min-width:200px" value="'+esc(q.src||"")+'" placeholder="canonical source URL">'+
+    '<input type="text" id="eSrcL" style="flex:1; min-width:160px" value="'+esc(q.srcLabel||"")+'" placeholder="source label"></div>'+
+    '<div class="row"><button class="ctl" id="eSave">Save (signed)</button><button class="ctl" id="eCancel">Cancel</button></div>';
+  $("eCancel").addEventListener("click",()=>f.classList.add("hidden"));
+  $("eSave").addEventListener("click",()=>{
+    const nq = { d:$("eD").value, q:$("eQ").value.trim(), c:[$("eC0").value.trim(),$("eC1").value.trim(),$("eC2").value.trim(),$("eC3").value.trim()],
+      a:Math.max(0,Math.min(3,parseInt($("eA").value,10)||0)), e:$("eE").value.trim(), src:$("eSrc").value.trim(), srcLabel:$("eSrcL").value.trim() };
+    if(!nq.q || nq.c.some(c=>!c)){ flash("Every question needs text and four choices."); return; }
+    if(i>=0){ BANK[i]=nq; logLedger("EDIT", nq.q.slice(0,80)); } else { BANK.push(nq); logLedger("ADD", nq.q.slice(0,80)); }
+    persistBank(); f.classList.add("hidden"); renderInstList(); flash("Saved — signed into the corrections ledger.");
+  });
+}
+function renderLedger(){
+  const L = getLedger(); const box = $("iLedgerBox");
+  box.classList.toggle("hidden");
+  if(box.classList.contains("hidden")) return;
+  box.innerHTML = '<h3 style="font-size:12px; letter-spacing:2px; color:var(--amber); margin-bottom:6px">APPEND-ONLY CORRECTIONS LEDGER — '+L.length+' entries</h3>'+
+    (L.slice().reverse().map(e=>'<div style="font-size:11.5px; color:var(--dim); border-left:2px solid var(--line); padding-left:8px; margin:5px 0"><b style="color:var(--text)">'+esc(e.action)+'</b> · '+esc(e.ts.replace("T"," ").slice(0,19))+' — '+esc(e.note)+'</div>').join("") || '<p style="color:var(--dim); font-size:12px">Empty — nothing has been corrected yet.</p>');
+}
+
+/* ===================== SKINS ===================== */
+const SKINS = ["SILVER CITY", "GATE ROOM", "ARCADE NIGHT"];
+function applySkin(s){
+  document.body.setAttribute("data-skin", s);
+  const idx = SKINS.indexOf(s);
+  $("skinBtn").textContent = SKINS[(idx+1)%SKINS.length];
+}
+
+/* ===================== WIRING ===================== */
+$("canonBtn").addEventListener("click",()=>{ renderCanon(); $("canonOv").classList.add("show"); });
+$("canonClose").addEventListener("click",()=>$("canonOv").classList.remove("show"));
+$("instBtn").addEventListener("click",()=>{
+  $("instOv").classList.add("show");
+  if($("instOv").dataset.bound) return;
+  $("instOv").dataset.bound = "1";
+  $("iDom").innerHTML = '<option value="ALL">All domains</option>' +
+    Object.keys(DOMAINS).map(d=>'<option value="'+d+'">'+esc(DOMAINS[d])+'</option>').join("");
+  $("iDom").addEventListener("change", renderInstList);
+  $("iSearch").addEventListener("input", renderInstList);
+  $("iAdd").addEventListener("click",()=>editForm(-1));
+  $("iExport").addEventListener("click",()=>{
+    const blob = new Blob([JSON.stringify(BANK, null, 1)], {type:"application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "triviagate-bank.json"; a.click();
+    flash("Bank exported — " + BANK.length + " questions.");
+  });
+  $("iImport").addEventListener("change",(ev)=>{
+    const f = ev.target.files[0]; if(!f) return;
+    const rd = new FileReader();
+    rd.onload = () => {
+      try{
+        const arr = JSON.parse(rd.result);
+        if(!Array.isArray(arr) || !arr.length || !arr.every(q=>q && q.q && Array.isArray(q.c) && q.c.length===4)) throw new Error("shape");
+        const norm = arr.map(q=>({ d:DOM_MAP[q.d]||q.d||"TEC", q:String(q.q), c:q.c.map(String), a:Math.max(0,Math.min(3,Number(q.a)||0)), e:String(q.e||""), src:String(q.src||""), srcLabel:String(q.srcLabel||"") }));
+        BANK = norm; persistBank(); renderInstList();
+        logLedger("IMPORT", arr.length + " questions imported from " + f.name);
+        flash("Imported " + arr.length + " questions — signed to the ledger.");
+      }catch(err){ flash("Import failed — expected a JSON array of {d, q, c[4], a, e} items."); }
+    };
+    rd.readAsText(f);
+  });
+  $("iLedger").addEventListener("click", renderLedger);
+  $("iReset").addEventListener("click",()=>{
+    BANK = BASE_BANK.slice(); persistBank(); renderInstList();
+    logLedger("RESET", "bank restored to the ship's canonical load");
+    flash("Bank reset to the ship's load.");
+  });
+  $("instClose").addEventListener("click",()=>$("instOv").classList.remove("show"));
+  renderInstList();
+});
+$("skinBtn").addEventListener("click",()=>{
+  const cur = document.body.getAttribute("data-skin") || SKINS[0];
+  const nxt = SKINS[(SKINS.indexOf(cur)+1)%SKINS.length];
+  P.skin = nxt; saveP(); applySkin(nxt); sfx.tick();
+});
+applySkin(P.skin && SKINS.indexOf(P.skin)>=0 ? P.skin : SKINS[0]);
+
+refreshShipbar();
+</script>
+</body>
+</html>

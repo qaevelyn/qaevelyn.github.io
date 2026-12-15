@@ -1,0 +1,17 @@
+{
+ "_contract": "CANONICAL TEMPLATES — SHIP 12 VARIANT FORGE. The owner's canonical cover letter and resume variant lines, with slots ({{DATE}} {{COMPANY}} {{ROLE}} {{RELOCATE_LINE}} {{TAG}} {{TARGET}}) the deck fills per application. The receipts paragraphs are template-locked: they travel with every variant and cannot be edited out in the forge UI. Replace this file (or upload over it in the forge) when the canonicals change. Customized outputs download to the owner's machine ONLY — never committed to the public repo.",
+ "cover": {
+  "header": ["Evelyn Caro", "evelyn.caro.cloud@gmail.com | qaevelyn.github.io"],
+  "relocateLine": {
+   "withLocation": "I am based in Virginia, and I am fully prepared to relocate to {{LOCATION}} or work remotely as the position requires.",
+   "withoutLocation": "I am based in Virginia, and I am fully prepared to relocate or work remotely as the position requires."
+  },
+  "body": "Date: {{DATE}}\n\nDear Hiring Team,\n\nI am applying for the {{ROLE}} role at {{COMPANY}}. {{RELOCATE_LINE}} Your job description asks for someone who can design evaluation frameworks, test for hallucinations, and assess models for safety and reliability. I have been doing exactly that in public.\n\nMy portfolio, A Mirror of My Becoming™ (https://qaevelyn.github.io), is a public record of my verification work. My paper The Tester Is the Target™ (https://qaevelyn.github.io/white-papers/the-tester-is-the-target/) is a six-probe red-team report against a live AI agent, detailing the exact failure modes and the receipts. My paper Who Decides When the Model Lies™ (https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/) documents a live pipeline that invented six papers, and the tier-authority architecture I built to prevent it.\n\nMy system EvidenceFlow™ (https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow) is a fail-closed verification layer that checks every claim against evidence and abstains when the evidence is missing. That is the kind of rigorous quality engineering I would bring to {{COMPANY}}.\n\nOn the technical side, I script daily in Python and Bash, and my daily workflow revolves around Git, GitHub, and automation pipelines. I have run a 127/127 zero-loss corpus migration (https://qaevelyn.github.io/white-papers/the-cache-is-not-the-corpus/), and I document every defect in an append-only ledger.\n\nThank you for your time.\n\nSincerely,"
+ },
+ "resume": {
+  "headline": "Quality Engineer{{TAG}} — AI Verification | Python | Fail-Closed Evidence",
+  "summary": "I am ready to bring that discipline to {{TARGET}}.",
+  "defaults": { "TAG": "", "TARGET": "a quality engineering team" },
+  "note": "Paste these two lines over the matching lines in the canonical resume. Per Scholas and Sovereign AI are history and credentials — they stay in every variant."
+ }
+}

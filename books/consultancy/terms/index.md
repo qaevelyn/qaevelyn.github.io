@@ -1,0 +1,12 @@
+---
+layout: default
+title: "Terms"
+---
+
+The ground rules, in plain language:
+
+1. **Every claim carries a receipt.** If I say it, I link it.
+2. **Corrections are append-only.** Errors are corrected by publication, never by quiet edits.
+3. **No hallucinated deliverables.** AI assistance is used under the same evidence discipline; outputs are verified before they are delivered.
+4. **Public records only in marketing.** Outreach and this site use public facts — purchase orders, DOIs, certifications — nothing private.
+5. **Small, documented engagements.** Statement of work first; runbook and ledger on delivery.
