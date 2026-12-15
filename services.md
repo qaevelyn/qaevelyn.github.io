@@ -39,9 +39,8 @@ For organizations that want the question answered before they commit to an engag
 | Session | 90 minutes, structured, recorded summary |
 | Written findings | The ten answers, scored |
 | Remediation list | One page, ranked by impact |
-| Credit | Full $500 credited toward any subsequent engagement |
 
-| **Fee** | **$500 flat** — credited toward a full engagement if you continue |
+| **Fee** | **$2,500 flat** |
 |---|---|
 | **Timeline** | Delivered within 48 hours of the session |
 
