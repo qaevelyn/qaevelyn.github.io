@@ -15,4 +15,4 @@ I am a technical writer and quality-verification engineer with a publicly audite
 
 The method behind offer 2: [EvidenceFlow™, the audit method](/books/consultancy/03-evidenceflow.html).
 
-Ready to work: [Engage](/books/consultancy/04-engage.html) Ground rules: [Terms](/books/consultancy/05-terms.html).
+Ready to work: [Engage](/books/consultancy/04-engage.html). Ground rules: [Terms](/books/consultancy/05-terms.html).
