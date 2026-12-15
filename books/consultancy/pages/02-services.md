@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Services — Book 2, The Consultancy"
+title: "Services"
 ---
 
 Every service is delivered to the same standard: every claim carries a receipt, every correction is published.
