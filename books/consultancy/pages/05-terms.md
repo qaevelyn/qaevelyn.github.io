@@ -14,3 +14,5 @@ The ground rules, in plain language:
 ## Data handling
 
 The label for this offer is "client-controlled data handling." Each engagement letter states where data lives, who touches it, and when it is deleted.
+
+Prices shown are current rates and subject to change. Each engagement letter states the price in effect on the date it is signed, and the signed letter holds that price for its stated scope.

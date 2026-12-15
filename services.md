@@ -40,7 +40,7 @@ For organizations that want the question answered before they commit to an engag
 | Written findings | The ten answers, scored |
 | Remediation list | One page, ranked by impact |
 
-| **Fee** | **$2,500 flat** |
+| **Fee** | **From $2,500** |
 |---|---|
 | **Timeline** | Delivered within 48 hours of the session |
 
