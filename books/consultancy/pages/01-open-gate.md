@@ -3,7 +3,7 @@ layout: default
 title: "Book 2 — The Consultancy"
 ---
 
-Three offers. One standard. Your environment, your rules. No hallucinations permitted.
+Three offers. One standard. Your environment, your rules. No lies (hallucinations) permitted.
 
 I am a technical writer and quality-verification engineer with a publicly audited evidence estate:
 14 shipped systems and 25 dated white papers where every claim carries a receipt and every
