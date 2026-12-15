@@ -1,5 +1,5 @@
 # LAYER REPORT
-Generated: 2026-12-15 11:19 UTC by tools/records/layer_check.py
+Generated: 2026-12-15 12:06 UTC by tools/records/layer_check.py
 
 Owner ruling 2026-10-26: both directions reconcile into the canonical md; the static page renders it. Drift here means a layer moved without the other.
 - white-papers/record-changelog.md row 12: canonical cell not rendered -> "two sentences added after the quorum table interpreting the near-tie f"
@@ -45,10 +45,11 @@ Owner ruling 2026-10-26: both directions reconcile into the canonical md; the st
 - white-papers/white-paper-tracker/index.html row 7: static row absent from canonical md -> "google — ai studio & gemini notebooklm"
 - white-papers/white-paper-tracker/index.html row 8: static row absent from canonical md -> "the benchmark, and the addendum that amended it"
 - white-papers/white-paper-tracker/index.html: ... further static->md findings suppressed
-- white-papers/white-paper-tracker.md: heading not rendered -> "published papers — 23 active in the manifest, 3 series, auto-synced fr"
+- white-papers/white-paper-tracker.md: heading not rendered -> "published papers — 25 active in the manifest, 3 series, auto-synced fr"
 - white-papers/white-paper-tracker.md: heading not rendered -> "series i — platform dependency (8)"
 - white-papers/white-paper-tracker.md: heading not rendered -> "series ii — containment & governance (7)"
 - white-papers/white-paper-tracker.md: heading not rendered -> "series iii — practice & method (8)"
+- white-papers/white-paper-tracker.md: heading not rendered -> "series placement pending (added by records sync) (2)"
 - white-papers/white-paper-tracker/index.html: heading absent from canonical md -> "published papers — 15, in four series"
 - white-papers/white-paper-tracker/index.html: heading absent from canonical md -> "series i — platform dependency (7)"
 - white-papers/white-paper-tracker/index.html: heading absent from canonical md -> "series ii — containment & governance (5)"
