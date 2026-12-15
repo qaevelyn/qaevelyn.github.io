@@ -76,3 +76,22 @@ if os.path.isfile(b2):
     if '25 dated white papers' in s:
         open(b2, 'w', encoding='utf-8').write(s.replace('25 dated white papers', '28 dated white papers'))
         print('BOOK 2 DOOR: count updated to 28')
+
+from re import findall, search, S
+import json
+import datetime as _dt
+_NL = chr(10)
+_pg = 'white-papers/index.html'
+_t = __import__('pathlib').Path(_pg).read_text(encoding='utf-8')
+_wp = json.load(open('white-papers/manifest.json', encoding='utf-8'))['white_papers']
+_s = _t.index('<ul>', _t.index('<h2>The Record - newest first</h2>')) + 4
+_e = _t.index('</ul>', _s)
+_have = _t[_s:_e]
+_items = findall(r'<li>.*?</li>', _have, flags=S)
+_when = lambda x: _dt.datetime.strptime(x['date'], '%Y-%m-%d').strftime('%B %d, %Y').replace(' 0', ' ')
+_mk = lambda x: '<li>' + _NL + '<a href="/white-papers/' + x['id'] + ('' if x['id'].endswith('.pdf') else '/') + '">' + x.get('title', x['id']) + '</a>' + _NL + '<span class="type">white paper</span>' + _NL + '<div class="meta">' + _when(x) + '</div>' + _NL + '</li>'
+_items += [_mk(x) for x in _wp[:3] if x.get('id') and x['id'] not in _have]
+_key = lambda i: _dt.datetime.strptime(search(r'([A-Z][a-z]+ \d{1,2}, \d{4})\s*</div>', i)[1], '%B %d, %Y')
+_items.sort(key=_key, reverse=True)
+open(_pg, 'w', encoding='utf-8').write(_t[:_s] + _NL + _NL.join(_items) + _NL + _t[_e:])
+print('index synced:', len(_items), 'rows in The Record, newest first')
