@@ -52,3 +52,13 @@ with open(MANIFEST, "w") as f:
     json.dump(manifest, f, indent=2, ensure_ascii=False)
 
 print(f"manifest synced: {len(entries)} papers, newest: {entries[0]['date']} - {entries[0]['title'][:60]}")
+
+import subprocess
+_old = json.loads([subprocess.run](https://subprocess.run "source-reference")(['git', 'show', 'HEAD:white-papers/manifest.json'], capture_output=True, text=True, cwd=ROOT).stdout)['white_papers']
+_ids = {e['id'] for e in entries}
+entries += [e for e in _old if e['id'] not in _ids]
+entries.sort(key=lambda e: (e.get('date', ''), e.get('timestamp', '')), reverse=True)
+manifest['white_papers'] = entries
+with open(MANIFEST, 'w', encoding='utf-8') as _f:
+ json.dump(manifest, _f, indent=2, ensure_ascii=False)
+print('carried forward; manifest now holds', len(entries), 'papers')
