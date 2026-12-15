@@ -90,7 +90,7 @@ Any change to the scope of work described in this agreement must be documented i
 
 | Term | Value |
 |---|---|
-| **Fee** | Quote on request – Quote on request, based on scope |
+| **Fee** | Quote on request, based on scope |
 | **Timeline** | 2–3 weeks |
 | **To engage** | Email with a brief description of your organization and what you are looking for. I will recommend the scope and confirm pricing in writing before work begins. |
 
@@ -151,7 +151,7 @@ Pricing is determined by two axes: **the number of AI systems in scope** and **t
 |---|---|---|---|
 | Small | 1–2 | Single round | **Quote on request** |
 | Standard | 3–5 | Two to three rounds | **Quote on request** |
-| Enterprise | 6+ | Full interview series | **Quote on request – Quote on request** |
+| Enterprise | 6+ | Full interview series | **Quote on request** |
 
 Priced at the higher of the two axes. A single-system organization requiring a full interview series is priced at Enterprise.
 
