@@ -70,9 +70,9 @@ Pricing is determined by two axes: the number of AI systems in scope, and the de
 
 | Tier | AI Systems | Interview Scope | Fee |
 |---|---|---|---|
-| Small | 1–2 | Single round | **$7,500** |
-| Standard | 3–5 | Two to three rounds | **$15,000** |
-| Enterprise | 6+ | Full interview series | **$25,000 – $40,000** |
+| Small | 1–2 | Single round | **Quote on request** |
+| Standard | 3–5 | Two to three rounds | **Quote on request** |
+| Enterprise | 6+ | Full interview series | **Quote on request** |
 
 Priced at the higher of the two axes. A single-system organization requiring a full interview series is priced at Enterprise.
 
