@@ -11,4 +11,4 @@ sources and **abstains when evidence falls below quorum** — it never guesses.
 - The refusal-gate design essay: [Who Decides When the Model Lies™](https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/)
 - AGPL licensed; built, audited and documented in public.
 
-The same method powers the [EvidenceFlow™ RAG Audit](/books/consultancy/services/evidenceflow-audit/) service.
+The same method powers the [EvidenceFlow™ RAG Audit](/books/consultancy/07-evidenceflow-audit.html) service.

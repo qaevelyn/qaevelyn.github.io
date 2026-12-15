@@ -843,7 +843,18 @@
     .spread .page.short-page { display: flex; flex-direction: column; justify-content: center; }
     .spread .page.short-page > *:first-child { margin-top: 0; }
   </style>
-  <link rel="canonical" href="https://qaevelyn.github.io/lookbook.html">
+  <style id="desk-css">
+.desk{width:100%;max-width:1200px;margin:0 auto 1.5rem;padding:2rem 1rem 1.6rem;display:flex;justify-content:center;align-items:flex-start;gap:3.5rem;background:repeating-linear-gradient(90deg,#3b2417 0,#3b2417 90px,#33200f 90px,#33200f 92px);border:1px solid #8b6f3d;border-radius:6px;box-shadow:inset 0 2px 14px rgba(0,0,0,.6)}
+.tome{display:block;text-align:center;text-decoration:none;color:#d4b670;font:0.8rem Georgia,serif;transform:rotate(-2deg)}
+.tome+.tome{transform:rotate(2deg)}
+.tome .body{position:relative;width:170px;height:230px;border-radius:3px 8px 8px 3px;overflow:hidden;box-shadow:5px 0 0 #f5e6d3,7px 0 0 #c9b99a,10px 10px 18px rgba(0,0,0,.65)}
+.tome .body img{width:100%;height:100%;object-fit:cover;display:block}
+.tome .body:before{content:"";position:absolute;left:0;top:0;bottom:0;width:16px;background:linear-gradient(90deg,#120a06,#3a2616 60%,#1a0f09);z-index:2}
+.tome span{display:block;margin-top:.9rem}
+a.tome:hover .body{filter:brightness(1.12)}
+@media (max-width:820px){.desk{gap:2rem}.tome .body{width:120px;height:165px}}
+</style>
+<link rel="canonical" href="https://qaevelyn.github.io/lookbook.html">
 <style id="mobile-book">@media (max-width:820px){.valley{display:none!important}.spread{display:block!important}.spread>div{width:100%!important;max-width:none!important;margin:0 0 2rem}.spread svg,img{max-width:100%;height:auto}}</style>
   <link rel="preload" as="image" href="/assets/mir-frame.svg">
 </head>
@@ -852,6 +863,11 @@
   <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
 
   <div class="book-and-nav">
+<div class="desk" aria-label="Book 1 and Book 2 lying on the desk">
+<div class="tome"><div class="body"><img src="/assets/books/consultancy/cover-book1.svg" alt="Book 1 - The Record"></div><span>Book 1 - The Record (open below)</span></div>
+<a class="tome" href="/books/consultancy/"><div class="body"><img src="/assets/books/consultancy/cover.svg" alt="Book 2 - The Consultancy"></div><span>Book 2 - The Consultancy</span></a>
+</div>
+
 <div class="book-container">
     <div class="book-spine"></div>
 
@@ -948,7 +964,7 @@
           <p style="margin-top:1rem;"><a href="https://qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate/" target="_blank" rel="noopener">play live</a> · <a href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate" target="_blank" rel="noopener">github</a> · <a href="https://doi.org/10.5281/zenodo.24028777" target="_blank" rel="noopener">doi</a></p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>The arcade, as it boots</h3>
           <p style="line-height:1.6;">The canon build: six mode tiles, three per row, the rainbow gate overhead, the MISSION LOG just below the fold. The image is the actual ship — a live capture of the boot screen, not a mockup. Keyboard-first, instant echo, zero layout shift, mute anytime, reduced motion respected.</p>
           <p style="margin-top:1rem;"><img loading="lazy" src="ship13-triviagate-dashboard.png" alt="A Mirror of My Becoming™ Tools: TriviaGate™ canon dashboard: six mode tiles three per row under the rainbow gate — Jeopardy, Rush, Exam, Forge, Flashback, Teacher Console" data-zoom style="max-width:100%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
@@ -989,8 +1005,8 @@
           <p style="margin-top:0.5rem;"><span style="display:inline-block; background:#2c1810; color:#f5e6d3; border:1px solid #8b6f3d; border-radius:6px; padding:14px 18px; font-family:Georgia, serif; font-size:0.9rem; line-height:1.7; box-shadow:0 2px 6px rgba(44,24,16,0.35);"><strong style="color:#d4b670;">Sleep Is Studying Too™</strong> — the AWS CLF-C02 study manual on the Neuroplasticize™ method.<br><span style="color:#e8974a;">encode by day, consolidate by night™</span> · © 2026 Evelyn Caro · dual-licensed: AGPL-3.0 + commercial</span></p>
                     <p style="margin-top:1.25rem;"><strong>The manual, as the student sees it:</strong></p>
           <p style="margin-top:0.75rem;"><img loading="lazy" src="ship11-ccp-manual-public.svg" alt="Ship 11 — AWS CCP study manual: night study view — flashcard, spaced review schedule, encode by day and consolidate by night" data-zoom style="max-width:88%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
-<div class='receipt-layer' style='margin-top:0.75rem;'><p><img loading='lazy' src='/assets/certificates/aws-certified-cloud-practitioner-badge.png' alt='AWS Certified Cloud Practitioner badge' style='max-width:140px'> <img loading='lazy' src='/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23-preview.png' alt='AWS Certified Cloud Practitioner certificate, November 23, 2026' style='max-width:320px'></p><div class='badge aws'><a href='https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url' target='_blank' rel='noopener' style='color:inherit; text-decoration:underline;'>AWS Certified Cloud Practitioner (CLF-C02) &middot; November 23, 2026 &middot; 808/1000 &middot; Credly verification</a></div></div>
-          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/the-tester-is-the-target/">The Tester Is the Target</a> — published 2026-10-18; the dev.to essay is its public companion.</em></p>
+<div class="receipt-layer" style="margin-top:0.75rem;text-align:left;"><p style="text-align:left;"><img loading='lazy' src='/assets/certificates/aws-certified-cloud-practitioner-badge.png' alt='AWS Certified Cloud Practitioner badge' style='max-width:140px'> <img loading='lazy' src='/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23-preview.png' alt='AWS Certified Cloud Practitioner certificate, November 23, 2026' style='max-width:320px'></p><div class="badge aws" style="text-align:left;"><a href="https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline;">AWS Certified Cloud Practitioner (CLF-C02) &middot; November 23, 2026 &middot; 808/1000 &middot; Score report</a></div></div>
+          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="https://doi.org/10.5281/zenodo.25076636">Neuroplasticize™: The Two-Week Estimate</a> — published 2026-12-10.</em></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: The Auditor — in progress, forthcoming.</em></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: Neuroplasticize™ — in progress, forthcoming.</em></p>
         </div>
@@ -1011,7 +1027,7 @@
           <p><strong>Concept view:</strong></p>
           <p style="margin-top:2.5rem;"><img loading="lazy" src="ship10-overseer-public.svg" alt="Ship 10 — Overseer™ concept: five workers radio in, the quorum deliberates, the canon answers facts, the mouth only phrases" style="max-width:100%; height:auto; border:1px solid #8b6f3d;"></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>A Mirror of My Becoming™ · Ship 10 · DOI 10.5281/zenodo.23304180 · © 2026 Evelyn Caro — AGPL-3.0 + commercial</em></p>
-          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/who-decides-when-the-model-lies/">Who Decides When the Model Lies</a> — published 2026-10-11.</em></p>
+          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/who-decides-when-the-model-lies/">Who Decides When the Model Lies™</a> — published 2026-10-11.</em></p>
         </div>
       </div>
       <!-- ===== SHIP 11 ===== -->
@@ -1028,7 +1044,7 @@
           <p><strong>What the patient sees:</strong></p>
           <p style="margin-top:2rem;"><img loading="lazy" src="ship9-radiology-companion-public.svg" alt="Ship 9 — Radiology Companion™ reference build: what the patient sees — protocol steps in order, read aloud, twenty languages, no cloud, nothing stored, nothing leaves the device" style="max-width:88%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Public view of the working reference build (2026-10-22); demoable on request. Requirements, build details, and test protocols are available for commercial review under NDA. The institution is anonymized by ruling; the decline is part of the record; nothing of the architecture was disclosed.</em></p>
-          <p style="font-size:0.85rem; margin-top:0.75rem;"><em>Paper: <a href="/white-papers/the-class-of-the-prep-sheet/">The Class of the Prep Sheet</a> — the white paper this architecture answers, published 2026-10-24.</em></p>
+          <p style="font-size:0.85rem; margin-top:0.75rem;"><em>Paper: <a href="/white-papers/the-class-of-the-prep-sheet/">The Class of the Prep Sheet™</a> — the white paper this architecture answers, published 2026-10-24.</em></p>
         </div>
       </div><!-- ===== SHIP 10 ===== -->
       <div id="ship8" class="spread" data-toc-parent="Sealed Architectures" data-toc-child="DV14™: The Box · AI containment blueprint">
@@ -1045,12 +1061,13 @@
         <div class="page">
           <h3>Why a containment blueprint belongs in an AI portfolio</h3>
           <div class="badge ibm">AI Containment · Red Team</div>
-          <p style="line-height:1.6;">The industry outsources containment testing to vendors — and in 2026 the same vendor failed the same way at four frontier labs. My position, argued in <a href="/white-papers/who-tests-the-testers/">Who Tests the Testers?</a> and <a href="/white-papers/sovereign-recursive-improvement/">Sovereign Recursive Improvement</a>: the builder who owns the loop builds the containment. DV14™ is that argument, drawn as an architecture — fifteen requirements (R1–R15), nine layers, off-grid power, consumer hardware.</p>
+          <p style="line-height:1.6;">The industry outsources containment testing to vendors — and in 2026 the same vendor failed the same way at four frontier labs. My position, argued in <a href="/white-papers/who-tests-the-testers/">Who Tests the Testers?™</a> and <a href="/white-papers/sovereign-recursive-improvement/">Sovereign Recursive Improvement™</a>: the builder who owns the loop builds the containment. DV14™ is that argument, drawn as an architecture — fifteen requirements (R1–R15), nine layers, off-grid power, consumer hardware.</p>
           <p style="margin-top:2rem;"><strong>Track B — The Sensory Deprivation Matrix:</strong></p>
           <p style="margin-top:1rem;"><img loading="lazy" src="track-b-sensory-deprivation-public.svg" alt="Track B: the Sensory Deprivation Matrix — can an agent function with no external hardware at all" data-zoom style="max-width:88%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
           <p style="margin-top:1.5rem;"><strong>The same architecture, as an operator console:</strong></p>
           <p style="margin-top:0.75rem;"><img loading="lazy" src="ship8-dv14-console-public.svg" alt="Ship 8 — DV14™ The Box as an operator console: eight containment layers reporting active, agent status contained, bitcoin timestamp visible" data-zoom style="max-width:88%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
           <p style="font-size:0.85rem;"><em>Track B blueprint: right page.</em></p>
+ <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/the-tester-is-the-target/">The Tester Is the Target™</a> — published 2026-10-18; the dev.to essay is its public companion.</em></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Concept-level views. Requirements R1–R15, materials specification, build details, and test protocols are available for commercial review under NDA.</em></p>
         </div>
       </div>
@@ -1074,7 +1091,7 @@
             <a href="https://youtu.be/BO3FFlEsyxQ" target="_blank" rel="noopener"><svg class="icon icon-play" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="10,8 16,12 10,16"/></svg> Ship 7 — Dry Run: Nothing Stamped</a>
             <a href="https://youtu.be/mYyLKLq2l7w" target="_blank" rel="noopener"><svg class="icon icon-play" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="10,8 16,12 10,16"/></svg> Ship 7 — Run 2: Never Re-Ingest (rows 201–400)</a>
           </div>
-          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/the-missing-link/">The Missing Link</a> — published 2026-10-10.</em></p>
+          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: <a href="/white-papers/the-missing-link/">The Missing Link™</a> — published 2026-10-10.</em></p>
         </div>
       </div>
       <!-- ===== SHIP 8 ===== -->
@@ -1193,7 +1210,7 @@ logger.info("chunk %d/%d"
           <p class="orange-chip" style="font-size:0.9rem"><em>IBM Granite · Agentic RAG</em></p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>IBM Granite Agentic RAG</h3>
           <div class="badge aws">Agentic RAG</div>
           <p style="line-height:1.6;">Agentic RAG pipeline on IBM Granite — retrieval + action (tool-calling, decision-making). Demonstrates autonomous reasoning with a local LLM.</p>
@@ -1242,7 +1259,7 @@ logger.info("chunk %d/%d"
           </ul>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>White Papers</h3>
           <p style="font-size:0.9rem;">Research, argument, and evidence from the field of sovereign AI.</p>
           <ul id="white-papers-list-right" style="list-style:none; padding-left:0; margin-top:3rem;">
@@ -1260,7 +1277,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.9rem; line-height:1.6; margin-top:1rem;">For research and arguments, see the White Papers section.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>Case Studies</h3>
           <p style="font-size:0.9rem;">Documentation of systems built, tested, and deployed.</p>
           <ul id="case-studies-list" style="list-style:none; padding-left:0; margin-top:1rem;">
@@ -1280,7 +1297,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.8rem; line-height:1.5; margin-top:1rem; padding:0.5rem; background:rgba(44,24,16,0.05); border-left:3px solid #8b6f3d;"><strong>Scope:</strong> Any change to the scope of work must be documented in writing and signed by both parties before additional work begins.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>What you receive</h3>
           <ul style="font-size:0.9rem; line-height:1.6; padding-left:1.2rem;">
             <li>Written findings from the ninety-minute session</li>
@@ -1307,7 +1324,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.8rem; line-height:1.5; margin-top:1rem; padding:0.5rem; background:rgba(44,24,16,0.05); border-left:3px solid #8b6f3d;"><strong>Scope:</strong> Any change to the scope of work must be documented in writing and signed by both parties before additional work begins.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>What you receive</h3>
           <ul style="font-size:0.9rem; line-height:1.6; padding-left:1.2rem;">
             <li>The complaint corpus — mined from app stores, Reddit, forums; deduplicated and classified</li>
@@ -1334,7 +1351,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.8rem; line-height:1.5; margin-top:1rem; padding:0.5rem; background:rgba(44,24,16,0.05); border-left:3px solid #8b6f3d;"><strong>Scope:</strong> Any change to the scope of work must be documented in writing and signed by both parties before additional work begins.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>What you receive</h3>
           <ul style="font-size:0.9rem; line-height:1.7; padding-left:1.2rem;">
             <li>Workflow mapping across your actual operations</li>
@@ -1397,7 +1414,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.8rem; line-height:1.5; margin-top:1rem; padding:0.5rem; background:rgba(44,24,16,0.05); border-left:3px solid #8b6f3d;"><strong>Scope:</strong> Any change to the scope of work must be documented in writing and signed by both parties before additional work begins.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>What you receive</h3>
           <ul style="font-size:0.9rem; line-height:1.6; padding-left:1.2rem;">
             <li>Applicable regulation map</li>
@@ -1541,7 +1558,7 @@ logger.info("chunk %d/%d"
           <p style="font-size:0.9rem; line-height:1.6; margin-top:0.75rem;">This is the same doctrine the work runs on: don't trust — verify. So the verification is left where a stranger can reach it: scan the QR on the facing page, or tap it, and the issuer's record opens.</p>
         </div>
         <div class="valley"></div>
-        <div class="page">
+        <div class="page short-page">
           <h3>Check the record</h3>
           <a href="https://verified.sertifier.com/en/verify/85525390663009/" target="_blank" rel="noopener" aria-label="Open the Cyber Readiness credential verification record">
             <img src="/assets/certificates/cyber-readiness-qr.png" alt="QR code — opens the Sertifier verification record for the Cyber Readiness credential" style="width:170px; max-width:60%; height:auto; display:block; margin:0.75rem auto; border:2px solid #8b6f3d; border-radius:8px; padding:6px; background:#ffffff;">
