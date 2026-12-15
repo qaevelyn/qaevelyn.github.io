@@ -1,0 +1,43 @@
+name: book2-pagination
+
+# Book 2 arithmetic: whenever a page markdown changes (including pencil edits
+# on github.com), rebuild the HTML pages, page numbers, and the cover TOC, and
+# commit the result. The pencil edits prose; this workflow does the math.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "books/consultancy/pages/**"
+      - "tools/build-book.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: book2-pagination
+  cancel-in-progress: false
+
+jobs:
+  paginate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Build Book 2 pages
+        run: python3 tools/build-book.py books/consultancy
+
+      - name: Commit rebuilt pages
+        run: |
+          git config user.name "book2-pagination-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add books/consultancy/*.html
+          if git diff --cached --quiet; then
+            echo "No HTML changes - nothing to commit."
+          else
+            git commit -m "book 2 pagination: pages rebuilt from markdown [automated]"
+            git push origin master
+          fi
