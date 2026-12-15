@@ -57,3 +57,19 @@ Caro, E. (2026). *A Mirror of My Becoming™ — White Paper Corpus*. https://qa
 ## Provenance — EvidenceFlow
 
 EvidenceFlow was specified and directed by Evelyn Caro and implemented by an AI coding assistant working directly from her discussions, requirements, and review. Ms. Caro has never viewed, used, or derived any part of EvidenceFlow from code authored by Asaif Ali, and this repository recognizes no attribution to him for EvidenceFlow. Any earlier note suggesting a shared origin is superseded by this statement (ruling of 2026-10-26).
+
+## Automation map
+
+| File | What it does | When it runs |
+|---|---|---|
+| tools/build-book.py | Builds Book 2 chapter pages, page numbers, cover, and the /books/ shelf | Run by hand, and by book2-pagination.yml |
+| .github/workflows/book2-pagination.yml | Rebuilds Book 2 | Push touching books/consultancy/pages |
+| books/consultancy/site.json, receipts.json, books/books.json | Book 2 call to action, receipt links, shelf entries | Read by build-book.py |
+| white-papers/update_manifest.py | Syncs manifest.json from paper front matter | Run by sync-manifest.yml |
+| .github/workflows/sync-manifest.yml | Runs update_manifest.py and update_rss.py | Push touching white-papers/*.md |
+| manifest-insert.py | Reconciles the manifest, the tracker, and The Record list on white-papers/index.html | Run by hand after each new paper |
+| tools/tm_guard.py | Blocks commits with bare trademark marks | Commit hook |
+| tools/records/build_ships_manifest.py, build_tracker.py | Ships manifest and white paper tracker | Records sync |
+| .github/workflows/records-sync.yml | Rebuilds manifests, tracker, and the drift and layer reports from the lookbook | Scheduled, commits as records-sync[bot] |
+| tools/records/drift_check.py, layer_check.py | Write site/DRIFT_REPORT.md and site/LAYER_REPORT.md | Run by records-sync.yml |
+| site/build_mir_index.py | Rebuilds site/mir-index.json from public content files | Run by hand after editing any public page: python3 site/build_mir_index.py |

@@ -260,8 +260,8 @@ def main():
 
     index["meta"]["chunks"] = len(index["entries"])
 
-    with open(OUT, "w") as f:
-        json.dump(index, f, indent=2)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(index, f, indent=2, ensure_ascii=False)
 
     print("Wrote " + str(OUT))
     print("Source files indexed: " + str(len(CORPUS) - len(missing)))
