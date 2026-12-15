@@ -40,7 +40,7 @@ For organizations that want the question answered before they commit to an engag
 | Written findings | The ten answers, scored |
 | Remediation list | One page, ranked by impact |
 
-| **Fee** | **From $2,500** |
+| **Fee** | **Quote on request** |
 |---|---|
 | **Timeline** | Delivered within 48 hours of the session |
 
@@ -59,7 +59,7 @@ For companies whose product has users talking — in app-store reviews, forums, 
 | Prioritized fix-list | Ranked by frequency × severity × effort |
 | Retention flags | Users signaling departure — and what would keep them |
 
-| **Fee** | **$750 flat** — per app/product. |
+| **Fee** | **Quote on request** — per app/product. |
 |---|---|
 | **Timeline** | 5–7 days from corpus collection |
 
@@ -90,7 +90,7 @@ Any change to the scope of work described in this agreement must be documented i
 
 | Term | Value |
 |---|---|
-| **Fee** | $5,000 – $12,000 flat, based on scope |
+| **Fee** | Quote on request – Quote on request, based on scope |
 | **Timeline** | 2–3 weeks |
 | **To engage** | Email with a brief description of your organization and what you are looking for. I will recommend the scope and confirm pricing in writing before work begins. |
 
@@ -149,9 +149,9 @@ Pricing is determined by two axes: **the number of AI systems in scope** and **t
 
 | Tier | AI Systems | Interview Scope | Fee |
 |---|---|---|---|
-| Small | 1–2 | Single round | **$7,500** |
-| Standard | 3–5 | Two to three rounds | **$15,000** |
-| Enterprise | 6+ | Full interview series | **$25,000 – $40,000** |
+| Small | 1–2 | Single round | **Quote on request** |
+| Standard | 3–5 | Two to three rounds | **Quote on request** |
+| Enterprise | 6+ | Full interview series | **Quote on request – Quote on request** |
 
 Priced at the higher of the two axes. A single-system organization requiring a full interview series is priced at Enterprise.
 
@@ -188,9 +188,9 @@ Any change to the scope of work described in this agreement must be documented i
 
 | Tier | AI Systems | Fee |
 |---|---|---|
-| Small | 1–2 | **$5,000** |
-| Standard | 3–5 | **$10,000** |
-| Enterprise | 6+ | **$20,000** |
+| Small | 1–2 | **Quote on request** |
+| Standard | 3–5 | **Quote on request** |
+| Enterprise | 6+ | **Quote on request** |
 
 **Timeline:** 2–3 weeks from engagement. Confirmed in writing.
 
@@ -226,9 +226,9 @@ Any change to the scope of work described in this agreement must be documented i
 
 | Tier | AI Systems | Fee |
 |---|---|---|
-| Small | 1–2 | **$7,500** |
-| Standard | 3–5 | **$15,000** |
-| Enterprise | 6+ | **$30,000** |
+| Small | 1–2 | **Quote on request** |
+| Standard | 3–5 | **Quote on request** |
+| Enterprise | 6+ | **Quote on request** |
 
 **Timeline:** Initial baseline verification plus an agreed schedule of ongoing verification cycles. Confirmed in writing.
 
@@ -266,9 +266,9 @@ Emergency engagements are priority-sequenced rescues, not fixed-scope deliverabl
 
 | Tier | AI Systems | Fee |
 |---|---|---|
-| Small | 1–2 | **$25,000** |
-| Standard | 3–5 | **$40,000** |
-| Enterprise | 6+ | **$75,000+** |
+| Small | 1–2 | **Quote on request** |
+| Standard | 3–5 | **Quote on request** |
+| Enterprise | 6+ | **Quote on request+** |
 
 **Timeline:** Priority-sequenced. Audit delivered as fast as the environment permits.
 
@@ -313,9 +313,9 @@ Emergency engagements are priority-sequenced rescues, not fixed-scope deliverabl
 
 | Tier | AI Systems | Fee |
 |---|---|---|
-| Small | 1–2 | **$50,000** |
-| Standard | 3–5 | **$65,000** |
-| Enterprise | 6+ | **$150,000** |
+| Small | 1–2 | **Quote on request** |
+| Standard | 3–5 | **Quote on request** |
+| Enterprise | 6+ | **Quote on request** |
 
 **Timeline:** Priority-sequenced. The engagement takes as long as it takes. Fees are flat regardless of duration.
 
