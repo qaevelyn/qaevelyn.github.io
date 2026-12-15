@@ -5,18 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EvidenceFlow™ — The Audit Method — Book 2 — The Consultancy</title>
 <style>
-:root { --ink: #1a1a2e; --accent: #7c2d12; --rule: #d6d3d1; }
+:root { --ink: #2c1810; --accent: #8b6f3d; --accent2: #d4b670; --bg: #f5e6d3; --rule: #e0cdb0; }
 * { box-sizing: border-box; }
-body { margin: 0; background: #faf9f7; color: var(--ink);
+body { margin: 0; background: var(--bg); color: var(--ink);
   font: 18px/1.65 Georgia, 'Times New Roman', serif; }
-main { max-width: 42rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 3rem; }
+main { max-width: 44rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 3rem; }
 h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; color: var(--accent); }
 h2 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); margin-top: 2.2em; }
 h3 { font-size: 1.15rem; }
 a { color: var(--accent); }
 blockquote { border-left: 3px solid var(--accent); margin: 1.5em 0; padding: 0.2em 1.2em; color: #57534e; }
 code { background: #f5f5f4; padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
-nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem;
+header.chapter img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px;
+  margin: 0 0 1.2rem; display: block; }
+.buy { border: 1px solid var(--accent2); border-radius: 10px; background: #fffdf8;
+  padding: 1.1rem 1.3rem; margin: 1.5rem 0 2rem; }
+.status { display: inline-block; font: 0.8rem/1 system-ui, sans-serif; letter-spacing: 0.06em;
+  text-transform: uppercase; color: #fff; background: var(--accent2); border-radius: 999px;
+  padding: 0.35rem 0.8rem; margin: 0 0 0.8rem; }
+table.offer { width: 100%; border-collapse: collapse; }
+table.offer th { text-align: left; width: 9.5rem; vertical-align: top; padding: 0.45rem 0.6rem 0.45rem 0;
+  font-weight: normal; color: var(--accent2); white-space: nowrap; }
+table.offer td { padding: 0.45rem 0; vertical-align: top; border-top: 1px solid var(--rule); }
+table.offer tr:first-child th, table.offer tr:first-child td { border-top: 0; }
+ul.receipts { list-style: none; margin: 0.9rem 0 0; padding: 0; font-size: 0.95rem; }
+ul.receipts li { padding: 0.2rem 0; }
+ul.receipts li::before { content: "\2713  "; color: var(--accent2); }
+p.sample { margin: 0.9rem 0 0; font-size: 0.95rem; }
+p.cta { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1rem;
+  font-family: system-ui, sans-serif; font-size: 0.95rem; color: #57534e; }
+nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.4rem;
   border-top: 1px solid var(--rule); padding-top: 1.2rem; }
 .pageno { text-align: center; color: #78716c; font-size: 0.85rem;
   font-family: system-ui, sans-serif; margin-top: 1.5rem; }
@@ -28,8 +46,10 @@ nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top
 </head>
 <body>
 <main>
-<p class="bookmark"><a href="./">Book 2 — The Consultancy</a> · <em>Three offers. One standard. No hallucinations permitted.</em></p>
+<p class="bookmark"><a href="./">Book 2 — The Consultancy</a> · <em>Book 1 is what I built, Book 2 is what I sell.</em></p>
+<header class="chapter"><img src="/assets/books/consultancy/03-evidenceflow.svg" alt="Chapter header: EvidenceFlow™ — The Audit Method"></header>
 <h1>EvidenceFlow™ — The Audit Method</h1>
+
 <p>EvidenceFlow™ is a five-phase, fail-closed verification system: it traces every claim to verified</p>
 <p>sources and <strong>abstains when evidence falls below quorum</strong> — it never guesses.</p>
 <ul>
@@ -39,6 +59,7 @@ nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top
 <li>AGPL licensed; built, audited and documented in public.</li>
 </ul>
 <p>The same method powers the <a href="/books/consultancy/services/evidenceflow-audit/">EvidenceFlow™ RAG Audit</a> service.</p>
+<p class="cta">The engagement starts with a scope conversation. <a href="04-engage.html">Engage →</a></p>
 <nav class="pager"><span><a href="02-services.html">← Services</a></span><span style="margin-left:auto"><a href="04-engage.html">Engage →</a></span></nav>
 <p class="pageno">Page 3 of 9 · built 2026-12-15</p>
 </main>

@@ -1,0 +1,58 @@
+{
+  "nist-ai-rmf": {
+    "label": "NIST AI RMF Mapping - EvidenceFlow v2 (all four functions, 12/12 subcategories)",
+    "url": "https://doi.org/10.5281/zenodo.24682686"
+  },
+  "overseer": {
+    "label": "Ship 10 - Overseer™: tier authority, visible quorum, receipts before generation",
+    "url": "https://doi.org/10.5281/zenodo.23304180"
+  },
+  "who-decides": {
+    "label": "Who Decides When the Model Lies™ - the documented lie that produced the canon tier",
+    "url": "https://qaevelyn.github.io/white-papers/who-decides-when-the-model-lies/"
+  },
+  "cache-not-corpus": {
+    "label": "The Cache Is Not the Corpus™ - the zero-loss failure record",
+    "url": "https://doi.org/10.5281/zenodo.25076637"
+  },
+  "ship6-ingestion": {
+    "label": "Ship 6 - Suite: Ingestion Tools™ - resilience-engineered, Bitcoin-timestamped",
+    "url": "https://doi.org/10.5281/zenodo.23303988"
+  },
+  "ship7-msgvault": {
+    "label": "Ship 7 - msgvault adapter™ - 200 messages, 23,500 chunks, run 2 started at row 201",
+    "url": "https://doi.org/10.5281/zenodo.23303989"
+  },
+  "ship11-manual": {
+    "label": "Ship 11 - AWS CCP Study Manual, Sleep Is Studying Too™",
+    "url": "https://doi.org/10.5281/zenodo.23458898"
+  },
+  "ship12-command-deck": {
+    "label": "Ship 12 - Caro Command Deck™ - applications in the loop",
+    "url": "https://doi.org/10.5281/zenodo.24106572"
+  },
+  "ship13-triviagate": {
+    "label": "Ship 13 - TriviaGate™ - one instructor, one deck, a whole cohort",
+    "url": "https://doi.org/10.5281/zenodo.24028777"
+  },
+  "ship14-quartermaster": {
+    "label": "Ship 14 - Quartermaster™ - the deterministic commit gate",
+    "url": "https://doi.org/10.5281/zenodo.24237327"
+  },
+  "ship5-evidenceflow": {
+    "label": "Ship 5 - IBM Granite Agentic RAG with EvidenceFlow™ - fail-closed on genealogy",
+    "url": "https://doi.org/10.5281/zenodo.23246104"
+  },
+  "neuroplasticize": {
+    "label": "Neuroplasticize™ - the method, with the 808/1000 proctored pass as receipt",
+    "url": "https://doi.org/10.5281/zenodo.25076637"
+  },
+  "swam": {
+    "label": "Virginia SWaM certification #832520",
+    "url": "[placeholder]"
+  },
+  "dla-award": {
+    "label": "DLA Land and Maritime award SPE7L1-24-P-7314 (performed)",
+    "url": "[placeholder]"
+  }
+}
