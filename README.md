@@ -62,9 +62,9 @@ EvidenceFlow was specified and directed by Evelyn Caro and implemented by an AI 
 
 | File | What it does | When it runs |
 |---|---|---|
-| tools/build-book.py | Builds Book 2 chapter pages, page numbers, cover, and the /books/ shelf | Run by hand, and by book2-pagination.yml |
+| tools/build-book.py | Builds Book 2 chapter pages, page numbers and cover | Run by hand, and by book2-pagination.yml |
 | .github/workflows/book2-pagination.yml | Rebuilds Book 2 | Push touching books/consultancy/pages |
-| books/consultancy/site.json, receipts.json, books/books.json | Book 2 call to action, receipt links, shelf entries | Read by build-book.py |
+| books/consultancy/site.json, receipts.json | Book 2 call to action, receipt links | Read by build-book.py |
 | white-papers/update_manifest.py | Syncs manifest.json from paper front matter | Run by sync-manifest.yml |
 | .github/workflows/sync-manifest.yml | Runs update_manifest.py and update_rss.py | Push touching white-papers/*.md |
 | manifest-insert.py | Reconciles the manifest, the tracker, and The Record list on white-papers/index.html | Run by hand after each new paper |

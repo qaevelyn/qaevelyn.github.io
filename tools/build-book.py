@@ -5,7 +5,6 @@ build-book.py - Book 2 pagination engine (no dependencies, python3 stdlib only).
 Reads:   books/consultancy/pages/NN-slug.md   (markdown + optional front matter)
 Writes:  books/consultancy/NN-slug.html       (one shareable page per chapter)
          books/consultancy/index.html         (cover + table of contents, computed)
-         books/index.html                     (shelf page, from books/books.json)
 
 Page numbers are COMPUTED from the NN- prefix sort order - never hand-typed,
 so they always reconcile. Each page gets "Page N of M" and prev/next nav.
@@ -221,57 +220,6 @@ td a:hover {{ text-decoration: underline; }}
 </html>
 """
 
-SHELF_TMPL = """<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Books — Evelyn Caro</title>
-<style>
-:root { --ink: %(ink)s; --accent: %(accent)s; --accent2: %(accent2)s; --bg: %(bg)s; --rule: %(rule)s; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink);
-  font: 18px/1.65 Georgia, 'Times New Roman', serif; }
-main { max-width: 64rem; margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem) 3rem; }
-h1 { font-size: clamp(2rem, 7vw, 3rem); color: var(--accent); }
-.tagline { font-size: 1.15rem; color: var(--accent2); font-style: italic; }
-.shelf { display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 2.5rem; }
-.book { flex: 1 1 20rem; border: 1px solid var(--rule); border-radius: 12px;
-  background: #fffdf8; padding: 1.4rem; max-width: 30rem; }
-.book img { width: 100%%; height: auto; border-radius: 8px; border: 1px solid var(--rule); }
-.book h2 { margin: 1rem 0 0.3rem; font-size: 1.35rem; }
-.book h2 a { text-decoration: none; }
-.book p { margin: 0.3rem 0 0; font-size: 0.98rem; color: #57534e; }
-@media (max-width: 640px) { .shelf { flex-direction: column; } .book { max-width: none; } }
-</style>
-</head>
-<body>
-<main>
-<h1>The Books</h1>
-<p class="tagline">%(tagline)s</p>
-<div class="shelf">
-%(cards)s
-</div>
-</main>
-</body>
-</html>
-"""
-
-def build_shelf(book_dir, pal, tagline, stamp):
-    """Shelf page at /books/index.html from books/books.json - a Book 3 is one new entry."""
-    root = os.path.dirname(os.path.abspath(book_dir))
-    entries = load_json(os.path.join(root, "books.json"), None)
-    if not entries:
-        return
-    cards = []
-    for e in entries:
-        img = '<img src="%s" alt="%s">' % (esc(e["cover"]), esc(e.get("title", ""))) if e.get("cover") else ""
-        cards.append('<div class="book">%s<h2><a href="%s">%s</a></h2><p>%s</p></div>'
-                     % (img, esc(e["url"]), esc(e["title"]), esc(e.get("subtitle", ""))))
-    out = SHELF_TMPL % dict(pal, tagline=esc(tagline), cards="\n".join(cards))
-    open(os.path.join(root, "index.html"), "w", encoding="utf-8").write(out)
-    print("OK  %s/index.html  (shelf: %d books)" % (root, len(entries)))
-
 def main():
     book_dir = sys.argv[1] if len(sys.argv) > 1 else "books/consultancy"
     pages_src = sorted(glob.glob(os.path.join(book_dir, "pages", "*.md")))
@@ -319,8 +267,7 @@ def main():
     open(os.path.join(book_dir, "index.html"), "w", encoding="utf-8").write(
         COVER_TMPL.format(css=css, svg=cover_svg, tagline=esc(tagline), rows=rows, m=m, stamp=stamp))
     print("OK  %s/index.html  (cover + TOC, %d pages)" % (book_dir, m))
-    build_shelf(book_dir, pal, tagline, stamp)
-    print("BUILT: %d pages, numbers computed, buy blocks rendered, shelf reconciled" % m)
+    print("BUILT: %d pages, numbers computed, buy blocks rendered" % m)
 
 if __name__ == "__main__":
     main()
