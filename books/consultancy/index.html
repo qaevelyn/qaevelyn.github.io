@@ -1,76 +1,216 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book 2 — The Consultancy</title>
+<title>Book 2 — The Consultancy | A Mirror of My Becoming™</title>
 <style>
-:root { --ink: #2c1810; --accent: #8b6f3d; --accent2: #d4b670; --bg: #f5e6d3; --rule: #e0cdb0; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink);
-  font: 18px/1.65 Georgia, 'Times New Roman', serif; }
-main { max-width: 44rem; margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 3rem; }
-h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; color: var(--accent); }
-h2 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); margin-top: 2.2em; }
-h3 { font-size: 1.15rem; }
-a { color: var(--accent); }
-blockquote { border-left: 3px solid var(--accent); margin: 1.5em 0; padding: 0.2em 1.2em; color: #57534e; }
-code { background: #f5f5f4; padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
-header.chapter img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px;
-  margin: 0 0 1.2rem; display: block; }
-.buy { border: 1px solid var(--accent2); border-radius: 10px; background: #fffdf8;
-  padding: 1.1rem 1.3rem; margin: 1.5rem 0 2rem; }
-.status { display: inline-block; font: 0.8rem/1 system-ui, sans-serif; letter-spacing: 0.06em;
-  text-transform: uppercase; color: #fff; background: var(--accent2); border-radius: 999px;
-  padding: 0.35rem 0.8rem; margin: 0 0 0.8rem; }
-table.offer { width: 100%; border-collapse: collapse; }
-table.offer th { text-align: left; width: 9.5rem; vertical-align: top; padding: 0.45rem 0.6rem 0.45rem 0;
-  font-weight: normal; color: var(--accent2); white-space: nowrap; }
-table.offer td { padding: 0.45rem 0; vertical-align: top; border-top: 1px solid var(--rule); }
-table.offer tr:first-child th, table.offer tr:first-child td { border-top: 0; }
-ul.receipts { list-style: none; margin: 0.9rem 0 0; padding: 0; font-size: 0.95rem; }
-ul.receipts li { padding: 0.2rem 0; }
-ul.receipts li::before { content: "\2713  "; color: var(--accent2); }
-p.sample { margin: 0.9rem 0 0; font-size: 0.95rem; }
-p.cta { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: 1rem;
-  font-family: system-ui, sans-serif; font-size: 0.95rem; color: #57534e; }
-nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.4rem;
-  border-top: 1px solid var(--rule); padding-top: 1.2rem; }
-.pageno { text-align: center; color: #78716c; font-size: 0.85rem;
-  font-family: system-ui, sans-serif; margin-top: 1.5rem; }
-.bookmark { font-family: system-ui, sans-serif; font-size: 0.85rem; color: #57534e;
-  border: 1px solid var(--rule); border-radius: 8px; padding: 0.4rem 0.8rem;
-  display: inline-block; margin-bottom: 2rem; }
-@media print { nav.pager, .bookmark { display: none; } }
-
-main { max-width: 48rem; }
-h1 { font-size: clamp(2.2rem, 8vw, 3.4rem); }
-.intro { font-size: 1.1rem; color: #57534e; }
-table { width: 100%; border-collapse: collapse; }
-td { border-top: 1px solid var(--rule); padding: 0.9rem 0.2rem; vertical-align: top; }
-td.pg { white-space: nowrap; color: #78716c; font-family: system-ui, sans-serif;
-  font-size: 0.85rem; padding-right: 1rem; }
-td a { text-decoration: none; }
-td a:hover { text-decoration: underline; }
-</style>
-</head>
+:root { --room:#2c1810; --paper:#fffdf8; --ink:#2c1810; --gold:#d4b670; --gold-d:#8b6f3d; --rule:#e7dbc4; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--room); font-family:Georgia,'Times New Roman',serif; color:var(--ink); }
+.sheet { max-width:920px; margin:1.2rem auto; background:var(--paper); border-radius:6px;
+  padding:clamp(1.2rem,4vw,3rem); box-shadow:0 12px 40px rgba(0,0,0,0.55); }
+.sheet h2 { border-bottom:1px solid var(--rule); padding-bottom:0.3rem; }
+.pageno { color:#78716c; font-size:0.85rem; display:flex; justify-content:space-between; }
+.booknav { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1.2rem; font-size:0.9rem; }
+.booknav a { display:inline-block; border:1px solid var(--gold-d); border-radius:999px;
+  padding:0.35rem 0.9rem; text-decoration:none; color:var(--ink); background:#fffdf8; }
+.booknav a:hover { background:#f5e6d3; }
+.shelf { background:#241109; border-radius:6px; padding:0.6rem; }
+.shelf figcaption { color:#d4b670; text-align:center; font-style:italic; padding:0.7rem 0.4rem 0.2rem; }
+.inside { display:flex; flex-wrap:wrap; gap:clamp(1rem,4vw,2.5rem); align-items:flex-start; }
+.inside .qr { flex:0 0 220px; text-align:center; }
+.inside .qr img { max-width:100%; height:auto; border:1px solid var(--rule); padding:8px; background:#fff; border-radius:4px; }
+.inside .qr p { font-size:0.85rem; color:#78716c; margin:0.4rem 0 0; }
+.inside .story { flex:1 1 320px; min-width:280px; }
+.notice { font-size:0.9rem; color:#78716c; font-style:italic;
+  border:1px solid var(--rule); border-radius:6px; padding:0.7rem 0.9rem; background:#fdfaf3; }
+.toc { list-style:none; padding:0; margin:1rem 0 0; }
+.toc li { border-top:1px solid var(--rule); padding:0.65rem 0.2rem; font-size:1.02rem; }
+.toc a { color:var(--ink); text-decoration:none; }
+.toc a:hover { color:var(--gold-d); text-decoration:underline; }
+.built { text-align:center; color:#78716c; font-size:0.85rem; padding:0.8rem 0 2.6rem; }
+table.plain { width:100%; border-collapse:collapse; margin:1rem 0; }
+table.plain td { border-top:1px solid var(--rule); padding:0.55rem 0.4rem; vertical-align:top; }
+@media (max-width:640px) { .sheet { margin:0.5rem auto; } }
+</style></head>
 <body>
-<main>
-<header class="chapter"><img src="/assets/books/consultancy/cover.svg" alt="Book 2 cover"></header>
-<h1>Book 2 — The Consultancy</h1>
-<p class="intro">Book 1 is what I built, Book 2 is what I sell.</p>
-<table>
-<tr><td class="pg">Page 1</td><td><a href="01-open-gate.html">Book 2 - The Consultancy</a></td></tr>
-<tr><td class="pg">Page 2</td><td><a href="02-services.html">Services</a></td></tr>
-<tr><td class="pg">Page 3</td><td><a href="03-evidenceflow.html">EvidenceFlow™ — The Audit Method</a></td></tr>
-<tr><td class="pg">Page 4</td><td><a href="04-engage.html">Engage</a></td></tr>
-<tr><td class="pg">Page 5</td><td><a href="05-terms.html">Terms</a></td></tr>
-<tr><td class="pg">Page 6</td><td><a href="06-no-cloud-archive.html">No-Cloud AI Archive</a></td></tr>
-<tr><td class="pg">Page 7</td><td><a href="07-evidenceflow-audit.html">EvidenceFlow™ RAG Audit</a></td></tr>
-<tr><td class="pg">Page 8</td><td><a href="08-no-cloud-archive-service.html">No-Cloud AI Archive</a></td></tr>
-<tr><td class="pg">Page 9</td><td><a href="09-workshop.html">AI-Readiness Workshop</a></td></tr>
-</table>
-<p class="pageno">9 pages · page numbers computed from the source files · built 2026-12-18</p>
-</main>
-</body>
-</html>
+<nav class="booknav" style="max-width:920px;margin:1rem auto 0;padding:0 0.5rem;">
+<a href="https://qaevelyn.github.io/">⌂ Home</a><a href="/lookbook.html">Book 1 — The Lookbook</a></nav>
+<figure class="shelf sheet" style="background:#241109;" id="b2shelf">
+<svg id="b2shelf-art" viewBox="0 0 1200 660" width="100%" role="img"
+aria-label="Two volumes on a shelf; Volume II, The Consultancy, lit by a hanging lamp — open for business">
+<defs>
+<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f5e6d3" stop-opacity="0.55"/><stop offset="1" stop-color="#f5e6d3" stop-opacity="0.06"/>
+</linearGradient>
+<linearGradient id="lit" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4a4062"/><stop offset="1" stop-color="#2e2740"/>
+</linearGradient>
+<linearGradient id="dim" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#23233d"/><stop offset="1" stop-color="#191930"/>
+</linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="1200" height="660" fill="#2c1810"/>
+<g>
+<line x1="820" y1="0" x2="820" y2="112" stroke="#8b6f3d" stroke-width="4"/>
+<path d="M758 112 L882 112 L862 168 L778 168 Z" fill="#d4b670"/>
+<ellipse cx="820" cy="172" rx="17" ry="7" fill="#f5e6d3" filter="url(#glow)"/>
+<polygon points="756,176 884,176 1052,600 588,600" fill="url(#cone)"/>
+</g>
+<g transform="translate(300,190)">
+<g transform="skewY(-4)">
+<rect x="-30" y="-12" width="30" height="380" fill="#14141f"/>
+<rect x="0" y="0" width="270" height="368" fill="url(#dim)" stroke="#8b6f3d" stroke-width="3"/>
+<rect x="14" y="14" width="242" height="340" fill="none" stroke="#d4b670" stroke-width="1.6" opacity="0.8"/>
+<path d="M0 0 L34 0 L8 26 Z" fill="#d4b670"/><path d="M270 0 L236 0 L262 26 Z" fill="#d4b670"/>
+<path d="M0 368 L34 368 L8 342 Z" fill="#d4b670"/><path d="M270 368 L236 368 L262 342 Z" fill="#d4b670"/>
+<text x="135" y="120" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="20" letter-spacing="2">A MIRROR OF MY</text>
+<text x="135" y="152" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="20" letter-spacing="2">BECOMING™</text>
+<text x="135" y="196" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="23" letter-spacing="3">THE RECORD</text>
+<text x="135" y="286" text-anchor="middle" fill="#8b6f3d" font-family="Georgia, serif" font-size="16" letter-spacing="5">VOL. I</text>
+<text x="135" y="316" text-anchor="middle" fill="#8b6f3d" font-family="Georgia, serif" font-size="13">Open to see the work</text>
+<text x="-15" y="190" fill="#8b6f3d" font-family="Georgia, serif" font-size="11" letter-spacing="4" transform="rotate(-90 -15 190)">EVELYN CARO</text>
+</g></g>
+<g transform="translate(690,170)">
+<g transform="skewY(-4)">
+<rect x="-30" y="-12" width="30" height="400" fill="#2a2018"/>
+<rect x="0" y="0" width="280" height="396" fill="url(#lit)" stroke="#d4b670" stroke-width="3" filter="url(#glow)"/>
+<rect x="14" y="14" width="252" height="368" fill="none" stroke="#f5e6d3" stroke-width="1.8" opacity="0.9"/>
+<path d="M0 0 L36 0 L9 28 Z" fill="#f5e6d3"/><path d="M280 0 L244 0 L271 28 Z" fill="#f5e6d3"/>
+<path d="M0 396 L36 396 L9 368 Z" fill="#f5e6d3"/><path d="M280 396 L244 396 L271 368 Z" fill="#f5e6d3"/>
+<text x="140" y="130" text-anchor="middle" fill="#f5e6d3" font-family="Georgia, serif" font-size="21" letter-spacing="2">A MIRROR OF MY</text>
+<text x="140" y="164" text-anchor="middle" fill="#f5e6d3" font-family="Georgia, serif" font-size="21" letter-spacing="2">BECOMING™</text>
+<text x="140" y="212" text-anchor="middle" fill="#f5e6d3" font-family="Georgia, serif" font-size="23" letter-spacing="3">THE CONSULTANCY</text>
+<text x="140" y="308" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="17" letter-spacing="6">VOL. II</text>
+<text x="140" y="340" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="13">Open to see the offers</text>
+<text x="-15" y="200" fill="#d4b670" font-family="Georgia, serif" font-size="11" letter-spacing="4" transform="rotate(-90 -15 200)">EVELYN CARO</text>
+</g></g>
+<rect x="180" y="600" width="840" height="16" fill="#1a0d06"/>
+<text x="600" y="648" text-anchor="middle" fill="#d4b670" font-family="Georgia, serif" font-size="18" letter-spacing="2">The lamp is on — open for business.</text>
+</svg>
+
+<figcaption>Book 2 — The Consultancy · Vol. II of A Mirror of My Becoming™ · the lamp stays on while the pages are being finished.</figcaption>
+</figure>
+<section class="sheet" id="b2-inside">
+<div class="pageno"><span>inside cover</span><span>ii</span></div>
+<h2>Inside cover</h2>
+<div class="inside">
+<div class="qr">
+<img src="../assets/qr-consultancy.svg" alt="QR code linking to Book 2 — The Consultancy" width="200" height="200">
+<p>Scan to open this book on any device.</p>
+</div>
+<div class="story">
+<p><strong>Book 1 is what I built. Book 2 is what I sell.</strong></p>
+<p>Book 1, <em>The Lookbook</em>, is the record — twenty-seven white papers, the ships, the
+evidence, everything I made and shipped in the open. Book 2 turns that record into work you
+can buy: the EvidenceFlow™ audit, the no-cloud archive build, and the workshop, each with its
+scope, its terms, and its fee table on the page — no discovery calls, no quote theatre.</p>
+<p>Everything here is backed by the same rule the record runs on: claims get recomputed
+against sources. If a page in this book says a thing happened, there is a receipt behind it,
+and the receipt is one click away.</p>
+</div>
+</div>
+<p class="notice" style="margin-top:1rem;">Under construction — the chapters are being finished
+page by page. Scope, terms and the evidence pages are current; pricing is by quote until the
+fee tables are final. The lamp is on, and the door opens: <a href="04-engage.html">how to engage</a>.</p>
+</section>
+<section class="sheet" id="b2-toc">
+<div class="pageno"><span>page 2</span><span>contents</span></div>
+<h2>Contents</h2>
+<ol class="toc">
+<li><a href="01-open-gate.html">The Open Gate</a> — <em>why the consultancy exists and who it is for</em></li>
+<li><a href="02-services.html">Services</a> — <em>the offers, scope and fee tables</em></li>
+<li><a href="03-evidenceflow.html">EvidenceFlow™</a> — <em>the method the work runs on</em></li>
+<li><a href="04-engage.html">Engage</a> — <em>how an engagement starts — IAM role, excerpts, or local build</em></li>
+<li><a href="05-terms.html">Terms</a> — <em>scope, confidentiality, and what you keep</em></li>
+<li><a href="06-no-cloud-archive.html">No-Cloud Archive — the idea</a> — <em>your corpus never has to leave your machine</em></li>
+<li><a href="07-evidenceflow-audit.html">EvidenceFlow™ RAG Audit</a> — <em>the audit receipt, mapped to NIST AI RMF</em></li>
+<li><a href="08-no-cloud-archive-service.html">No-Cloud Archive — the service</a> — <em>the local archive build, step by step</em></li>
+<li><a href="09-workshop.html">The Workshop</a> — <em>the working session format and what you leave with</em></li>
+</ol>
+<p class="notice" style="margin-top:1rem;">Chapters marked in <em>italics</em> are summaries; the
+full pages open normally. Nothing here is gated — no email wall, no login, no tracking.</p>
+</section>
+<p class="built">Built 2026-12-18 · <a href="https://qaevelyn.github.io/">qaevelyn.github.io</a> · A Mirror of My Becoming™</p>
+
+<style id="b2reader-style">
+#b2bar { position:fixed; bottom:0.6rem; left:50%; transform:translateX(-50%); z-index:9990;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:0.4rem; max-width:96vw;
+  font-family:Georgia,'Times New Roman',serif; }
+#b2bar button { border:1px solid #8b6f3d; background:#fffdf8; color:#2c1810; cursor:pointer;
+  border-radius:999px; padding:0.42rem 0.95rem; font:inherit; font-size:0.88rem; }
+#b2bar button:hover { background:#f5e6d3; }
+body.b2night { background:#14100c !important; }
+body.b2night .sheet, body.b2night main, body.b2night article { background:#1c1610 !important; color:#e8ddc8 !important; }
+body.b2night :is(p,h1,h2,h3,h4,li,td,th,strong,em,span,div,figcaption) { color:#e8ddc8; }
+body.b2night a { color:#d4b670; }
+body.b2night #b2bar button { background:#241c12; color:#e8ddc8; border-color:#d4b670; }
+body.b2night table, body.b2night td, body.b2night th { border-color:#4a3a24 !important; }
+body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s; }
+#b2zoom { position:fixed; inset:0; z-index:9999; background:rgba(20,16,12,0.92); display:none;
+  overflow:auto; padding:4vh 4vw; cursor:zoom-out; }
+#b2zoom.on { display:block; }
+#b2zoom > div { transform:scale(2.4); transform-origin:top center; width:max-content; margin:0 auto; }
+#b2zoom svg, #b2zoom img { max-width:none !important; }
+</style>
+
+<div id="b2bar" role="toolbar" aria-label="Reader tools">
+<button id="b2night" title="Day / night">Night mode</button>
+<button id="b2small" title="Smaller text">A−</button>
+<button id="b2big" title="Bigger text">A+</button>
+<button id="b2read" title="Read the page aloud">Read aloud</button>
+<button id="b2focus" title="Focus mode">Focus mode</button>
+<button id="b2top" title="Go to top">Top</button>
+<button id="b2end" title="Go to end">End</button>
+</div>
+<div id="b2zoom" title="Click to close"></div>
+
+<script id="b2reader-js">
+(function () {
+  var d = document, root = d.documentElement;
+  if (d.getElementById('b2reader-js')) { var old = d.getElementById('b2reader-js'); }
+  var fs = 100;
+  try { fs = parseInt(localStorage.getItem('b2fs') || '100', 10); } catch (e) {}
+  root.style.fontSize = fs + '%';
+  function bump(n) { fs = Math.min(170, Math.max(70, fs + n)); root.style.fontSize = fs + '%';
+    try { localStorage.setItem('b2fs', String(fs)); } catch (e) {} }
+  var speaking = false;
+  function stopRead() { try { speechSynthesis.cancel(); } catch (e) {} speaking = false;
+    var b = d.getElementById('b2read'); if (b) b.textContent = 'Read aloud'; }
+  d.getElementById('b2night').onclick = function () { d.body.classList.toggle('b2night'); };
+  d.getElementById('b2small').onclick = function () { bump(-10); };
+  d.getElementById('b2big').onclick = function () { bump(10); };
+  d.getElementById('b2read').onclick = function () {
+    if (speaking) { stopRead(); return; }
+    var m = d.querySelector('main') || d.querySelector('.sheet') || d.body;
+    var t = (m.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 6000);
+    try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t));
+      speaking = true; d.getElementById('b2read').textContent = 'Stop reading'; } catch (e) {}
+  };
+  d.getElementById('b2focus').onclick = function () { d.body.classList.toggle('b2focus'); };
+  d.getElementById('b2top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  d.getElementById('b2end').onclick = function () {
+    window.scrollTo({ top: d.body.scrollHeight, behavior: 'smooth' }); };
+  var z = d.getElementById('b2zoom');
+  function magnify(el) {
+    z.innerHTML = ''; var c = el.cloneNode(true);
+    if (c.tagName && c.tagName.toLowerCase() === 'img') { c.style.maxWidth = 'none'; c.style.width = 'auto'; }
+    var w = d.createElement('div'); w.appendChild(c); z.appendChild(w); z.classList.add('on'); }
+  z.onclick = function () { z.classList.remove('on'); z.innerHTML = ''; };
+  var m = d.querySelector('main') || d.body;
+  m.querySelectorAll('svg,img').forEach(function (el) {
+    el.style.cursor = 'zoom-in';
+    el.addEventListener('click', function (ev) { if (el.closest('#b2bar')) return;
+      ev.stopPropagation(); magnify(el); });
+  });
+  d.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('#b2bar') : null;
+    if (!b) { /* clicks outside bar do not close zoom; zoom closes on itself */ }
+  });
+  window.addEventListener('beforeunload', stopRead);
+})();
+</script>
+
+</body></html>

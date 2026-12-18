@@ -64,5 +64,83 @@ nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top
 <nav class="pager"><span><span></span></span><span style="margin-left:auto"><a href="02-services.html">Services →</a></span></nav>
 <p class="pageno">Page 1 of 9 · built 2026-12-18</p>
 </main>
+
+<style id="b2reader-style">
+#b2bar { position:fixed; bottom:0.6rem; left:50%; transform:translateX(-50%); z-index:9990;
+  display:flex; flex-wrap:wrap; justify-content:center; gap:0.4rem; max-width:96vw;
+  font-family:Georgia,'Times New Roman',serif; }
+#b2bar button { border:1px solid #8b6f3d; background:#fffdf8; color:#2c1810; cursor:pointer;
+  border-radius:999px; padding:0.42rem 0.95rem; font:inherit; font-size:0.88rem; }
+#b2bar button:hover { background:#f5e6d3; }
+body.b2night { background:#14100c !important; }
+body.b2night .sheet, body.b2night main, body.b2night article { background:#1c1610 !important; color:#e8ddc8 !important; }
+body.b2night :is(p,h1,h2,h3,h4,li,td,th,strong,em,span,div,figcaption) { color:#e8ddc8; }
+body.b2night a { color:#d4b670; }
+body.b2night #b2bar button { background:#241c12; color:#e8ddc8; border-color:#d4b670; }
+body.b2night table, body.b2night td, body.b2night th { border-color:#4a3a24 !important; }
+body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s; }
+#b2zoom { position:fixed; inset:0; z-index:9999; background:rgba(20,16,12,0.92); display:none;
+  overflow:auto; padding:4vh 4vw; cursor:zoom-out; }
+#b2zoom.on { display:block; }
+#b2zoom > div { transform:scale(2.4); transform-origin:top center; width:max-content; margin:0 auto; }
+#b2zoom svg, #b2zoom img { max-width:none !important; }
+</style>
+
+<div id="b2bar" role="toolbar" aria-label="Reader tools">
+<button id="b2night" title="Day / night">Night mode</button>
+<button id="b2small" title="Smaller text">A−</button>
+<button id="b2big" title="Bigger text">A+</button>
+<button id="b2read" title="Read the page aloud">Read aloud</button>
+<button id="b2focus" title="Focus mode">Focus mode</button>
+<button id="b2top" title="Go to top">Top</button>
+<button id="b2end" title="Go to end">End</button>
+</div>
+<div id="b2zoom" title="Click to close"></div>
+
+<script id="b2reader-js">
+(function () {
+  var d = document, root = d.documentElement;
+  if (d.getElementById('b2reader-js')) { var old = d.getElementById('b2reader-js'); }
+  var fs = 100;
+  try { fs = parseInt(localStorage.getItem('b2fs') || '100', 10); } catch (e) {}
+  root.style.fontSize = fs + '%';
+  function bump(n) { fs = Math.min(170, Math.max(70, fs + n)); root.style.fontSize = fs + '%';
+    try { localStorage.setItem('b2fs', String(fs)); } catch (e) {} }
+  var speaking = false;
+  function stopRead() { try { speechSynthesis.cancel(); } catch (e) {} speaking = false;
+    var b = d.getElementById('b2read'); if (b) b.textContent = 'Read aloud'; }
+  d.getElementById('b2night').onclick = function () { d.body.classList.toggle('b2night'); };
+  d.getElementById('b2small').onclick = function () { bump(-10); };
+  d.getElementById('b2big').onclick = function () { bump(10); };
+  d.getElementById('b2read').onclick = function () {
+    if (speaking) { stopRead(); return; }
+    var m = d.querySelector('main') || d.querySelector('.sheet') || d.body;
+    var t = (m.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 6000);
+    try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t));
+      speaking = true; d.getElementById('b2read').textContent = 'Stop reading'; } catch (e) {}
+  };
+  d.getElementById('b2focus').onclick = function () { d.body.classList.toggle('b2focus'); };
+  d.getElementById('b2top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  d.getElementById('b2end').onclick = function () {
+    window.scrollTo({ top: d.body.scrollHeight, behavior: 'smooth' }); };
+  var z = d.getElementById('b2zoom');
+  function magnify(el) {
+    z.innerHTML = ''; var c = el.cloneNode(true);
+    if (c.tagName && c.tagName.toLowerCase() === 'img') { c.style.maxWidth = 'none'; c.style.width = 'auto'; }
+    var w = d.createElement('div'); w.appendChild(c); z.appendChild(w); z.classList.add('on'); }
+  z.onclick = function () { z.classList.remove('on'); z.innerHTML = ''; };
+  var m = d.querySelector('main') || d.body;
+  m.querySelectorAll('svg,img').forEach(function (el) {
+    el.style.cursor = 'zoom-in';
+    el.addEventListener('click', function (ev) { if (el.closest('#b2bar')) return;
+      ev.stopPropagation(); magnify(el); });
+  });
+  d.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('#b2bar') : null;
+    if (!b) { /* clicks outside bar do not close zoom; zoom closes on itself */ }
+  });
+  window.addEventListener('beforeunload', stopRead);
+})();
+</script>
 </body>
 </html>
