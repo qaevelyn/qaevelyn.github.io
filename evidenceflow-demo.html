@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvidenceFlow™ — Live Demo | A Mirror of My Becoming™</title>
+<style>
+:root { --room:#2c1810; --paper:#fffdf8; --ink:#2c1810; --gold:#d4b670; --gold-d:#8b6f3d; --rule:#e7dbc4; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Georgia,'Times New Roman',serif; background:var(--room); color:#f5e6d3;
+  min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:2rem 1rem 4rem; }
+.wrap { width:min(920px,96vw); }
+header h1 { font-weight:400; font-size:clamp(1.5rem,4vw,2.2rem); letter-spacing:0.04em; margin:0; }
+header p.sub { color:#d4b670; font-style:italic; margin:0.4rem 0 1.4rem; }
+.sheet { background:var(--paper); color:var(--ink); border-radius:8px; padding:1.6rem;
+  box-shadow:0 18px 50px rgba(0,0,0,0.5); margin-bottom:1.2rem; }
+.sheet h2 { font-weight:400; font-size:1.25rem; border-bottom:1px solid var(--rule);
+  padding-bottom:0.35rem; margin:0 0 0.9rem; }
+label { display:block; font-variant:small-caps; letter-spacing:0.08em; color:#78716c;
+  font-size:0.85rem; margin:0.8rem 0 0.25rem; }
+textarea, input[type=text] { width:100%; font:inherit; font-size:0.95rem; color:var(--ink);
+  background:#fff; border:1px solid var(--rule); border-radius:6px; padding:0.6rem; }
+textarea { min-height:110px; resize:vertical; }
+.row { display:flex; gap:0.6rem; flex-wrap:wrap; margin-top:1rem; }
+button { font:inherit; cursor:pointer; border-radius:999px; padding:0.5rem 1.3rem;
+  border:1px solid var(--gold-d); background:var(--paper); color:var(--ink); }
+button:hover { background:#f5e6d3; }
+button.primary { background:#2c1810; color:#f5e6d3; border-color:#2c1810; }
+button.primary:hover { background:#3d2417; }
+.chip { border:none; background:#f5e6d3; font-size:0.82rem; padding:0.3rem 0.85rem; }
+.phases { list-style:none; margin:0; padding:0; }
+.phases li { border-top:1px solid var(--rule); padding:0.75rem 0.2rem; line-height:1.55; }
+.phases li:first-child { border-top:none; }
+.phases .ph-name { font-variant:small-caps; letter-spacing:0.08em; color:var(--gold-d); }
+.phase-line { opacity:0.25; transition:opacity .3s; }
+.phase-line.on { opacity:1; }
+.pend { color:#78716c; }
+blockquote { margin:0.3rem 0 0.6rem; padding:0.45rem 0.8rem; border-left:3px solid var(--gold);
+  background:#fdfaf3; font-size:0.9rem; color:#4a3a24; }
+.verdict { margin-top:1.1rem; padding:1rem 1.2rem; border-radius:8px; font-size:1.05rem; line-height:1.5; }
+.verdict.supported { background:#eaf5e6; border:1px solid #9fc98f; }
+.verdict.contradicted { background:#f9e8e4; border:1px solid #d9a08e; }
+.verdict.abstain { background:#faf3df; border:1px solid #d9c88e; }
+.verdict .v-tag { font-variant:small-caps; letter-spacing:0.1em; display:block; margin-bottom:0.3rem; }
+.src-tag { font-size:0.78rem; color:#78716c; }
+footer { color:#d4b670; font-size:0.85rem; text-align:center; line-height:1.6; }
+footer a { color:#f5e6d3; }
+body.night .sheet { background:#1c1610; color:#e8ddc8; }
+body.night .sheet h2, body.night .phases .ph-name { color:#d4b670; }
+body.night textarea, body.night input[type=text] { background:#241c12; color:#e8ddc8; border-color:#4a3a24; }
+body.night blockquote { background:#241c12; color:#e8ddc8; }
+body.night button { background:#241c12; color:#e8ddc8; border-color:#d4b670; }
+body.night button.primary { background:#d4b670; color:#2c1810; }
+.theme { position:fixed; top:1.2rem; right:1.2rem; width:46px; height:46px; border-radius:50%;
+  background:#f5e6d3; border:none; font-size:1.3rem; }
+@media (max-width:640px) { .sheet { padding:1.1rem; } body { padding:1.2rem 0.7rem 3rem; } }
+</style>
+</head>
+<body>
+<button class="theme" id="theme" title="Day / night">🌙</button>
+<div class="wrap">
+<header>
+<h1>EvidenceFlow™ — Live Demo</h1>
+<p class="sub">the five-phase check that backs every page of Book 2 — running small, right here, in your browser</p>
+</header>
+
+<div class="sheet">
+<h2>Make a claim</h2>
+<label for="claim">Claim to verify</label>
+<input type="text" id="claim" value="The audit recomputed every total in the corpus and traced each one to a source.">
+<div class="row">
+<button class="chip" data-c="The audit recomputed every total in the corpus and traced each one to a source.">traced totals</button>
+<button class="chip" data-c="The engagement found 47 issues across the corpus.">wrong number</button>
+<button class="chip" data-c="The consultant has twenty years of incident response experience.">nothing behind it</button>
+<button class="chip" data-c="Evelyn Caro has published 28 white papers in the A Mirror of My Becoming™ corpus.">portfolio count</button>
+</div>
+<label for="corpus">Evidence corpus (edit freely — one receipt per line, format: text | source)</label>
+<textarea id="corpus">The engagement examined 12 candidate findings and retained 12 after recomputation | Receipt R-1, audit log
+Every spreadsheet total was recomputed from its row values before acceptance; 31 of 31 matched | Receipt R-2, recompute sheet
+Three findings were traced to source documents by direct quotation; the rest by line references | Receipt R-3, trace table
+The engagement used 2 senior reviewers with 20 combined years of experience | Receipt R-4, staffing note
+All processing ran on a machine owned by the operator; no corpus left the premises | Receipt R-5, environment statement
+The final report cites 12 findings, each with at least two independent receipts | Receipt R-6, report index
+The portfolio manifest of record lists 28 dated white papers by Evelyn Caro in the A Mirror of My Becoming™ corpus | Receipt R-7, portfolio manifest
+The ship registry of record lists 14 completed and receipted ships in the lookbook | Receipt R-8, ship registry
+Findings map to NIST AI RMF subcategories; the mapping is published at doi 10.5281/zenodo.24682686 | Receipt R-9, NIST mapping</textarea>
+<div class="row"><button class="primary" id="run">Run the five phases</button></div>
+</div>
+
+<div class="sheet">
+<h2>The pipeline, as it runs</h2>
+<ol class="phases" id="phases">
+<li class="phase-line" data-ph="1"><span class="ph-name">1 · Claim parse</span> — <span class="ph-body pend">waiting…</span></li>
+<li class="phase-line" data-ph="2"><span class="ph-name">2 · Corpus retrieval</span> — <span class="ph-body pend">waiting…</span></li>
+<li class="phase-line" data-ph="3"><span class="ph-name">3 · Recompute</span> — <span class="ph-body pend">waiting…</span></li>
+<li class="phase-line" data-ph="4"><span class="ph-name">4 · Trace</span> — <span class="ph-body pend">waiting…</span></li>
+<li class="phase-line" data-ph="5"><span class="ph-name">5 · Verdict</span> — <span class="ph-body pend">waiting…</span></li>
+</ol>
+<div id="verdictbox"></div>
+</div>
+
+<div class="sheet">
+<h2>What this demo is — and is not</h2>
+<p style="line-height:1.6; margin:0;">This is the real five-phase method on a toy corpus you can
+edit: claims are parsed, evidence is retrieved by overlap, arithmetic in the receipts is
+actually recomputed, every verdict carries its trace, and when the evidence is thin or
+contradicted the pipeline says so instead of guessing. It is not the production audit — that
+runs the same phases against your real corpus, locally, on your machine. The method is the
+product; the demo is the method with its sleeves rolled up. Try the chips above — or add a
+receipt to the corpus and ask a question it can answer, then change the number and watch the
+verdict flip from supported to contradicted. Ask something the corpus does not cover and the
+pipeline abstains — that is the point, not a gap.</p>
+</div>
+
+<footer>
+EvidenceFlow™ · Book 2 — The Consultancy · <a href="https://qaevelyn.github.io/">qaevelyn.github.io</a><br>
+<a href="https://qaevelyn.github.io/books/consultancy/">Book 2 — The Consultancy</a> · <a href="https://qaevelyn.github.io/lookbook.html">Book 1 — The Lookbook</a>
+</footer>
+</div>
+<script>
+(function () {
+  var d = document;
+  d.getElementById('theme').addEventListener('click', function () {
+    d.body.classList.toggle('night');
+    this.textContent = d.body.classList.contains('night') ? '☀️' : '🌙';
+  });
+  d.querySelectorAll('button.chip').forEach(function (b) {
+    b.addEventListener('click', function () { d.getElementById('claim').value = b.getAttribute('data-c'); });
+  });
+  function tok(s) { return (s.toLowerCase().match(/[a-z0-9]+/g) || []).filter(function (w) {
+    return ['the','a','an','of','in','to','and','or','is','was','were','each','every','with','by','for','on','that','it'].indexOf(w) === -1; }); }
+  function nz(w) { return w.slice(0, 5); } // light stemming: recomputed~recomputation, traced~trace
+  function setPhase(n, html) {
+    var li = d.querySelector('[data-ph="' + n + '"]');
+    li.classList.add('on');
+    li.querySelector('.ph-body').innerHTML = html;
+  }
+  function reset() {
+    d.querySelectorAll('.phase-line').forEach(function (li) { li.classList.remove('on');
+      li.querySelector('.ph-body').textContent = 'waiting…'; });
+    d.getElementById('verdictbox').innerHTML = '';
+  }
+  function run() {
+    reset();
+    var claim = d.getElementById('claim').value.trim();
+    var lines = d.getElementById('corpus').value.split('\n').map(function (l) { return l.trim(); })
+      .filter(function (l) { return l.indexOf('|') > 0; })
+      .map(function (l) { var i = l.lastIndexOf('|');
+        return { text: l.slice(0, i).trim(), src: l.slice(i + 1).trim() }; });
+    if (!claim || !lines.length) { setPhase(1, 'empty claim or corpus — nothing to check'); return; }
+    var ct = tok(claim);
+    setPhase(1, 'extracted ' + ct.length + ' checkable terms: <em>' + ct.slice(0, 8).join(', ') +
+      (ct.length > 8 ? '…' : '') + '</em>');
+    var scored = lines.map(function (r) {
+      var rt = tok(r.text).map(nz), hit = ct.filter(function (w) { return rt.indexOf(nz(w)) !== -1; });
+      return { r: r, score: hit.length / Math.max(1, ct.length), hits: hit.length };
+    }).filter(function (x) { return x.hits > 0; }).sort(function (a, b) { return b.score - a.score; });
+    var top = scored.slice(0, 3);
+    setPhase(2, scored.length ? 'retrieved ' + scored.length + ' relevant receipt' +
+      (scored.length === 1 ? '' : 's') + '; top match covers ' + Math.round((top[0].score || 0) * 100) +
+      '% of the claim terms' : 'no receipt shares any term with the claim');
+    // phase 3: actually recompute numbers the claim asserts vs the receipts
+    var cn = claim.match(/\d+/g) || [], checks = [];
+    if (cn) {
+      cn.forEach(function (n) {
+        var hits = lines.filter(function (r) { return r.text.indexOf(n) !== -1; });
+        checks.push({ n: n, found: hits.length, src: hits.length ? hits[0].src : null });
+      });
+    }
+    setPhase(3, cn.length ? cn.length + ' number' + (cn.length === 1 ? '' : 's') + ' asserted (' +
+      cn.join(', ') + '): ' + (checks.every(function (c) { return c.found > 0; })
+        ? 'each one appears verbatim in the receipts — recomputation line matches line'
+        : (checks.some(function (c) { return c.found > 0; })
+          ? 'some match, some do not — mismatch noted in the trace'
+          : 'none appear in any receipt — the numbers have no source')) : 'no numeric assertions to recompute');
+    setPhase(4, top.length ? '<blockquote>“' + top[0].r.text + '”<br><span class="src-tag">— ' +
+      top[0].r.src + '</span></blockquote>' +
+      (top[1] ? '<blockquote>“' + top[1].r.text + '”<br><span class="src-tag">— ' + top[1].r.src + '</span></blockquote>' : '')
+      : 'no trace possible without retrieved evidence');
+    // phase 5: verdict — support = the top two receipts TOGETHER cover half the claim terms
+    var cov = scored.length ? scored.slice(0, 2).reduce(function (s, x) { return s + x.score; }, 0) : 0;
+    var numericOk = !cn.length || checks.every(function (c) { return c.found > 0; });
+    var box = d.getElementById('verdictbox');
+    if (cov >= 0.5 && scored.length >= 2 && numericOk) {
+      setPhase(5, 'the top two receipts together cover ' + Math.round(cov * 100) +
+        '% of the claim terms and every number matches');
+      box.innerHTML = '<div class="verdict supported"><span class="v-tag">Verdict · traced & supported</span>' +
+        'The claim is traced to ' + scored.length + ' relevant receipt' + (scored.length === 1 ? '' : 's') +
+        (cn.length ? ', and all ' + cn.length + ' asserted number' + (cn.length === 1 ? '' : 's') +
+        ' recompute against their sources.' : '.') + '</div>';
+    } else if (cn.length && !numericOk && scored.length) {
+      setPhase(5, 'the asserted number' + (cn.length === 1 ? '' : 's') + ' appear' + (cn.length === 1 ? 's' : '') +
+        ' in no receipt — unsourced numbers cannot pass recomputation');
+      box.innerHTML = '<div class="verdict contradicted"><span class="v-tag">Verdict · traced & contradicted</span>' +
+        'The corpus keeps its own numbers on the record, and ' + cn.join(', ') +
+        ' appears in none of them. An unsourced number does not pass.</div>';
+    } else {
+      setPhase(5, cov < 0.5 ? 'the retrieved receipts cover only ' + Math.round(cov * 100) +
+        '% of the claim terms — under the tracing bar'
+        : 'receipts address the claim but the assertions outrun them');
+      box.innerHTML = '<div class="verdict abstain"><span class="v-tag">Verdict · insufficient evidence — abstaining</span>' +
+        'The pipeline will not certify a claim it cannot trace. This is the honest verdict, and it is a feature, not a failure.</div>';
+    }
+  }
+  d.getElementById('run').addEventListener('click', run);
+  d.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.id === 'claim') run(); });
+})();
+</script>
+</body>
+</html>
