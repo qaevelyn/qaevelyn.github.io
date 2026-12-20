@@ -9,4 +9,4 @@ Every service is delivered to the same standard: every claim carries a receipt, 
 - [EvidenceFlow™ RAG Audit](/books/consultancy/07-evidenceflow-audit.html) — independent audit of your AI system with backend evidence.
 - [AI-Readiness Workshop](/books/consultancy/09-workshop.html) — in preparation, not booking yet.
 
-Method: [EvidenceFlow™](/books/consultancy/evidenceflow/) · Working with me: [Engage](/books/consultancy/engage/) · [Terms](/books/consultancy/terms/)
+Method: [EvidenceFlow™](/books/consultancy/03-evidenceflow.html) · Working with me: [Engage](/books/consultancy/04-engage.html) · [Terms](/books/consultancy/05-terms.html)
