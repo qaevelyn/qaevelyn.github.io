@@ -1,5 +1,5 @@
 {
-    "external_audits": [
+  "external_audits": [
     {
       "id": "audit-02-external",
       "auditor": "Kimi AI (external, independent; engaged directly by the owner)",
@@ -29,7 +29,7 @@
     "author": "Evelyn Caro - Sovereign AI Builder",
     "purpose": "Public index of evidence supporting claims in the author's published works. Verifiable items are listed with locations; private holdings are declared as private.",
     "standard": "Every claim sourced. Every gap flagged. No invented precision.",
-    "last_updated": "2026-10-26",
+    "last_updated": "2026-12-25",
     "published_verifiable": [
       {
         "claim": "Five RAG pipelines built, containerized, documented",
@@ -102,6 +102,10 @@
       {
         "claim": "Ship 11 — AWS CLF-C02 study manual published (Sleep Is Studying Too™)",
         "verify": "qaevelyn.github.io/lookbook.html#ship11; repo a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
+      },
+      {
+        "claim": "AWS Certified AI Practitioner (AIF-C01) - 811/1000, first attempt, December 25, 2026",
+        "verify": "qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf (official Notice of Exam Results: Candidate ID AWS06148533, scaled 811/1000, pass mark 700, PASS, all five domains Meets Competencies) - Credly badge: credly.com/badges/9c715cc7-197a-4b38-b75c-3a036016f839/public_url - badge art: qaevelyn.github.io/assets/evidence/aws-certified-ai-practitioner-badge-2026-12-25.png"
       }
     ],
     "case_study_in_drafting": {
