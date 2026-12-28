@@ -30,24 +30,32 @@
   var GROUPS = [
     {
       title: 'AWS',
-      intro: 'AIF-C01 earned December 25, 2026 · 811/1000 (pass 700) · CLF-C02 earned November 23, 2026 · 808/1000 · re/Start graduate, Cohort 2026-RTT-41',
+      introHTML: '<a href="https://qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf" target="_blank" rel="noopener">AIF-C01 earned December 25, 2026 · 811/1000 (pass 700)</a> · <a href="https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf" target="_blank" rel="noopener">CLF-C02 earned November 23, 2026 · 808/1000</a> · re/Start graduate, Cohort 2026-RTT-41',
       items: [
         { name: 'AWS Certified AI Practitioner (AIF-C01)',
           issuer: 'AWS Training and Certification',
           date: '2026-12-25',
           href: 'https://www.credly.com/badges/9c715cc7-197a-4b38-b75c-3a036016f839/public_url',
-          img: '/assets/evidence/aws-certified-ai-practitioner-badge-2026-12-25.png',
+          img: '/assets/evidence/aws-ai-practitioner-certificate-2026-12-25-preview.png',
           pdf: '/assets/evidence/aws-ai-practitioner-certificate-2026-12-25.pdf',
-          kind: 'cert',
-          compact: true },
+          kind: 'cert' },
+        { name: 'AWS Certified AI Practitioner — badge',
+          href: 'https://www.credly.com/badges/9c715cc7-197a-4b38-b75c-3a036016f839/public_url',
+          img: '/assets/evidence/aws-certified-ai-practitioner-badge-2026-12-25.png',
+          kind: 'badge',
+          tally: false  /* badge art view of the certificate card above, not a separate credential */ },
         { name: 'AWS Certified Cloud Practitioner (CLF-C02)',
           issuer: 'AWS Training and Certification',
           date: '2026-11-23',
           href: 'https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url',
+          img: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23-preview.png',
+          pdf: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23.pdf',
+          kind: 'cert' },
+        { name: 'AWS Certified Cloud Practitioner — badge',
+          href: 'https://www.credly.com/badges/fce280b2-0ee2-47b6-afc9-1e4461fa89d9/public_url',
           img: '/assets/certificates/aws-certified-cloud-practitioner-badge.png',
-          pdf: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23.pdf', certImg: '/assets/certificates/aws-certified-cloud-practitioner-certificate-2026-11-23-preview.png',
-          kind: 'cert',
-          compact: true },
+          kind: 'badge',
+          tally: false  /* badge art view of the certificate card above, not a separate credential */ },
         { name: 'AWS re/Start Graduate',
           issuer: 'AWS Training and Certification / Per Scholas',
           date: '2026-11-23',
@@ -255,7 +263,7 @@
   /* ---------- renderer: no dependencies, runs synchronously ---------- */
 
   var CERTS_PER_PAGE = 2;   // framed cards stack vertically
-  var BADGES_PER_PAGE = 8;  // 2-column grid, 4 rows
+  var BADGES_PER_PAGE = 9;  // 2-column grid, 4 rows
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -381,10 +389,10 @@
       h.style.textAlign = 'center';
       h.textContent = g.title;
       page.appendChild(h);
-      if (g.intro) {
+      if (g.intro || g.introHTML) {
         var p = document.createElement('p');
         p.style.cssText = 'font-size:0.85rem; text-align:center; color:#2c1810; margin:0.5rem 0;';
-        p.textContent = g.intro;
+        if (g.introHTML) { p.innerHTML = g.introHTML; } else { p.textContent = g.intro; }
         page.appendChild(p);
       }
 

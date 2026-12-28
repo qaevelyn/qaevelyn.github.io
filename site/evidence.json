@@ -29,7 +29,7 @@
     "author": "Evelyn Caro - Sovereign AI Builder",
     "purpose": "Public index of evidence supporting claims in the author's published works. Verifiable items are listed with locations; private holdings are declared as private.",
     "standard": "Every claim sourced. Every gap flagged. No invented precision.",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-28",
     "published_verifiable": [
       {
         "claim": "Five RAG pipelines built, containerized, documented",
@@ -106,6 +106,10 @@
       {
         "claim": "AWS Certified AI Practitioner (AIF-C01) - 811/1000, first attempt, December 25, 2026",
         "verify": "qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf (official Notice of Exam Results: Candidate ID AWS06148533, scaled 811/1000, pass mark 700, PASS, all five domains Meets Competencies) - certificate: qaevelyn.github.io/assets/evidence/aws-ai-practitioner-certificate-2026-12-25.pdf (official AWS Foundational Certification, issued December 25, 2026, expires December 25, 2029, validation code 6b44f1449046408dace0fa19ceb04ae6) - Credly badge: credly.com/badges/9c715cc7-197a-4b38-b75c-3a036016f839/public_url - badge art: qaevelyn.github.io/assets/evidence/aws-certified-ai-practitioner-badge-2026-12-25.png"
+      },
+      {
+        "claim": "AIF-C01 preparation receipts: practice-readiness chart (with the 811/1000 PASS bar) and per-domain practice log CSV - 7 scored practice exams 2026-12-21 to 2026-12-24 (aisha.ai, CloudCertPrep), Practice 8 withdrawn (A-key skew, owner-caught), real exam 811/1000 PASS 2026-12-25.",
+        "verify": "qaevelyn.github.io/assets/evidence/aws-aif-practice-readiness-2026-12-21.png (readiness chart, REAL EXAM bar 811 against the dashed 700 pass line) and qaevelyn.github.io/assets/evidence/aws-aif-practice-log.csv (per-domain practice log) - complements the AIF claim artifacts (score report, certificate, Credly badge 9c715cc7)."
       }
     ],
     "case_study_in_drafting": {
