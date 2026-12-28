@@ -541,7 +541,7 @@ The log is dated. The anchors are recorded. The corrections are documented — m
 
 I was not enrolled in the program that held the assessment. I was enrolled in the program I built.
 
-The next paper in this series is **The Auditor** — the account of what it took to sit in the learner's seat and audit the teacher. It cites this paper. This paper cites nothing but the log, the notes, the map, the certificates, the tutor in Tbilisi, and the work.
+The next paper in this series is [**The Voice Was Never the Verdict™**](https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/) — the account of what it took to sit in the learner's seat and audit the teacher. It cites this paper. This paper cites nothing but the log, the notes, the map, the certificates, the tutor in Tbilisi, and the work.
 
 The log is the source. The work is the proof.
 
