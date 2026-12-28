@@ -30,8 +30,16 @@
   var GROUPS = [
     {
       title: 'AWS',
-      intro: 'CLF-C02 earned November 23, 2026 · 808/1000 (pass 700) · re/Start graduate, Cohort 2026-RTT-41',
+      intro: 'AIF-C01 earned December 25, 2026 · 811/1000 (pass 700) · CLF-C02 earned November 23, 2026 · 808/1000 · re/Start graduate, Cohort 2026-RTT-41',
       items: [
+        { name: 'AWS Certified AI Practitioner (AIF-C01)',
+          issuer: 'AWS Training and Certification',
+          date: '2026-12-25',
+          href: 'https://www.credly.com/badges/9c715cc7-197a-4b38-b75c-3a036016f839/public_url',
+          img: '/assets/evidence/aws-certified-ai-practitioner-badge-2026-12-25.png',
+          pdf: '/assets/evidence/aws-ai-practitioner-certificate-2026-12-25.pdf',
+          kind: 'cert',
+          compact: true },
         { name: 'AWS Certified Cloud Practitioner (CLF-C02)',
           issuer: 'AWS Training and Certification',
           date: '2026-11-23',
