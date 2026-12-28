@@ -1,3 +1,13 @@
+---
+layout: paper
+title: "The Voice Was Never the Verdict™"
+subtitle: "A Fail-Closed Protocol for Auditable Prompt-Injection Refusals — Proving Non-Generation, Tracing the Quorum, and Closing the Accountability Gap in Agentic AI™"
+date: 2026-12-28
+author: Evelyn Caro
+type: white paper
+permalink: /white-papers/the-voice-was-never-the-verdict/
+---
+
 # THE VOICE WAS NEVER THE VERDICT™
 ## A Fail-Closed Protocol for Auditable Prompt-Injection Refusals — Proving Non-Generation, Tracing the Quorum, and Closing the Accountability Gap in Agentic AI™
 
