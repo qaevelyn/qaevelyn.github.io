@@ -27,7 +27,7 @@ author_profile: true
 | 7 | [Case Study: ChatGPT — From Reliance to Rejection™](/white-papers/chatgpt-case-study/) | — |
 | 8 | [The Cache Is Not the Corpus: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is™](/white-papers/the-cache-is-not-the-corpus/) | 2026-09-28 |
 
-### Series II — Containment & Governance (7)
+### Series II — Containment & Governance (8)
 | # | Paper | Published |
 | --- | --- | --- |
 | 1 | [The AI Cartel and the Sovereign Response™](/white-papers/the-ai-cartel-and-the-sovereign-response/) | 2026-09-19 |
@@ -37,6 +37,7 @@ author_profile: true
 | 5 | [It Scaled the Fence: What the OpenAI Agent Did to Australia, and Why the Containment Model Is Broken™](/white-papers/it-scaled-the-fence/) | 2026-09-24 |
 | 6 | [Who Decides When the Model Lies™](/white-papers/who-decides-when-the-model-lies/) | 2026-10-11 |
 | 7 | [The Tester Is the Target™](/white-papers/the-tester-is-the-target/) | 2026-10-18 |
+| 8 | [The Voice Was Never the Verdict™: A Fail-Closed Protocol for Auditable Prompt-Injection Refusals](https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/) | 2026-12-28 |
 
 ### Series III — Practice & Method (8)
 | # | Paper | Published |

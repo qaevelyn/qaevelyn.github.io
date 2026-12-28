@@ -27,6 +27,7 @@ SERIES_MAP = {
     "White_Paper_AI_Platform_Comparison": "Series I — Platform Dependency",
     "who-decides-when-the-model-lies": "Series II — Containment & Governance",
     "the-tester-is-the-target": "Series II — Containment & Governance",
+    "the-voice-was-never-the-verdict": "Series II — Containment & Governance",
     "enhancement-not-replacement": "Series III — Practice & Method",
     "the-class-of-the-prep-sheet": "Series III — Practice & Method",
     "chatgpt-case-study": "Series I — Platform Dependency",
