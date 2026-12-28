@@ -1,0 +1,49 @@
+attempt,domain,correct,total,percent,logged,source,miss_type,status
+Practice 1,Overall,19,20,95,2026-12-21,aisha.ai (Onyx Impact),,
+Practice 1,D1 AI/ML fundamentals,3,4,75,2026-12-21,aisha.ai (Onyx Impact),K,
+Practice 1,D2 Generative AI fundamentals,5,5,100,2026-12-21,aisha.ai (Onyx Impact),,
+Practice 1,D3 Foundation model applications,5,5,100,2026-12-21,aisha.ai (Onyx Impact),,
+Practice 1,D4 Responsible AI,3,3,100,2026-12-21,aisha.ai (Onyx Impact),,
+Practice 1,D5 Security and governance,3,3,100,2026-12-21,aisha.ai (Onyx Impact),,
+Practice 4,Overall,63,65,97,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,,superseded by Practice 5 (independent transfer)
+Practice 4,D1 AI/ML fundamentals,12,13,92,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,R,superseded by Practice 5 (independent transfer)
+Practice 4,D2 Generative AI fundamentals,15,16,94,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,R,superseded by Practice 5 (independent transfer)
+Practice 4,D3 Foundation model applications,18,18,100,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,,superseded by Practice 5 (independent transfer)
+Practice 4,D4 Responsible AI,9,9,100,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,,superseded by Practice 5 (independent transfer)
+Practice 4,D5 Security and governance,9,9,100,2026-12-22,aisha.ai (Onyx Impact) — full 65-question weighted set,,superseded by Practice 5 (independent transfer)
+Practice 2,Overall,19,20,95,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,,
+Practice 2,D1 AI/ML fundamentals,3,3,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,,
+Practice 2,D2 Generative AI fundamentals,4,4,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,,
+Practice 2,D3 Foundation model applications,5,6,83,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,K,
+Practice 2,D4 Responsible AI,3,3,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,,
+Practice 2,D5 Security and governance,4,4,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 2 · video-sourced set,,
+Practice 3,Overall,19,20,95,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,,
+Practice 3,D1 AI/ML fundamentals,5,5,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,,
+Practice 3,D2 Generative AI fundamentals,4,5,80,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,R,
+Practice 3,D3 Foundation model applications,6,6,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,,
+Practice 3,D4 Responsible AI,2,2,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,,
+Practice 3,D5 Security and governance,2,2,100,2026-12-22,aisha.ai (Onyx Impact) — Exam 3 · video-sourced set · Q20 from owner screenshot,,
+Practice 5,Overall,51,65,78,2026-12-22,CloudCertPrep (806/1000),,pass 806/1000 vs 700
+Practice 5,D1 AI/ML fundamentals,11,13,85,2026-12-22,CloudCertPrep,,pass 806/1000 vs 700
+Practice 5,D2 Generative AI fundamentals,14,16,88,2026-12-22,CloudCertPrep,,pass 806/1000 vs 700
+Practice 5,D3 Foundation model applications,12,18,67,2026-12-22,CloudCertPrep,K,pass 806/1000 vs 700
+Practice 5,D4 Responsible AI,7,9,78,2026-12-22,CloudCertPrep,K,pass 806/1000 vs 700
+Practice 5,D5 Security and governance,7,9,78,2026-12-22,CloudCertPrep,K,pass 806/1000 vs 700
+Practice 6,Overall,60,65,92,2026-12-23,aisha.ai (https://aisha.ai) remix,,
+Practice 6,D1 AI/ML fundamentals,11,13,85,2026-12-23,aisha.ai (https://aisha.ai) remix,K/R,
+Practice 6,D2 Generative AI fundamentals,16,16,100,2026-12-23,aisha.ai (https://aisha.ai) remix,,
+Practice 6,D3 Foundation model applications,16,18,89,2026-12-23,aisha.ai (https://aisha.ai) remix,K,
+Practice 6,D4 Responsible AI,9,9,100,2026-12-23,aisha.ai (https://aisha.ai) remix,,
+Practice 6,D5 Security and governance,8,9,89,2026-12-23,aisha.ai (https://aisha.ai) remix,K,
+Practice 7,Overall,50,65,77,2026-12-24,CloudCertPrep (792/1000),,pass 792/1000 vs 700
+Practice 7,D1 AI/ML fundamentals,9,13,69,2026-12-24,CloudCertPrep,K,pass 792/1000 vs 700
+Practice 7,D2 Generative AI fundamentals,10,16,63,2026-12-24,CloudCertPrep,K/R,pass 792/1000 vs 700
+Practice 7,D3 Foundation model applications,13,18,72,2026-12-24,CloudCertPrep,K,pass 792/1000 vs 700
+Practice 7,D4 Responsible AI,9,9,100,2026-12-24,CloudCertPrep,,pass 792/1000 vs 700
+Practice 7,D5 Security and governance,9,9,100,2026-12-24,CloudCertPrep,,pass 792/1000 vs 700
+Practice 8,Overall,57,65,88,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew; owner caught at 12:38 PM; not counted),,withdrawn — key skew; 57/65 A-default; 8 non-A picks = real data (6K/2R)
+Practice 8,D1 AI/ML fundamentals,?,13,?,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew),K,withdrawn — Q2/Q46/Q47 non-A misses
+Practice 8,D2 Generative AI fundamentals,?,16,?,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew),K,withdrawn
+Practice 8,D3 Foundation model applications,?,18,?,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew),K,withdrawn — Q50 non-A miss
+Practice 8,D4 Responsible AI,?,9,?,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew),K,withdrawn — Q8/Q25/Q32 non-A misses
+Practice 8,D5 Security and governance,?,9,?,2026-12-24,DeepSeek adversarial set — INVALID (A-key skew),K,withdrawn — Q18 non-A miss
