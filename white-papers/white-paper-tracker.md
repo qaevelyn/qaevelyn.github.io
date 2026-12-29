@@ -29,7 +29,6 @@ author_profile: true
 | 8 | [The Cache Is Not the Corpus: Nineteen Deaths, Zero Losses, and the Asymmetry That Decides What an Archive Is™](/white-papers/the-cache-is-not-the-corpus/) | 2026-09-28 |
 
 ### Series II — Containment & Governance (8)
-**Trilogy (Series I):** Tourist to Student (leg 1) -> Student to Professional (leg 2, seed filed 2026-12-28) -> [The Voice Was Never the Verdict™](https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/) (leg 3, listed under Series II below; also Series I).
 | # | Paper | Published |
 | --- | --- | --- |
 | 1 | [The AI Cartel and the Sovereign Response™](/white-papers/the-ai-cartel-and-the-sovereign-response/) | 2026-09-19 |
@@ -42,7 +41,6 @@ author_profile: true
 | 8 | [The Voice Was Never the Verdict™](/white-papers/the-voice-was-never-the-verdict/) | 2026-12-28 |
 
 ### Series III — Practice & Method (8)
-**Trilogy (Series I):** Tourist to Student (leg 1) -> Student to Professional (leg 2, seed filed 2026-12-28) -> [The Voice Was Never the Verdict™](https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/) (leg 3, listed under Series II below; also Series I).
 | # | Paper | Published |
 | --- | --- | --- |
 | 1 | [White Paper Methodology™](/white-papers/white-paper-methodology/) | — |

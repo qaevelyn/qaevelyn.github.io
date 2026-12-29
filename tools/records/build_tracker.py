@@ -100,7 +100,7 @@ def main() -> int:
         if not rows:
             continue
         out.append(f"### {series} ({len(rows)})")
-        if series.startswith("Series I"):
+        if series.startswith("Series I "):
             out.append("**Trilogy (Series I):** Tourist to Student (leg 1) -> Student to Professional (leg 2, seed filed 2026-12-28) -> [The Voice Was Never the Verdict™](https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/) (leg 3, listed under Series II below; also Series I).")
         out.append("| # | Paper | Published |")
         out.append("| --- | --- | --- |")
