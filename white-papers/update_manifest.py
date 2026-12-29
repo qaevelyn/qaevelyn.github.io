@@ -23,7 +23,9 @@ EXCLUDE = {
 }
 
 entries = []
-for path in glob.glob(os.path.join(ROOT, "*.md")):
+for path in glob.glob(os.path.join(ROOT, "**", "*.md"), recursive=True):
+    if os.path.basename(path) == "index.md": continue
+    if "_site" in path or "node_modules" in path: continue
     fm = parse_fm(path)
     if os.path.basename(path).replace(".md", "") in EXCLUDE: continue
     if not fm or "permalink" not in fm or "title" not in fm: continue
