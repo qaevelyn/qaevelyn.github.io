@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "No-Cloud AI Archive"
+title: "No-Cloud AI Archive — The Service"
 ---
 
 **What it is.** Your document corpus — contracts, manuals, case files, archives — ingested into a
