@@ -11,7 +11,7 @@ I am a technical writer and quality-verification engineer with a publicly audite
 
 1. [No-Cloud AI Archive](/books/consultancy/08-no-cloud-archive-service.html): your corpus, verified and served without the cloud.
 2. [EvidenceFlow™ RAG Audit](/books/consultancy/07-evidenceflow-audit.html): a fail-closed audit of your AI system, with backend evidence.
-3. [AI-Readiness Workshop](/books/consultancy/09-workshop.html): methodology in preparation, and booking opens later.
+3. [AI-Readiness Workshop](/books/consultancy/09-workshop.html): the working session — a day in the mirror, then yours.
 
 The method behind offer 2: [EvidenceFlow™, the audit method](/books/consultancy/03-evidenceflow.html).
 
