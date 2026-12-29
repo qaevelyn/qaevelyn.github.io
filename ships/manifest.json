@@ -225,6 +225,40 @@
     }
   ],
   "suite": {
+    "ship15": {
+      "id": "ship15",
+      "number": 15,
+      "title": "Ship 15 — The Surveyor™",
+      "status": "",
+      "portfolio": {
+        "spread_anchor": "lookbook.html#ship15"
+      },
+      "lookbook": {
+        "h3_title": "Ship 15 — The Surveyor™",
+        "toc_parent": "Tools",
+        "toc_child": "The Surveyor™ · the fleet security toolkit — every hull inspected before it sails",
+        "narrative": "The fifteenth ship is the inspection. The Surveyor™ is the fleet security toolkit — the tools built with AI after the AWS cloud security curriculum: the PII scanner family (one canonical scanner; seventeen copies reconciled by drift receipt, fifteen identical, two outliers named on the record), the quartermaster verify gate bundled per owner order, and the red-team audit record of the November–December verification work. Every hull is inspected before it sails: nothing personal rides, secrets are caught at the gate, and the inspection receipts sail with the cargo — SHA256SUMS and a manifest in every bundle.",
+        "spread_anchor": "lookbook.html#ship15",
+        "synced": "2026-12-29"
+      }
+    },
+    "ship16": {
+      "id": "ship16",
+      "number": 16,
+      "title": "Ship 16 — STANDING ORDERS™",
+      "status": "",
+      "portfolio": {
+        "spread_anchor": "lookbook.html#ship16"
+      },
+      "lookbook": {
+        "h3_title": "Ship 16 — STANDING ORDERS™",
+        "toc_parent": "Tools",
+        "toc_child": "STANDING ORDERS™ · the working-with-AI field manual",
+        "narrative": "The sixteenth ship is the standing orders — all I learned working with AI, written as a field manual of documents and step-by-step instructions anyone can adjust to their own use case: the corpus manifest practice, the Registry of Marks (the table of ™ before inventions snowball), agents.md, the perfect command (preflight, flight, postflight), idempotent file names, SOPs, and the morality file — the Ida B. Wells standard of journalism.",
+        "spread_anchor": "lookbook.html#ship16",
+        "synced": "2026-12-29"
+      }
+    },
     "ship14": {
       "id": "ship14",
       "number": 14,
