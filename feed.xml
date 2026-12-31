@@ -5,7 +5,14 @@
     <link>https://qaevelyn.github.io</link>
     <description>The corpus of Evelyn: sovereign AI builder, independent journalist. Every claim sourced, every gap flagged, no invented precision.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 24 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Voice Was Never the Verdict™</title>
+      <link>https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/</link>
+      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/the-voice-was-never-the-verdict/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A Fail-Closed Protocol for Auditable Prompt-Injection Refusals — Proving Non-Generation, Tracing the Quorum, and Closing the Accountability Gap in Agentic AI™</description>
+    </item>
     <item>
       <title>The Class of the Prep Sheet™</title>
       <link>https://qaevelyn.github.io/white-papers/the-class-of-the-prep-sheet/</link>
@@ -70,18 +77,18 @@
       <description>A Sovereign Auditor&#x27;s Read of the First AI-Led Hack of a Government System</description>
     </item>
     <item>
-      <title>Sovereign Recursive Improvement™</title>
-      <link>https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/</link>
-      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The Auditor&#x27;s Case for Builder-Owned AI</description>
-    </item>
-    <item>
       <title>Who Tests the Testers?™</title>
       <link>https://qaevelyn.github.io/white-papers/who-tests-the-testers/</link>
       <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/who-tests-the-testers/</guid>
       <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
       <description>Containment Failures in Frontier AI Security — The Auditor&#x27;s Blind Spot</description>
+    </item>
+    <item>
+      <title>Sovereign Recursive Improvement™</title>
+      <link>https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/</link>
+      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/sovereign-recursive-improvement/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+      <description>The Auditor&#x27;s Case for Builder-Owned AI</description>
     </item>
     <item>
       <title>Samaritan Is Here: What Person of Interest Knew in 2011, What It Missed, and What the Builder&#x27;s Lens Sees Now™</title>
@@ -98,16 +105,9 @@
       <description>Who Decides How Fast AI Moves?</description>
     </item>
     <item>
-      <title>Comparative: From Sovereign to Extractive — A Field Report on AI Platforms™</title>
-      <link>https://qaevelyn.github.io/white-papers/comparative/</link>
-      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/comparative/</guid>
-      <pubDate></pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>White Paper Methodology™</title>
-      <link>https://qaevelyn.github.io/white-papers/white-paper-methodology/</link>
-      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/white-paper-methodology/</guid>
+      <title>Case Study: AWS — The Maze™</title>
+      <link>https://qaevelyn.github.io/white-papers/aws-case-study/</link>
+      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/aws-case-study/</guid>
       <pubDate></pubDate>
       <description></description>
     </item>
@@ -119,16 +119,9 @@
       <description></description>
     </item>
     <item>
-      <title>Case Study: ChatGPT — From Reliance to Rejection™</title>
-      <link>https://qaevelyn.github.io/white-papers/chatgpt-case-study/</link>
-      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/chatgpt-case-study/</guid>
-      <pubDate></pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Case Study: Google AI Studio and Gemini NotebookLM — The Failures™</title>
-      <link>https://qaevelyn.github.io/white-papers/google-case-study/</link>
-      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/google-case-study/</guid>
+      <title>White Paper Methodology™</title>
+      <link>https://qaevelyn.github.io/white-papers/white-paper-methodology/</link>
+      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/white-paper-methodology/</guid>
       <pubDate></pubDate>
       <description></description>
     </item>
@@ -136,6 +129,13 @@
       <title>Sovereign AI vs. Silicon Valley: A Different Origin Story™</title>
       <link>https://qaevelyn.github.io/white-papers/sovereign-ai-vs-silicon-valley/</link>
       <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/sovereign-ai-vs-silicon-valley/</guid>
+      <pubDate></pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Case Study: Google AI Studio and Gemini NotebookLM — The Failures™</title>
+      <link>https://qaevelyn.github.io/white-papers/google-case-study/</link>
+      <guid isPermaLink="true">https://qaevelyn.github.io/white-papers/google-case-study/</guid>
       <pubDate></pubDate>
       <description></description>
     </item>
