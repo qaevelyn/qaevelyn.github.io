@@ -85,7 +85,6 @@ These papers are declared by the corpus itself (forward references in published 
 
 | Paper | Status | Location |
 | --- | --- | --- |
-| Tourist to Student: of and with AI | FINISHED — live | Linked from the Ship 11 proofs-of-the-method block (URL pins at Chain P) |
 
 ---
 
