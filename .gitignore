@@ -47,3 +47,5 @@ MIRROR_LOG.md
 *.bundle.*
 *.rtfd/
 a-mirror-of-my-becoming-ship12-caro-command/
+__pycache__/
+*.pyc
