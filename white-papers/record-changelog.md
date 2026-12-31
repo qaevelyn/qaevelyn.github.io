@@ -120,3 +120,8 @@ Date: Oct 26, 2026 | Time: 6:00 am | Task: Guard blocklist ships with the repo |
 | 2026-12-31 | 25835858 | REPLACE-WITH-SHIP16-DOI | Ship 16 — STANDING ORDERS™: A Field Manual for Working with AI |
 
 Marker: ZENODO-DOI-2026-12-31.
+
+| 2026-12-31 | Creative license of record: CC BY-NC-ND 4.0 (supersedes the "CC BY-NC 4.0 for papers" line in AGENTS.md §4); code AGPL-3.0-or-later + commercial; Ship 15 spread license line corrected from "all rights reserved" to AGPL + CC BY-NC-ND + commercial. | Ruling | Owner ruling 2026-12-31; coherence across spreads and repos |
+| 2026-12-31 | Zenodo DOIs published: Ship 15 10.5281/zenodo.25835792 (record 25835792); Ship 16 10.5281/zenodo.25835858 (record 25835858) | Record | DOIs minted 2026-12-31; GitHub Releases tagged surveyor-ruled-cargo-2026-12-31 and standing-orders-field-manual-2026-12-31 |
+| 2026-12-31 | White-paper tracker corrected: count headline removed (series blocks and row numbers carry the truth); footer license to CC BY-NC-ND 4.0 / CC BY 4.0 / AGPL; duplicate Tourist to Student row removed from the live-papers table | Correction | Count outran the tracker's last full-corpus review (2026-10-07); license drift |
+| 2026-12-31 | Series III correction on the record: 3 papers, 1 and 3 done, 2 needed (The Professional paper, pending — not created) | Correction | Owner correction 2026-12-31 |
