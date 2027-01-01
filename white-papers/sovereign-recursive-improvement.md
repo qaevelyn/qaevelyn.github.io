@@ -204,6 +204,6 @@ Chesterman asks the question. Lemon builds the frame. This paper answers with th
 
 ---
 
-© 2026 Evelyn Caro. All rights reserved.  
+© 2026-2027 Evelyn Caro. All rights reserved.  
 A Mirror of My Becoming™ — https://qaevelyn.github.io  
 For licensing inquiries: evelyn.caro.cloud@gmail.com

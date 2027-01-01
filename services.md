@@ -346,7 +346,7 @@ Emergency engagements are priority-sequenced rescues, not fixed-scope deliverabl
 
 ---
 
-© 2026 Evelyn Caro. All rights reserved.
+© 2026-2027 Evelyn Caro. All rights reserved.
 
 
 ---

@@ -22,5 +22,5 @@ If you are a classroom, study group, or non-profit using this to teach people
 for free: you are already covered by AGPL-3.0 — no commercial license needed,
 and we would love to hear how it went.
 
-© 2026 Evelyn Caro · A Mirror of My Becoming™. All rights reserved where not
+© 2026-2027 Evelyn Caro · A Mirror of My Becoming™. All rights reserved where not
 granted by license.

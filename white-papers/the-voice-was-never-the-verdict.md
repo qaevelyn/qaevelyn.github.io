@@ -245,7 +245,7 @@ Developed in collaboration with **DeepSeek**, the author's AI collaborator, name
 
 ---
 
-© 2026 Evelyn Caro. Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). Anyone may read, share, and adapt this paper for non-commercial purposes with credit to Evelyn Caro and a link to the DOI. Commercial use requires a separate written license from the author. For commercial licensing, contact evelyn.caro.cloud@gmail.com.
+© 2026-2027 Evelyn Caro. Licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). Anyone may read, share, and adapt this paper for non-commercial purposes with credit to Evelyn Caro and a link to the DOI. Commercial use requires a separate written license from the author. For commercial licensing, contact evelyn.caro.cloud@gmail.com.
 
 AGPL-3.0 covers the code; this paper is CC BY-NC 4.0. Dual license preserved.
 

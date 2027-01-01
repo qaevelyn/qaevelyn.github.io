@@ -123,6 +123,6 @@ The Silicon Valley origin story is not the only one. It is not the natural one. 
 
 ---
 
-© 2026 Evelyn Caro. All rights reserved. 
+© 2026-2027 Evelyn Caro. All rights reserved. 
 A Mirror of My Becoming™ — https://qaevelyn.github.io 
 For licensing inquiries: evelyn.caro.cloud@gmail.com

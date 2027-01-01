@@ -173,5 +173,5 @@ If this work resonates with you, or if you want to discuss evidence-verified RAG
 
 ---
 
-**Copyright © 2026 Evelyn Caro. All rights reserved.**  
+**Copyright © 2026-2027 Evelyn Caro. All rights reserved.**  
 *This document is shared for portfolio and informational purposes. The methodology, implementation, and verification layer described herein are the intellectual property of Evelyn Caro. Reproduction, distribution, or use of this methodology without express written permission is prohibited.*

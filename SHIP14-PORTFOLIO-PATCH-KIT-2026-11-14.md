@@ -201,7 +201,7 @@ Block A — the Ship 14 spread. Insert into `lookbook.html` immediately BEFORE t
           <h3>The gate, as it stands</h3>
           <p style="line-height:1.6;">The canon banner of the fourteenth ship: the crate at the gangway with the refusal seal struck across it, and the lens that looks at every crate before it rides. The banner is the ship's public face — the gate itself runs from the repo, deterministic and loud.</p>
           <p style="margin-top:1rem;"><img loading="lazy" src="ship14-quartermaster-public.svg" alt="Ship 14 — Quartermaster™ canon banner: A Mirror of My Becoming™ Tools: Quartermaster™ — the crate with the refusal seal and the inspection lens, the cargo gate — nothing personal rides" data-zoom style="max-width:100%; height:auto; border:1px solid #8b6f3d; display:block; margin:0 auto;"></p>
-          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Canon banner of <a href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster" target="_blank" rel="noopener">a-mirror-of-my-becoming-ship14-quartermaster</a> · © 2026 Evelyn Caro — AGPL-3.0 + commercial</em></p>
+          <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Canon banner of <a href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster" target="_blank" rel="noopener">a-mirror-of-my-becoming-ship14-quartermaster</a> · © 2026-2027 Evelyn Caro — AGPL-3.0 + commercial</em></p>
           <p style="font-size:0.85rem; margin-top:0.5rem;"><em>Paper: in progress, forthcoming — this spread carries the hyperlink when it publishes.</em></p>
         </div>
       </div>

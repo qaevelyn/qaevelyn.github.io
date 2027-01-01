@@ -2,12 +2,12 @@
 
 Patient-preparedness companion for imaging departments — a sealed commercial asset.
 
-Copyright © 2026 Evelyn Caro. All rights reserved. Commercial license only — see LICENSE.
+Copyright © 2026-2027 Evelyn Caro. All rights reserved. Commercial license only — see LICENSE.
 
 > Naming note, 2026-10-22: this asset shipped and was pitched as **Protocol Companion™**.
 > A name-only trademark search (with ™ and without ™) found a live, ™-asserting
 > "Protocol Companion™ — an AI-powered patient advocate" (voiceprotocol.ai, Precision
-> Protocol Solutions LLC, Largo FL, © 2026) — same mark, same industry — and the mark was
+> Protocol Solutions LLC, Largo FL, © 2026-2027) — same mark, same industry — and the mark was
 > retired on evidence the same day. **Radiology Companion™** is the real-time name; first
 > public use asserted 2026-10-22. Verbatim records below keep the name in force at their
 > date, on purpose. Full search record: portfolio → First Use & Name Search.
