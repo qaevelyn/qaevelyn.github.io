@@ -78,4 +78,4 @@ Corpus DOI: [10.5281/zenodo.23310741](https://doi.org/10.5281/zenodo.23310741)
 **Commercial Licensing & Consultancy:** [evelyn.caro.cloud@gmail.com](mailto:evelyn.caro.cloud@gmail.com)  
 **Services:** Sovereign AI readiness, compliance audits, emergency rescues — see [qaevelyn.github.io/services](https://qaevelyn.github.io/services/)
 
-License: creative prose CC BY-NC-ND 4.0 · data & practice CC BY 4.0 · code AGPL-3.0-or-later with the commercial track in LICENSE-COMMERCIAL.md. © 2027 Evelyn Caro.
+License: creative prose CC BY-NC-ND 4.0 · data & practice CC BY 4.0 · code AGPL-3.0-or-later with the commercial track in LICENSE-COMMERCIAL.md. © 2026-2027 Evelyn Caro.
