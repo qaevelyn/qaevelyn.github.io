@@ -1,80 +1,77 @@
 ---
 layout: default
 title: "The AI-Readiness Workshop"
-status: "Working session — dates scheduled by conversation, pricing by quote"
-for: "Individuals and teams who want AI living in their own day, with the verification discipline included"
-you_receive: "A day in the mirror — my AI use from waking to sleep — then your own one-page AI map, your first receipt loop, and a seven-day starter plan"
-scope: "Half-day working session, on-site or remote; terms on page 5; pricing by quote"
-receipts: "neuroplasticize,ship5-evidenceflow"
+status: "Working session — dates by conversation; pricing by quote."
+for: "Teams and individuals who want AI living in their own day, with the verification discipline included"
+you_receive: "My proofs, your one-page AI map, your first receipt loop, a seven-day starter plan"
+scope: "Half-day or full-day, on-site or remote; terms on page 5; pricing by quote"
+receipts: "neuroplasticize,ship5-evidenceflow,aws-ccp,aif"
 ---
 
-Three hours, two halves. The first half is my day, shown whole: how I actually use AI from
-the moment I wake until the moment I sleep — not the brochure version, the receipted version.
-The second half is yours: the same levers mapped onto your own life, in the room, on paper,
-before you leave.
+**I show my proofs. You walk me through your day. You leave with your takeaway.**
 
-## Part 1 — A day in the mirror (my day, waking to sleep)
+**The proof, in two numbers:** 808/1000 on the AWS Cloud Practitioner exam (2026-11-23), then **811/1000 on the AWS Certified AI Practitioner exam (2026-12-25)** — same method, **shorter time, higher score**. The method gets better with practice.
 
-**Before dawn — the capture window.** Ideas arrive unscheduled; the record shows songs written
-at 3 AM from a dream and orders handed to my agents at 5:36 AM. The first lever is capture:
-nothing gets trusted to memory. A voice note, a file, a line in the map — the point is that
-the idea lands somewhere durable before the day floods it.
+![AWS Cloud Practitioner readiness, dated practice through 2026-11-17, exam passed 2026-11-23 at 808/1000](https://qaevelyn.github.io/assets/evidence/aws-ccp-readiness-2026-11-17.png)
 
-**Morning — the board read.** Before anything else, the record is read fresh: what moved
-overnight, what needs a decision, what needs nothing. The fleet of agents and schedulers runs
-while I sleep — pulls every two hours, ingest jobs that respect a curfew, automated sweeps
-that leave a receipt when they pass. Morning is not "checking everything"; it is reading one
-board that already read everything.
+*Cloud Practitioner: the readiness path in dated practice, exam passed 2026-11-23 at 808/1000. [Score report](https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf).*
 
-**Midday — the build.** Ships get built here: 14 shipped systems to date, from a local RAG
-pipeline on an 8-gigabyte laptop to an agentic IBM Granite fleet to a deterministic commit
-gate. The working rule is in the narration: verify, document, don't trust. Every claim in
-every README carries a receipt, and my own tools red-team my own work before anything ships.
+![AWS Certified AI Practitioner readiness, dated practice through 2026-12-21, exam passed 2026-12-25 at 811/1000](https://qaevelyn.github.io/assets/evidence/aws-aif-practice-readiness-2026-12-21.png)
 
-**The study hour — encode by day.** The method is published and DOI-backed:
-[Neuroplasticize™: The Two-Week Estimate](https://doi.org/10.5281/zenodo.25076637) — spaced
-review, plain language, one page re-encoded in your own words. It took me to
-[808/1000 on the AWS Cloud Practitioner exam](https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf)
-and then 811/1000 on AWS Certified AI Practitioner six weeks later. The method is teachable
-in an hour; the discipline is the part we practice together.
+*AI Practitioner: the readiness path, exam passed 2026-12-25 at 811/1000 in less time. [Score report](https://qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf).*
 
-**Evening — the creative ledger.** Songs, editorials, white papers: 25+ dated papers and a
-three-disc album in progress, each work stamped, each deposit carrying its own DOI. Creation
-and record-keeping are the same habit — the editorial travels with the song, the correction
-travels with the paper.
+## Part 1 — My proofs (a day in the mirror, waking to sleep)
 
-**Night — consolidation.** Sleep is studying too™. The overnight jobs run; the record keeps
-itself; nothing depends on me being awake. That is the quiet test of a working system: does
-your day still function when you are asleep?
+**Before dawn — the capture window.** Ideas arrive unscheduled; the record shows songs written at 3 AM from a dream and orders handed to my agents at 5:36 AM. The first lever is capture: nothing gets trusted to memory.
 
-## Part 2 — Your day (the same levers, in your hands)
+**Morning — the board read.** Before anything else, the record is read fresh: what moved overnight, what needs a decision, what needs nothing. The fleet of agents and schedulers runs while I sleep — pulls every two hours, ingest jobs that respect a curfew, automated sweeps that leave a receipt when they pass.
 
-Each participant maps their own waking-to-sleep arc onto six levers:
+**Midday — the build.** Ships get built here: 14 shipped systems, from a local RAG pipeline on an 8-gigabyte laptop to an agentic IBM Granite fleet to a deterministic commit gate. Verify, document, don't trust. Every claim carries a receipt; my own tools red-team my own work before anything ships.
 
-1. **Capture** — where unscheduled ideas land in your day, and what it takes to make that
-   landing automatic.
+**The study hour — encode by day.** The method is published and DOI-backed: [Neuroplasticize™: The Two-Week Estimate](https://doi.org/10.5281/zenodo.25076637) — spaced review, plain language, one page re-encoded in your own words. The loop is teachable in an hour; the discipline is what the room practices. The trend is the proof: shorter, faster, higher.
+
+**Evening — the creative ledger.** Songs, editorials, white papers: 25+ dated papers and a three-disc album in progress, each work stamped, each deposit carrying its own DOI.
+
+**Night — consolidation.** Sleep is studying too™. The overnight jobs run; the record keeps itself; nothing depends on me being awake.
+
+## Part 2 — Your day (you walk me through it)
+
+Each participant maps their own waking-to-sleep arc onto six levers, in the room, on paper:
+
+1. **Capture** — where unscheduled ideas land in your day, and what makes that automatic.
 2. **The board** — one place that reads everything for you, so morning is a read, not a hunt.
-3. **The build** — the one repetitive task AI takes off your plate this week, chosen in the
-   room, scoped to fail safely.
-4. **The study hour** — the Neuroplasticize™ loop applied to whatever you are learning, with
-   a real example worked on paper.
-5. **The creative ledger** — the thing you make that deserves a record: dated, stamped,
-   findable.
+3. **The build** — the one repetitive task AI takes off your plate this week, scoped to fail safely.
+4. **The study hour** — the Neuroplasticize™ loop applied to what you are learning, worked on paper.
+5. **The creative ledger** — the thing you make that deserves a record: dated, stamped, findable.
 6. **The overnight test** — what your system does without you, and how you will know it ran.
 
-You leave with a one-page map of your own day, your first receipt loop (one claim, one
-source, one link), a seven-day starter plan, and the guardrail list: what I never hand over,
-and why verification is the part that makes the rest safe.
+## Part 3 — Your takeaway
+
+You leave with a one-page map of your own day, your first receipt loop (one claim, one source, one link), a seven-day starter plan, and the guardrail list: what never gets handed over, and why verification makes the rest safe.
+
+## The environment — a sovereign laptop that forgets
+
+The workshop runs on an ephemeral local AI environment: a laptop booted from a USB stick into a live, amnesic operating system. Participants write, think, and work with a local AI on the machine itself; nothing touches a cloud account. When the session ends, the machine wipes. **No personal data is kept.** Persistent storage stays off for the session; the records that leave the room are the results only — PII stripped. The session model is the one cloud labs use — a session sandbox that resets — but the machine is the participant's for the day.
+
+## The two formats
+
+| Format | Length | What happens |
+|---|---|---|
+| **Half-day** | 3–4 hours | My proofs, the six levers, your one-page map, your first receipt loop, the seven-day plan |
+| **Full-day** | 6–7 hours | All of the half-day, plus the sovereign-laptop build with each participant and the overnight test run live |
+
+**Pricing: by quote.** The engagement starts with a scope conversation.
 
 ## The guardrails
 
-The workshop teaches the discipline along with the leverage. Verify, document, don't trust.
-Fail closed: when the evidence is missing, the answer is "not established," not a guess.
-Nothing personal rides in automated channels. No claim without a receipt — including mine,
-which is why this page links its sources instead of asserting them.
+Verify, document, don't trust. Fail closed: when the evidence is missing, the answer is "not established," not a guess. Nothing personal rides in automated channels. No claim without a receipt — including mine, which is why this page links its sources.
 
 ## Status and booking
 
-The format is on the page; dates are set by conversation. If this session fits your team or
-your own next step, the engagement starts with a scope conversation — bring the problem,
-leave with the map.
+Working session. Dates are set by conversation — bring the problem, leave with the map.
+
+---
+
+## Source of record
+
+Concept recorded as a service line in the Per Scholas handover YAML (`131-per-scholas-handover-yaml-11.json`, deepseek-export-2026-09-29): "AI readiness demonstrations for employees — Yes, new service line"; "concepted, not built — Mark Phase 0" (Phase 0 closed 2027-01-01); "ephemeral local AI environment — Vocareum-style sandbox, wiped after each session, no personal data kept." Held until Neuroplasticize™ published (DOI 10.5281/zenodo.25076637, 2026-12-10); workshop installed 2026-12-28. Marker: SOURCE-OF-RECORD-2027-01-01.

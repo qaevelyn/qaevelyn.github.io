@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI-Readiness Workshop — Book 2 — The Consultancy</title>
+<title>The AI-Readiness Workshop — Book 2 — The Consultancy</title>
 <style>
 :root { --ink: #2c1810; --accent: #8b6f3d; --accent2: #d4b670; --bg: #f5e6d3; --rule: #e0cdb0; }
 * { box-sizing: border-box; }
@@ -14,10 +14,6 @@ h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; color: var(--accen
 h2 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); margin-top: 2.2em; }
 h3 { font-size: 1.15rem; }
 a { color: var(--accent); }
-main a { color:var(--accent); text-decoration:underline; text-underline-offset:2px;
-  text-decoration-thickness:1px; text-decoration-color:rgba(139,111,61,0.5); }
-main a:hover { color:#5f4a28; }
-body.b2night main a { color:#d4b670; text-decoration-color:rgba(212,182,112,0.5); }
 blockquote { border-left: 3px solid var(--accent); margin: 1.5em 0; padding: 0.2em 1.2em; color: #57534e; }
 code { background: #f5f5f4; padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
 header.chapter img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px;
@@ -45,55 +41,110 @@ nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top
 .bookmark { font-family: system-ui, sans-serif; font-size: 0.85rem; color: #57534e;
   border: 1px solid var(--rule); border-radius: 8px; padding: 0.4rem 0.8rem;
   display: inline-block; margin-bottom: 2rem; }
-@media print { nav.pager, .bookmark { display: none; } }
-.booknav { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1.4rem;
-  font-family: system-ui, sans-serif; font-size:0.9rem; }
-.booknav a { display:inline-block; border:1px solid var(--accent); border-radius:999px;
-  padding:0.35rem 0.9rem; text-decoration:none; color:var(--ink); background:#fffdf8; }
-.booknav a:hover { background:var(--accent2); }
-.notice { font-size:0.85rem; color:#78716c; font-style:italic; margin-top:0.4rem; }
-h2 { border-bottom:1px solid var(--rule); padding-bottom:0.3rem; }
-table.plain { width:100%; border-collapse:collapse; margin:1rem 0; }
-table.plain td { border-top:1px solid var(--rule); padding:0.55rem 0.4rem; vertical-align:top; }
+@media print { nav.pager, .bookmark, #b2bar, #b2zoom, #b2theme { display: none; } }
+
+/* C11: links stay visible - persistent underline, book-1 link color on hover */
+main a { text-decoration: underline; text-underline-offset: 2px; }
+main a:hover { color: #5f4a28; }
+/* C11: leather-and-gold pager links, ported from Book 1's pill nav */
+nav.pager a { display: inline-block; border: 1px solid #4a3315; border-radius: 3px;
+  padding: 0.45rem 1.1rem; color: #f5e6d3; text-decoration: none; text-shadow: 0 -1px 1px rgba(0,0,0,0.5);
+  background: linear-gradient(180deg, #b8924a 0%, #8a6b2e 45%, #5a4320 100%);
+  box-shadow: inset 0 1px 0 rgba(245,230,211,0.45), inset 0 -2px 4px rgba(0,0,0,0.6), 0 4px 12px rgba(0,0,0,0.35);
+  font-family: Georgia, serif; letter-spacing: 0.04em; transition: box-shadow 0.2s, filter 0.2s; }
+nav.pager a:hover { box-shadow: inset 0 1px 0 rgba(245,230,211,0.5), inset 0 -2px 4px rgba(0,0,0,0.5),
+  0 6px 16px rgba(0,0,0,0.5), 0 0 20px rgba(212,182,112,0.3); }
+/* C11: night palette - Book 1's dark study */
+body.b2night { background: #1c1610; color: #e8ddc8; }
+body.b2night main a { color: #d4b670; }
+body.b2night main a:hover { color: #f5e6d3; }
+body.b2night h1 { color: #d4b670; }
+body.b2night blockquote { color: #c9bfa9; }
+body.b2night code { background: #241c12; color: #e8ddc8; }
+body.b2night header.chapter img { border-color: #4a3a24; }
+body.b2night .buy { background: #241c12; border-color: #d4b670; }
+body.b2night .status { background: #8a6b2e; }
+body.b2night table.offer td { border-top-color: #4a3a24; }
+body.b2night p.cta, body.b2night .pageno, body.b2night .bookmark { color: #b9b3a6; }
+body.b2night .bookmark { border-color: #4a3a24; }
+/* C11: reader toolbar + magnifier (the Book 1 accessibility kit) */
+#b2bar { position: fixed; bottom: 0.6rem; left: 50%; transform: translateX(-50%); z-index: 9990;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; max-width: 96vw;
+  font-family: Georgia, 'Times New Roman', serif; }
+#b2bar button { border: 1px solid #8b6f3d; background: #fffdf8; color: #2c1810; cursor: pointer;
+  border-radius: 999px; padding: 0.42rem 0.95rem; font: inherit; font-size: 0.88rem; }
+#b2bar button:hover { background: #f5e6d3; }
+body.b2night #b2bar button { background: #241c12; color: #e8ddc8; border-color: #d4b670; }
+body.b2focus :is(p,li,h2,h3):not(:hover) { opacity: 0.25; transition: opacity .25s; }
+#b2zoom { position: fixed; inset: 0; z-index: 9999; background: rgba(20,16,12,0.92); display: none;
+  overflow: auto; padding: 4vh 4vw; cursor: zoom-out; }
+#b2zoom.on { display: block; }
+#b2zoom > div { transform: scale(2.4); transform-origin: top center; width: max-content; margin: 0 auto; }
+#b2zoom svg, #b2zoom img { max-width: none !important; }
+#b2theme { position: fixed; top: 1.4rem; right: 1.4rem; width: 50px; height: 50px; border-radius: 50%;
+  background: #f5e6d3; border: 1px solid #8b6f3d; font-size: 1.4rem; cursor: pointer; z-index: 9991; }
+body.b2night #b2theme { background: #241c12; }
+@media (max-width: 640px) { #b2theme { top: 0.7rem; right: 0.7rem; width: 44px; height: 44px; } }
 </style>
 </head>
 <body>
+<button id="b2theme" title="Day / night" aria-label="Toggle day and night">🌙</button>
 <main>
 <p class="bookmark"><a href="./">Book 2 — The Consultancy</a> · <em>Book 1 is what I built, Book 2 is what I sell.</em></p>
-<nav class="booknav"><a href="https://qaevelyn.github.io/">⌂ Home</a><a href="index.html">☰ Contents</a><a href="/lookbook.html">Book 1 — The Lookbook</a></nav>
-<header class="chapter"><img src="/assets/books/consultancy/09-workshop.svg" alt="Chapter header: AI-Readiness Workshop"></header>
-<h1>AI-Readiness Workshop</h1>
-
-<p>Status: methodology paper in preparation. <strong>Not booking yet.</strong></p>
-<p>The workshop's evidence base is the Neuroplasticize™ paper — a DOI-published case record of a</p>
-<p>self-administered study method, the institutional compliance layer that ran in parallel, and the</p>
-<p><a href="/aws-certified-cloud-practitioner.png">808/1000 receipt</a> that separates them:</p>
-<p><a href="https://doi.org/10.5281/zenodo.25076637">Neuroplasticize™: The Two-Week Estimate</a>.</p>
-<p>When the paper's companion materials are ready, booking opens here.</p>
+<header class="chapter"></header>
+<h1>The AI-Readiness Workshop</h1>
+<section class="buy">
+<p class="status">Working session — dates by conversation; pricing by quote.</p>
+<table class="offer"><tr><th>Who it is for</th><td>Teams and individuals who want AI living in their own day, with the verification discipline included</td></tr>
+<tr><th>You receive</th><td>My proofs, your one-page AI map, your first receipt loop, a seven-day starter plan</td></tr>
+<tr><th>Fixed scope</th><td>Half-day or full-day, on-site or remote; terms on page 5; pricing by quote</td></tr></table>
+<ul class="receipts"><li><a href="https://doi.org/10.5281/zenodo.25076637">Neuroplasticize™ - the method, with the 808/1000 proctored pass as receipt</a></li>
+<li><a href="https://doi.org/10.5281/zenodo.23246104">Ship 5 - IBM Granite Agentic RAG with EvidenceFlow™ - fail-closed on genealogy</a></li>
+<li>aws-ccp [receipt pending]</li>
+<li>aif [receipt pending]</li></ul>
+</section>
+<p><strong>I show my proofs. You walk me through your day. You leave with your takeaway.</strong></p>
+<p><strong>The proof, in two numbers:</strong> 808/1000 on the AWS Cloud Practitioner exam (2026-11-23), then <strong>811/1000 on the AWS Certified AI Practitioner exam (2026-12-25)</strong> — same method, <strong>shorter time, higher score</strong>. The method gets better with practice.</p>
+<p>!<a href="https://qaevelyn.github.io/assets/evidence/aws-ccp-readiness-2026-11-17.png">AWS Cloud Practitioner readiness, dated practice through 2026-11-17, exam passed 2026-11-23 at 808/1000</a></p>
+<p><em>Cloud Practitioner: the readiness path in dated practice, exam passed 2026-11-23 at 808/1000. <a href="https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf">Score report</a>.</em></p>
+<p>!<a href="https://qaevelyn.github.io/assets/evidence/aws-aif-practice-readiness-2026-12-21.png">AWS Certified AI Practitioner readiness, dated practice through 2026-12-21, exam passed 2026-12-25 at 811/1000</a></p>
+<p><em>AI Practitioner: the readiness path, exam passed 2026-12-25 at 811/1000 in less time. <a href="https://qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf">Score report</a>.</em></p>
+<h2>Part 1 — My proofs (a day in the mirror, waking to sleep)</h2>
+<p><strong>Before dawn — the capture window.</strong> Ideas arrive unscheduled; the record shows songs written at 3 AM from a dream and orders handed to my agents at 5:36 AM. The first lever is capture: nothing gets trusted to memory.</p>
+<p><strong>Morning — the board read.</strong> Before anything else, the record is read fresh: what moved overnight, what needs a decision, what needs nothing. The fleet of agents and schedulers runs while I sleep — pulls every two hours, ingest jobs that respect a curfew, automated sweeps that leave a receipt when they pass.</p>
+<p><strong>Midday — the build.</strong> Ships get built here: 14 shipped systems, from a local RAG pipeline on an 8-gigabyte laptop to an agentic IBM Granite fleet to a deterministic commit gate. Verify, document, don't trust. Every claim carries a receipt; my own tools red-team my own work before anything ships.</p>
+<p><strong>The study hour — encode by day.</strong> The method is published and DOI-backed: <a href="https://doi.org/10.5281/zenodo.25076637">Neuroplasticize™: The Two-Week Estimate</a> — spaced review, plain language, one page re-encoded in your own words. The loop is teachable in an hour; the discipline is what the room practices. The trend is the proof: shorter, faster, higher.</p>
+<p><strong>Evening — the creative ledger.</strong> Songs, editorials, white papers: 25+ dated papers and a three-disc album in progress, each work stamped, each deposit carrying its own DOI.</p>
+<p><strong>Night — consolidation.</strong> Sleep is studying too™. The overnight jobs run; the record keeps itself; nothing depends on me being awake.</p>
+<h2>Part 2 — Your day (you walk me through it)</h2>
+<p>Each participant maps their own waking-to-sleep arc onto six levers, in the room, on paper:</p>
+<ol>
+<li><strong>Capture</strong> — where unscheduled ideas land in your day, and what makes that automatic.</li>
+<li><strong>The board</strong> — one place that reads everything for you, so morning is a read, not a hunt.</li>
+<li><strong>The build</strong> — the one repetitive task AI takes off your plate this week, scoped to fail safely.</li>
+<li><strong>The study hour</strong> — the Neuroplasticize™ loop applied to what you are learning, worked on paper.</li>
+<li><strong>The creative ledger</strong> — the thing you make that deserves a record: dated, stamped, findable.</li>
+<li><strong>The overnight test</strong> — what your system does without you, and how you will know it ran.</li>
+</ol>
+<h2>Part 3 — Your takeaway</h2>
+<p>You leave with a one-page map of your own day, your first receipt loop (one claim, one source, one link), a seven-day starter plan, and the guardrail list: what never gets handed over, and why verification makes the rest safe.</p>
+<h2>The environment — a sovereign laptop that forgets</h2>
+<p>The workshop runs on an ephemeral local AI environment: a laptop booted from a USB stick into a live, amnesic operating system. Participants write, think, and work with a local AI on the machine itself; nothing touches a cloud account. When the session ends, the machine wipes. <strong>No personal data is kept.</strong> Persistent storage stays off for the session; the records that leave the room are the results only — PII stripped. The session model is the one cloud labs use — a session sandbox that resets — but the machine is the participant's for the day.</p>
+<h2>The two formats</h2>
+<p>| Format | Length | What happens | |---|---|---| | <strong>Half-day</strong> | 3–4 hours | My proofs, the six levers, your one-page map, your first receipt loop, the seven-day plan | | <strong>Full-day</strong> | 6–7 hours | All of the half-day, plus the sovereign-laptop build with each participant and the overnight test run live |</p>
+<p><strong>Pricing: by quote.</strong> The engagement starts with a scope conversation.</p>
+<h2>The guardrails</h2>
+<p>Verify, document, don't trust. Fail closed: when the evidence is missing, the answer is "not established," not a guess. Nothing personal rides in automated channels. No claim without a receipt — including mine, which is why this page links its sources.</p>
+<h2>Status and booking</h2>
+<p>Working session. Dates are set by conversation — bring the problem, leave with the map.</p>
+<p>---</p>
+<h2>Source of record</h2>
+<p>Concept recorded as a service line in the Per Scholas handover YAML (<code>131-per-scholas-handover-yaml-11.json</code>, deepseek-export-2026-09-29): "AI readiness demonstrations for employees — Yes, new service line"; "concepted, not built — Mark Phase 0" (Phase 0 closed 2027-01-01); "ephemeral local AI environment — Vocareum-style sandbox, wiped after each session, no personal data kept." Held until Neuroplasticize™ published (DOI 10.5281/zenodo.25076637, 2026-12-10); workshop installed 2026-12-28. Marker: SOURCE-OF-RECORD-2027-01-01.</p>
 <p class="cta">The engagement starts with a scope conversation. <a href="04-engage.html">Engage →</a></p>
-<nav class="pager"><span><a href="08-no-cloud-archive-service.html">← No-Cloud AI Archive — The Service</a></span><span style="margin-left:auto"><a href="https://qaevelyn.github.io/">Back to the portfolio ⌂</a></span></nav>
-<p class="pageno">Page 9 of 9 · built 2026-12-29</p>
-<p class="notice">Book 2 is under construction — pages are being revised as the consultancy storefront settles; scope and terms are current, pricing is by quote.</p>
+<nav class="pager"><span><a href="08-no-cloud-archive-service.html">← No-Cloud AI Archive — The Service</a></span><span style="margin-left:auto"><span></span></span></nav>
+<p class="pageno">Page 9 of 9 · built 2027-01-01</p>
 </main>
-
-<style id="b2reader-style">
-#b2bar { position:fixed; bottom:0.6rem; left:50%; transform:translateX(-50%); z-index:9990;
-  display:flex; flex-wrap:wrap; justify-content:center; gap:0.4rem; max-width:96vw;
-  font-family:Georgia,'Times New Roman',serif; }
-#b2bar button { border:1px solid #8b6f3d; background:#fffdf8; color:#2c1810; cursor:pointer;
-  border-radius:999px; padding:0.42rem 0.95rem; font:inherit; font-size:0.88rem; }
-#b2bar button:hover { background:#f5e6d3; }
-body.b2night #b2bar button { background:#241c12; color:#e8ddc8; border-color:#d4b670; }
-body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s; }
-#b2zoom { position:fixed; inset:0; z-index:9999; background:rgba(20,16,12,0.92); display:none;
-  overflow:auto; padding:4vh 4vw; cursor:zoom-out; }
-#b2zoom.on { display:block; }
-#b2zoom > div { transform:scale(2.4); transform-origin:top center; width:max-content; margin:0 auto; }
-#b2zoom svg, #b2zoom img { max-width:none !important; }
-</style>
-
 <div id="b2bar" role="toolbar" aria-label="Reader tools">
-<button id="b2night" title="Day / night">Night mode</button>
 <button id="b2small" title="Smaller text">A−</button>
 <button id="b2big" title="Bigger text">A+</button>
 <button id="b2read" title="Read the page aloud">Read aloud</button>
@@ -102,7 +153,6 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
 <button id="b2end" title="Go to end">End</button>
 </div>
 <div id="b2zoom" title="Click to close"></div>
-
 <script id="b2reader-js">
 (function () {
   var d = document, root = d.documentElement;
@@ -114,13 +164,11 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
   var speaking = false;
   function stopRead() { try { speechSynthesis.cancel(); } catch (e) {} speaking = false;
     var b = d.getElementById('b2read'); if (b) b.textContent = 'Read aloud'; }
-  var nb = d.getElementById('b2night');
-  if (nb) nb.onclick = function () { d.body.classList.toggle('b2night'); };
   d.getElementById('b2small').onclick = function () { bump(-10); };
   d.getElementById('b2big').onclick = function () { bump(10); };
   d.getElementById('b2read').onclick = function () {
     if (speaking) { stopRead(); return; }
-    var m = d.querySelector('main') || d.querySelector('.book') || d.body;
+    var m = d.querySelector('main') || d.body;
     var t = (m.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 6000);
     try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t));
       speaking = true; d.getElementById('b2read').textContent = 'Stop reading'; } catch (e) {}
@@ -129,17 +177,25 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
   d.getElementById('b2top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
   d.getElementById('b2end').onclick = function () {
     window.scrollTo({ top: d.body.scrollHeight, behavior: 'smooth' }); };
+  var th = d.getElementById('b2theme');
+  if (th) th.onclick = function () { d.body.classList.toggle('b2night');
+    this.textContent = d.body.classList.contains('b2night') ? '\u2600\uFE0F' : '\uD83C\uDF19'; };
   var z = d.getElementById('b2zoom');
   function magnify(el) {
     z.innerHTML = ''; var c = el.cloneNode(true);
     if (c.tagName && c.tagName.toLowerCase() === 'img') { c.style.maxWidth = 'none'; c.style.width = 'auto'; }
     var w = d.createElement('div'); w.appendChild(c); z.appendChild(w); z.classList.add('on'); }
   z.onclick = function () { z.classList.remove('on'); z.innerHTML = ''; };
-  var zone = d.querySelector('main') || d.querySelector('.book') || d.body;
+  var zone = d.querySelector('main') || d.body;
   zone.querySelectorAll('svg,img').forEach(function (el) {
     if (el.closest('#b2bar')) return;
     el.style.cursor = 'zoom-in';
     el.addEventListener('click', function (ev) { ev.stopPropagation(); magnify(el); });
+  });
+  var pager = d.querySelectorAll('nav.pager a');
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' && pager[0]) pager[0].click();
+    if (e.key === 'ArrowRight' && pager[1]) pager[1].click();
   });
   window.addEventListener('beforeunload', stopRead);
 })();
