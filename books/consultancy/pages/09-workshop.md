@@ -1,26 +1,31 @@
 ---
 layout: default
-title: "The AI-Readiness Workshop"
+title: "How I Use AI — the Workshop"
 status: "Working session — dates by conversation; pricing by quote."
-for: "Teams and individuals who want AI living in their own day, with the verification discipline included"
-you_receive: "My proofs, your one-page AI map, your first receipt loop, a seven-day starter plan"
+for: "Teams and individuals who want to see how AI runs through a real working day, then build their own"
+you_receive: "My proofs, your own artifact for navigating and using AI in your daily life, your first receipt loop, a seven-day starter plan"
 scope: "Half-day or full-day, on-site or remote; terms on page 5; pricing by quote"
-receipts: "neuroplasticize,ship5-evidenceflow,aws-ccp,aif"
 ---
 
-**I show my proofs. You walk me through your day. You leave with your takeaway.**
+**I show you how I use AI through my day. You walk me through yours. You leave with how AI fits into your day.**
 
-**The proof, in two numbers:** 808/1000 on the AWS Cloud Practitioner exam (2026-11-23), then **811/1000 on the AWS Certified AI Practitioner exam (2026-12-25)** — same method, **shorter time, higher score**. The method gets better with practice.
+**Two exams, one method.** **808/1000** — AWS Cloud Practitioner, passed 2026-11-23. **811/1000** — AWS Certified AI Practitioner, passed 2026-12-25, in less time. Same study loop, second run shorter and higher.
 
-![AWS Cloud Practitioner readiness, dated practice through 2026-11-17, exam passed 2026-11-23 at 808/1000](https://qaevelyn.github.io/assets/evidence/aws-ccp-readiness-2026-11-17.png)
+### 808 — Cloud Practitioner (2026-11-23)
 
-*Cloud Practitioner: the readiness path in dated practice, exam passed 2026-11-23 at 808/1000. [Score report](https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf).*
+![Cloud Practitioner readiness: the dated practice record through 2026-11-17; exam passed 2026-11-23 at 808/1000](https://qaevelyn.github.io/assets/evidence/aws-ccp-readiness-2026-11-17.png)
 
-![AWS Certified AI Practitioner readiness, dated practice through 2026-12-21, exam passed 2026-12-25 at 811/1000](https://qaevelyn.github.io/assets/evidence/aws-aif-practice-readiness-2026-12-21.png)
+**808/1000.** Dated practice through 2026-11-17; [score report](https://qaevelyn.github.io/assets/evidence/aws-cloud-practitioner-score-report-2026-11-23.pdf).
 
-*AI Practitioner: the readiness path, exam passed 2026-12-25 at 811/1000 in less time. [Score report](https://qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf).*
+### 811 — Certified AI Practitioner (2026-12-25)
 
-## Part 1 — My proofs (a day in the mirror, waking to sleep)
+![Certified AI Practitioner readiness: the dated practice record through 2026-12-21; exam passed 2026-12-25 at 811/1000](https://qaevelyn.github.io/assets/evidence/aws-aif-practice-readiness-2026-12-21.png)
+
+**811/1000**, in less time than the first. Dated practice through 2026-12-21; [score report](https://qaevelyn.github.io/assets/evidence/aws-ai-practitioner-score-report-2026-12-25.pdf).
+
+## Part 1 — How I use AI through my day (one annotated day from the record)
+
+*One day from the record — the single day the method was built on. Day: [owner to date].*
 
 **Before dawn — the capture window.** Ideas arrive unscheduled; the record shows songs written at 3 AM from a dream and orders handed to my agents at 5:36 AM. The first lever is capture: nothing gets trusted to memory.
 
@@ -34,7 +39,7 @@ receipts: "neuroplasticize,ship5-evidenceflow,aws-ccp,aif"
 
 **Night — consolidation.** Sleep is studying too™. The overnight jobs run; the record keeps itself; nothing depends on me being awake.
 
-## Part 2 — Your day (you walk me through it)
+## Part 2 — How AI fits into your day (you walk me through it)
 
 Each participant maps their own waking-to-sleep arc onto six levers, in the room, on paper:
 
@@ -47,7 +52,7 @@ Each participant maps their own waking-to-sleep arc onto six levers, in the room
 
 ## Part 3 — Your takeaway
 
-You leave with a one-page map of your own day, your first receipt loop (one claim, one source, one link), a seven-day starter plan, and the guardrail list: what never gets handed over, and why verification makes the rest safe.
+You leave with your own artifact — built in the room, yours to keep using to navigate and work with AI in your daily life — your first receipt loop (one claim, one source, one link), a seven-day starter plan, and the guardrail list: what never gets handed over, and why verification makes the rest safe.
 
 ## The environment — a sovereign laptop that forgets
 
@@ -57,7 +62,7 @@ The workshop runs on an ephemeral local AI environment: a laptop booted from a U
 
 | Format | Length | What happens |
 |---|---|---|
-| **Half-day** | 3–4 hours | My proofs, the six levers, your one-page map, your first receipt loop, the seven-day plan |
+| **Half-day** | 3–4 hours | My proofs, the six levers, your own artifact, your first receipt loop, the seven-day plan |
 | **Full-day** | 6–7 hours | All of the half-day, plus the sovereign-laptop build with each participant and the overnight test run live |
 
 **Pricing: by quote.** The engagement starts with a scope conversation.
@@ -68,7 +73,7 @@ Verify, document, don't trust. Fail closed: when the evidence is missing, the an
 
 ## Status and booking
 
-Working session. Dates are set by conversation — bring the problem, leave with the map.
+Working session. Dates are set by conversation — bring the problem, leave with your artifact.
 
 ---
 
