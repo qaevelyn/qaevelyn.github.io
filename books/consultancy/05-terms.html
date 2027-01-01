@@ -14,10 +14,6 @@ h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; color: var(--accen
 h2 { font-size: clamp(1.4rem, 4.5vw, 1.9rem); margin-top: 2.2em; }
 h3 { font-size: 1.15rem; }
 a { color: var(--accent); }
-main a { color:var(--accent); text-decoration:underline; text-underline-offset:2px;
-  text-decoration-thickness:1px; text-decoration-color:rgba(139,111,61,0.5); }
-main a:hover { color:#5f4a28; }
-body.b2night main a { color:#d4b670; text-decoration-color:rgba(212,182,112,0.5); }
 blockquote { border-left: 3px solid var(--accent); margin: 1.5em 0; padding: 0.2em 1.2em; color: #57534e; }
 code { background: #f5f5f4; padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
 header.chapter img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 10px;
@@ -45,22 +41,56 @@ nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top
 .bookmark { font-family: system-ui, sans-serif; font-size: 0.85rem; color: #57534e;
   border: 1px solid var(--rule); border-radius: 8px; padding: 0.4rem 0.8rem;
   display: inline-block; margin-bottom: 2rem; }
-@media print { nav.pager, .bookmark { display: none; } }
-.booknav { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1.4rem;
-  font-family: system-ui, sans-serif; font-size:0.9rem; }
-.booknav a { display:inline-block; border:1px solid var(--accent); border-radius:999px;
-  padding:0.35rem 0.9rem; text-decoration:none; color:var(--ink); background:#fffdf8; }
-.booknav a:hover { background:var(--accent2); }
-.notice { font-size:0.85rem; color:#78716c; font-style:italic; margin-top:0.4rem; }
-h2 { border-bottom:1px solid var(--rule); padding-bottom:0.3rem; }
-table.plain { width:100%; border-collapse:collapse; margin:1rem 0; }
-table.plain td { border-top:1px solid var(--rule); padding:0.55rem 0.4rem; vertical-align:top; }
+@media print { nav.pager, .bookmark, #b2bar, #b2zoom, #b2theme { display: none; } }
+
+/* C11: links stay visible - persistent underline, book-1 link color on hover */
+main a { text-decoration: underline; text-underline-offset: 2px; }
+main a:hover { color: #5f4a28; }
+/* C11: leather-and-gold pager links, ported from Book 1's pill nav */
+nav.pager a { display: inline-block; border: 1px solid #4a3315; border-radius: 3px;
+  padding: 0.45rem 1.1rem; color: #f5e6d3; text-decoration: none; text-shadow: 0 -1px 1px rgba(0,0,0,0.5);
+  background: linear-gradient(180deg, #b8924a 0%, #8a6b2e 45%, #5a4320 100%);
+  box-shadow: inset 0 1px 0 rgba(245,230,211,0.45), inset 0 -2px 4px rgba(0,0,0,0.6), 0 4px 12px rgba(0,0,0,0.35);
+  font-family: Georgia, serif; letter-spacing: 0.04em; transition: box-shadow 0.2s, filter 0.2s; }
+nav.pager a:hover { box-shadow: inset 0 1px 0 rgba(245,230,211,0.5), inset 0 -2px 4px rgba(0,0,0,0.5),
+  0 6px 16px rgba(0,0,0,0.5), 0 0 20px rgba(212,182,112,0.3); }
+/* C11: night palette - Book 1's dark study */
+body.b2night { background: #1c1610; color: #e8ddc8; }
+body.b2night main a { color: #d4b670; }
+body.b2night main a:hover { color: #f5e6d3; }
+body.b2night h1 { color: #d4b670; }
+body.b2night blockquote { color: #c9bfa9; }
+body.b2night code { background: #241c12; color: #e8ddc8; }
+body.b2night header.chapter img { border-color: #4a3a24; }
+body.b2night .buy { background: #241c12; border-color: #d4b670; }
+body.b2night .status { background: #8a6b2e; }
+body.b2night table.offer td { border-top-color: #4a3a24; }
+body.b2night p.cta, body.b2night .pageno, body.b2night .bookmark { color: #b9b3a6; }
+body.b2night .bookmark { border-color: #4a3a24; }
+/* C11: reader toolbar + magnifier (the Book 1 accessibility kit) */
+#b2bar { position: fixed; bottom: 0.6rem; left: 50%; transform: translateX(-50%); z-index: 9990;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; max-width: 96vw;
+  font-family: Georgia, 'Times New Roman', serif; }
+#b2bar button { border: 1px solid #8b6f3d; background: #fffdf8; color: #2c1810; cursor: pointer;
+  border-radius: 999px; padding: 0.42rem 0.95rem; font: inherit; font-size: 0.88rem; }
+#b2bar button:hover { background: #f5e6d3; }
+body.b2night #b2bar button { background: #241c12; color: #e8ddc8; border-color: #d4b670; }
+body.b2focus :is(p,li,h2,h3):not(:hover) { opacity: 0.25; transition: opacity .25s; }
+#b2zoom { position: fixed; inset: 0; z-index: 9999; background: rgba(20,16,12,0.92); display: none;
+  overflow: auto; padding: 4vh 4vw; cursor: zoom-out; }
+#b2zoom.on { display: block; }
+#b2zoom > div { transform: scale(2.4); transform-origin: top center; width: max-content; margin: 0 auto; }
+#b2zoom svg, #b2zoom img { max-width: none !important; }
+#b2theme { position: fixed; top: 1.4rem; right: 1.4rem; width: 50px; height: 50px; border-radius: 50%;
+  background: #f5e6d3; border: 1px solid #8b6f3d; font-size: 1.4rem; cursor: pointer; z-index: 9991; }
+body.b2night #b2theme { background: #241c12; }
+@media (max-width: 640px) { #b2theme { top: 0.7rem; right: 0.7rem; width: 44px; height: 44px; } }
 </style>
 </head>
 <body>
+<button id="b2theme" title="Day / night" aria-label="Toggle day and night">🌙</button>
 <main>
 <p class="bookmark"><a href="./">Book 2 — The Consultancy</a> · <em>Book 1 is what I built, Book 2 is what I sell.</em></p>
-<nav class="booknav"><a href="https://qaevelyn.github.io/">⌂ Home</a><a href="index.html">☰ Contents</a><a href="/lookbook.html">Book 1 — The Lookbook</a></nav>
 <header class="chapter"><img src="/assets/books/consultancy/05-terms.svg" alt="Chapter header: Terms"></header>
 <h1>Terms</h1>
 
@@ -77,28 +107,9 @@ table.plain td { border-top:1px solid var(--rule); padding:0.55rem 0.4rem; verti
 <p>Each engagement is quoted after intake. The engagement letter states the price, the scope, and the date, and holds that price for the stated scope.</p>
 <p class="cta">The engagement starts with a scope conversation. <a href="04-engage.html">Engage →</a></p>
 <nav class="pager"><span><a href="04-engage.html">← Engage</a></span><span style="margin-left:auto"><a href="06-no-cloud-archive.html">No-Cloud AI Archive →</a></span></nav>
-<p class="pageno">Page 5 of 9 · built 2026-12-29</p>
-<p class="notice">Book 2 is under construction — pages are being revised as the consultancy storefront settles; scope and terms are current, pricing is by quote.</p>
+<p class="pageno">Page 5 of 9 · built 2027-01-01</p>
 </main>
-
-<style id="b2reader-style">
-#b2bar { position:fixed; bottom:0.6rem; left:50%; transform:translateX(-50%); z-index:9990;
-  display:flex; flex-wrap:wrap; justify-content:center; gap:0.4rem; max-width:96vw;
-  font-family:Georgia,'Times New Roman',serif; }
-#b2bar button { border:1px solid #8b6f3d; background:#fffdf8; color:#2c1810; cursor:pointer;
-  border-radius:999px; padding:0.42rem 0.95rem; font:inherit; font-size:0.88rem; }
-#b2bar button:hover { background:#f5e6d3; }
-body.b2night #b2bar button { background:#241c12; color:#e8ddc8; border-color:#d4b670; }
-body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s; }
-#b2zoom { position:fixed; inset:0; z-index:9999; background:rgba(20,16,12,0.92); display:none;
-  overflow:auto; padding:4vh 4vw; cursor:zoom-out; }
-#b2zoom.on { display:block; }
-#b2zoom > div { transform:scale(2.4); transform-origin:top center; width:max-content; margin:0 auto; }
-#b2zoom svg, #b2zoom img { max-width:none !important; }
-</style>
-
 <div id="b2bar" role="toolbar" aria-label="Reader tools">
-<button id="b2night" title="Day / night">Night mode</button>
 <button id="b2small" title="Smaller text">A−</button>
 <button id="b2big" title="Bigger text">A+</button>
 <button id="b2read" title="Read the page aloud">Read aloud</button>
@@ -107,7 +118,6 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
 <button id="b2end" title="Go to end">End</button>
 </div>
 <div id="b2zoom" title="Click to close"></div>
-
 <script id="b2reader-js">
 (function () {
   var d = document, root = d.documentElement;
@@ -119,13 +129,11 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
   var speaking = false;
   function stopRead() { try { speechSynthesis.cancel(); } catch (e) {} speaking = false;
     var b = d.getElementById('b2read'); if (b) b.textContent = 'Read aloud'; }
-  var nb = d.getElementById('b2night');
-  if (nb) nb.onclick = function () { d.body.classList.toggle('b2night'); };
   d.getElementById('b2small').onclick = function () { bump(-10); };
   d.getElementById('b2big').onclick = function () { bump(10); };
   d.getElementById('b2read').onclick = function () {
     if (speaking) { stopRead(); return; }
-    var m = d.querySelector('main') || d.querySelector('.book') || d.body;
+    var m = d.querySelector('main') || d.body;
     var t = (m.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 6000);
     try { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t));
       speaking = true; d.getElementById('b2read').textContent = 'Stop reading'; } catch (e) {}
@@ -134,17 +142,25 @@ body.b2focus :is(p,li,h2,h3):not(:hover) { opacity:0.25; transition:opacity .25s
   d.getElementById('b2top').onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
   d.getElementById('b2end').onclick = function () {
     window.scrollTo({ top: d.body.scrollHeight, behavior: 'smooth' }); };
+  var th = d.getElementById('b2theme');
+  if (th) th.onclick = function () { d.body.classList.toggle('b2night');
+    this.textContent = d.body.classList.contains('b2night') ? '\u2600\uFE0F' : '\uD83C\uDF19'; };
   var z = d.getElementById('b2zoom');
   function magnify(el) {
     z.innerHTML = ''; var c = el.cloneNode(true);
     if (c.tagName && c.tagName.toLowerCase() === 'img') { c.style.maxWidth = 'none'; c.style.width = 'auto'; }
     var w = d.createElement('div'); w.appendChild(c); z.appendChild(w); z.classList.add('on'); }
   z.onclick = function () { z.classList.remove('on'); z.innerHTML = ''; };
-  var zone = d.querySelector('main') || d.querySelector('.book') || d.body;
+  var zone = d.querySelector('main') || d.body;
   zone.querySelectorAll('svg,img').forEach(function (el) {
     if (el.closest('#b2bar')) return;
     el.style.cursor = 'zoom-in';
     el.addEventListener('click', function (ev) { ev.stopPropagation(); magnify(el); });
+  });
+  var pager = d.querySelectorAll('nav.pager a');
+  d.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' && pager[0]) pager[0].click();
+    if (e.key === 'ArrowRight' && pager[1]) pager[1].click();
   });
   window.addEventListener('beforeunload', stopRead);
 })();
